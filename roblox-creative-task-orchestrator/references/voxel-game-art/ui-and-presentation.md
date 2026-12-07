@@ -1,34 +1,34 @@
-# UI, cámara y presentación
+# UI, camera and presentation
 
-## UI de juego
+## Game UI
 
-La tienda de referencia usa un marco oscuro grueso, encabezado brillante, tarjetas grandes y contrastadas, tipografía pesada y botones con color por función. Conserva esa lectura:
+The reference shop uses a thick dark frame, a bright header, large high-contrast cards, heavy type and buttons colored by function. Keep that readability:
 
-- Haz que título, botón de cerrar, tarjetas, precio y acción principal se distingan en ese orden.
-- Usa un marco exterior oscuro para separar la UI del mundo 3D y superficies interiores con relieve sutil.
-- Da a cada tarjeta una silueta y área de clic claras. Evita poner texto de precio sobre la ilustración.
-- Asigna un color de función consistente a compra, moneda premium, selección, rareza y cierre.
-- Mantén espacio entre tarjetas y alinea títulos, estadísticas, ilustración y botones.
-- El patrón de bloques puede aparecer como textura secundaria, pero debe tener bajo contraste bajo el texto.
-- Para rarezas, combina color con nombre, símbolo o marco; no dependas solo del color.
-- En pantalla pequeña, refluye la grilla a una columna, conserva controles grandes y deja visible el botón de cerrar.
+- Make the title, close button, cards, price and main action stand out in that order.
+- Use a dark outer frame to separate the UI from the 3D world, and inner surfaces with subtle relief.
+- Give each card a clear silhouette and click area. Avoid putting price text over the illustration.
+- Assign a consistent function color to purchase, premium currency, selection, rarity and close.
+- Keep space between cards and align titles, stats, illustration and buttons.
+- The block pattern can appear as a secondary texture, but must be low-contrast under text.
+- For rarities, combine color with a name, symbol or frame; never rely on color alone.
+- On small screens, reflow the grid to one column, keep controls large and leave the close button visible.
 
-## Cámara y hojas de presentación
+## Camera and presentation sheets
 
-- **Criatura/prop:** vista de tres cuartos a altura del torso, lente sin distorsión extrema, sombra de contacto y espacio alrededor de apéndices.
-- **Comparación de varias variantes:** alinea modelos, conserva tamaño aparente, muestra la diferencia principal y evita recortar alas o colas.
-- **Turnaround:** frente, lateral, espalda y tres cuartos; fondo plano y luz fija. No cambies escala entre vistas.
-- **Escenario:** formato panorámico, línea de horizonte clara, foco principal y capas con profundidad.
-- **Efecto o portal:** cámara baja o frontal, centro luminoso dominante, partículas y arquitectura como marco.
+- **Creature/prop:** three-quarter view at torso height, lens without extreme distortion, contact shadow and room around appendages.
+- **Comparing several variants:** align models, keep apparent size, show the main difference and avoid cropping wings or tails.
+- **Turnaround:** front, side, back and three-quarter; flat background and fixed light. Don't change scale between views.
+- **Environment:** panoramic framing, clear horizon line, main focus and layers with depth.
+- **Effect or portal:** low or frontal camera, dominant glowing center, particles and architecture as a frame.
 
-## Jerarquía del render
+## Render hierarchy
 
-Primero debe leerse el asset, después su material y por último el microdetalle. Usa espacio vacío a favor del sujeto. Para una pieza luminosa, expón para la forma y deja que el glow se extienda alrededor sin borrar los bordes.
+The asset must read first, then its material, and micro-detail last. Use empty space in favor of the subject. For a glowing piece, expose for the shape and let the glow spread without erasing the edges.
 
-Antes de entregar un render o una escena, comprueba:
+Before delivering a render or scene, check:
 
-- El sujeto no se confunde con fondo, suelo o props vecinos.
-- La sombra indica dónde está apoyado o flotando.
-- El encuadre deja espacio para la forma completa y sus efectos.
-- La UI, si existe, no tapa la silueta ni el punto focal.
-- La vista sirve al propósito: revisar, comparar, jugar o vender la fantasía.
+- The subject doesn't blend with the background, ground or neighboring props.
+- The shadow shows where it rests or floats.
+- The framing leaves room for the whole shape and its effects.
+- The UI, if any, doesn't cover the silhouette or focal point.
+- The view serves its purpose: review, compare, play or sell the fantasy.

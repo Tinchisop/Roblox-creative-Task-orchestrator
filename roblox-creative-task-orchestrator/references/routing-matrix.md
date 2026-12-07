@@ -1,52 +1,50 @@
-# Matriz de selección de skills y referencias
+# Skill and reference selection matrix
 
-Elige por el resultado solicitado, no por coincidencia superficial de palabras. Combina solo las filas que correspondan a tareas explícitas o necesarias para integrar el resultado. Los nombres entre paréntesis son carpetas bajo library/skills/.
+Choose by the requested result, not by surface keyword matches. Combine only the rows that match explicit tasks or are needed to integrate the result. Names refer to folders under library/skills/.
 
-| Tarea | Skill principal | Skills complementarias | Referencias recomendadas |
+| Task | Main skill | Complementary skills | Recommended references |
 |---|---|---|---|
-| Pedido grande que combina mapa, código y arte | roblox-build-orchestrator; blender-skill-harmonizer si intervienen varias fases de Blender | Solo las filas de las subtareas solicitadas | Resumen de islas, referencias visuales y recursos concretos del catálogo |
-| Auditoría o errores en Luau | roblox-debugging o roblox-code según sea diagnóstico o revisión estructurada | roblox-anti-exploit-review, roblox-secure-remotes, roblox-datastore-safety, roblox-performance-audit o roblox-monetization-compliance solo si el código toca esos temas | Proyecto real y referencias de su mecánica; no cambies archivos en una auditoría |
-| Mecánicas o arquitectura Luau | roblox-code | roblox-secure-remotes para remotes; roblox-datastore-safety para persistencia; debugging para un fallo reproducible | Fuente actual del proyecto, configuración y pruebas existentes |
-| Seguridad y exploitabilidad | roblox-anti-exploit-review | roblox-secure-remotes; roblox-datastore-safety si hay inventario/economía; debugging para reproducir | Código del servidor, remotes, flujos de compra/intercambio |
-| Datos de jugador, inventario guardado o economía persistente | roblox-datastore-safety | roblox-secure-remotes, roblox-monetization-compliance si hay compras/odds | Esquema actual, migraciones y flujos reales |
-| Monetización, compras, gamepasses, dev products, huevos o probabilidades | roblox-monetization-compliance | roblox-datastore-safety; secure-remotes | Reglas oficiales vigentes, tabla de odds/UX y UI de tienda |
-| Caídas de FPS, memoria, red o móviles | roblox-performance-audit | roblox-map o roblox-code según la fuente del costo | Lugar, métricas/perfil y assets que realmente se cargan |
-| Mapa, isla, arena, caminos o terreno | roblox-map | stud-asset-pack para props de studs; roblox-3d-model para modelos propios | 00_Resumen_Islas, referencias de biomas, árboles y modelos existentes |
-| Criatura, mascota, huevo, prop o modelo 3D para Roblox | roblox-3d-model | blender-modeling; blender-materials, blender-uv-texturing, blender-export y roblox-asset-import según se requiera | Referencia visual más cercana; voxel-game-art/creatures-and-props.md |
-| Asset en estética de bloques/studs del usuario | stud-asset-pack | roblox-map; blender-modeling | REF ARBOLES, referencia ARBOLES IMPORTANTE, referencias de criaturas/entornos |
-| Exportar desde Blender o corregir escala/pivote/importación | blender-export para preparar el archivo; roblox-asset-import para Studio | blender-uv-texturing; roblox-3d-model | Formato final, rig, escala, colisiones y presupuesto del proyecto |
-| Modelar en Blender | blender-modeling | blender-pro-workflow para escena completa; blender-materials, UV, lighting o rendering según resultado | Referencia del asset y restricciones de Roblox |
-| Materiales, texturas, UV, bake | blender-materials o blender-uv-texturing, según el problema | blender-export y roblox-asset-import para entrega a Studio | Paleta de referencia; textura/atlas adjunto |
-| Render o presentación de modelo | blender-lighting y blender-rendering | blender-pro-workflow | Fondo, cámara y estilo de referencia; para voxel, voxel-game-art/visual-language.md |
-| UI Roblox general, HUD, tienda, inventario | roblox-ui | roblox-monetization-compliance si vende bienes; roblox-simulator-ui solo si se busca su estilo específico | ICONOS.png, referencia 6.png, kits Uiverse; UI-Icon-Pack.zip e Icons Pack.zip |
-| UI estilo simulador Stud de Santchez | roblox-simulator-ui | roblox-ui para otras pantallas fuera de ese kit | Kit incluido por esa skill y referencia 6.png; no imponer este estilo a toda UI |
-| Efectos visuales Roblox | roblox-vfx | roblox-vfx-animation para integración con animación/Studio MCP | SoulShroud, VFX places, referencias nocturnas/volcánicas según efecto |
-| Animación de personaje, criatura o habilidad | roblox-animation para R6/R15 Roblox; blender-animation para animación general | roblox-vfx-animation para habilidades integradas; blender-export para entrega | Modelos/pose de referencia y videos cuando el timing importe |
-| Cutscene | Busca make-cutscene o blender-cutscene-production en archive-skill-index.md | roblox-animation, blender-animation, blender-pro-workflow según el pipeline | Videos y referencias de composición; consulta el clip completo para ritmo |
-| Sonido, ambiente, pasos, interfaz | roblox-sfx | Guías de audio del índice archivado si la tarea requiere diseño sonoro adicional | SFX (2).zip si hay que localizar un audio existente |
-| Textura IA generada para asset | roblox-texture-gen si Studio MCP y el flujo están disponibles | blender-uv-texturing y roblox-asset-import para aplicar/importar | Superficie, paleta, tamaño y asset objetivo |
-| Conversión de referencia o imagen a modelo | roblox-3d-model o guía make-model según el método disponible | blender-modeling, materials, export, asset import | Captura(s) ortográficas; usa varios ángulos si se necesita geometría precisa |
-| Aprender de un video/documentar una técnica | claude-eyes para inspeccionar cuadros; references/video-analysis-method.md como método adaptado de learn.md | Skill de Roblox/Blender del tema | Video adjunto y references/video-analysis-method.md; separar lo observado, inferido, verificado y pendiente |
+| Large request combining map, code and art | roblox-build-orchestrator; blender-skill-harmonizer if several Blender phases are involved | Only the rows for the requested subtasks | Island overview, visual references and specific resources from the catalog |
+| Audit or errors in Luau | roblox-debugging or roblox-code, depending on whether it is a diagnosis or a structured review | roblox-anti-exploit-review, roblox-secure-remotes, roblox-datastore-safety, roblox-performance-audit or roblox-monetization-compliance only if the code touches those topics | The real project and references for its mechanic; do not change files during an audit |
+| Luau mechanics or architecture | roblox-code | roblox-secure-remotes for remotes; roblox-datastore-safety for persistence; debugging for a reproducible bug | Current project source, configuration and existing tests |
+| Security and exploitability | roblox-anti-exploit-review | roblox-secure-remotes; roblox-datastore-safety if there is inventory/economy; debugging to reproduce | Server code, remotes, purchase/trade flows |
+| Player data, saved inventory or persistent economy | roblox-datastore-safety | roblox-secure-remotes, roblox-monetization-compliance if there are purchases/odds | Current schema, migrations and real flows |
+| Monetization, purchases, game passes, dev products, eggs or odds | roblox-monetization-compliance | roblox-datastore-safety; secure-remotes | Current official rules, odds table/UX and shop UI |
+| FPS drops, memory, network or mobile | roblox-performance-audit | roblox-map or roblox-code depending on where the cost comes from | The place, metrics/profile and assets that actually load |
+| Map, island, arena, paths or terrain | roblox-map | stud-asset-pack for stud props; roblox-3d-model for custom models | 00_Resumen_Islas.png, biome references, trees and existing models |
+| Creature, pet, egg, prop or 3D model for Roblox | roblox-3d-model | blender-modeling; blender-materials, blender-uv-texturing, blender-export and roblox-asset-import as needed | Closest visual reference; voxel-game-art/creatures-and-props.md |
+| Asset in the block/stud look | stud-asset-pack | roblox-map; blender-modeling | REF ARBOLES.png, referencia ARBOLES IMPORTANTE.png, creature/environment references |
+| Export from Blender or fix scale/pivot/import | blender-export to prepare the file; roblox-asset-import for Studio | blender-uv-texturing; roblox-3d-model | Final format, rig, scale, collisions and project budget |
+| Model in Blender | blender-modeling | blender-pro-workflow for a full scene; blender-materials, UV, lighting or rendering depending on the result | Asset reference and Roblox constraints |
+| Materials, textures, UV, bake | blender-materials or blender-uv-texturing, depending on the problem | blender-export and roblox-asset-import for delivery to Studio | Reference palette; attached texture/atlas |
+| Render or model presentation | blender-lighting and blender-rendering | blender-pro-workflow | Background, camera and reference style; for voxel, voxel-game-art/visual-language.md |
+| General Roblox UI, HUD, shop, inventory | roblox-ui | roblox-monetization-compliance if it sells goods; roblox-simulator-ui only if that specific style is wanted | ICONOS.png, referencia 6.png, UIverse kits; UI-Icon-Pack.zip and Icons Pack.zip |
+| Santchez's saturated Stud simulator UI style | roblox-simulator-ui | roblox-ui for screens outside that kit | Kit bundled with that skill and referencia 6.png; don't force this style on every UI |
+| Roblox visual effects | roblox-vfx | roblox-vfx-animation for integration with animation/Studio MCP | SoulShroud, VFX places, night/volcanic references depending on the effect |
+| Character, creature or ability animation | roblox-animation for Roblox R6/R15; blender-animation for general animation | roblox-vfx-animation for integrated abilities; blender-export for delivery | Reference models/poses and videos when timing matters |
+| Cutscene | Look for make-cutscene or blender-cutscene-production in archive-skill-index.md | roblox-animation, blender-animation, blender-pro-workflow depending on the pipeline | Videos and composition references; check the full clip for pacing |
+| Sound, ambience, footsteps, interface | roblox-sfx | Audio guides from the archived index if more sound design is needed | SFX (2).zip if an existing sound must be located |
+| AI-generated texture for an asset | roblox-texture-gen if Studio MCP and its workflow are available | blender-uv-texturing and roblox-asset-import to apply/import | Surface, palette, size and target asset |
+| Turning a reference or image into a model | roblox-3d-model or the make-model guide, depending on the available method | blender-modeling, materials, export, asset import | Orthographic capture(s); use several angles when precise geometry is needed |
+| Learning from a video / documenting a technique | claude-eyes to inspect frames; references/video-analysis-method.md as the adapted method | The Roblox/Blender skill for the topic | Attached video and references/video-analysis-method.md; separate observed, inferred, verified and pending |
 
-## Resolución de solapamientos
+## Resolving overlaps
 
-- Para modelos de juego Roblox, usa roblox-3d-model como guía de producción completa y abre Blender/export/import solo para las etapas pertinentes.
-- roblox-animation está orientada a animación de rigs Roblox; blender-animation cubre keyframes y animación general en Blender.
-- roblox-vfx crea/organiza efectos; roblox-vfx-animation conviene cuando la animación, VFX y una sesión de Studio deben integrarse.
-- roblox-ui es la guía general de UI. roblox-simulator-ui aplica solo si el usuario pide ese estilo concreto.
-- roblox-map controla la construcción del nivel. Las guías make-map archivadas son suplementos, no autoridad para reemplazar la estructura del proyecto.
-- Para cualquier guía archivada que pida herramientas no presentes, usa solo la parte conceptual que aún sirve o declara la limitación.
+- For Roblox game models, use roblox-3d-model as the full production guide and open Blender/export/import only for the relevant stages.
+- roblox-animation targets Roblox rig animation; blender-animation covers keyframes and general Blender animation.
+- roblox-vfx creates/organizes effects; roblox-vfx-animation fits when animation, VFX and a Studio session must be integrated.
+- roblox-ui is the general UI guide. roblox-simulator-ui applies only if the user asks for that specific style.
+- roblox-map controls level construction. The archived make-map guides are supplements, not authority to replace the project's structure.
+- For any archived guide that asks for tools that are not present, use only the conceptual part that still applies or state the limitation.
 
-## Secuenciación sugerida para trabajos combinados
+## Suggested sequencing for combined jobs
 
-1. Confirma proyecto y entregables; vincula cada referencia a una sub-tarea.
-2. Resuelve arte de referencia y proporciones antes de fabricar modelos en lote.
-3. Bloquea geometría/escala; luego materiales, UV y rig.
-4. Exporta/importa solo al formato y destino solicitados.
-5. Construye mapa y sistemas en el proyecto objetivo; respeta el orden cliente-servidor.
-6. Integra UI, animación, VFX y audio según dependencias reales.
-7. Haz QA/playtest solo si fue pedido o es parte explícita del entregable.
+1. Confirm project and deliverables; tie each reference to a subtask.
+2. Settle reference art and proportions before mass-producing models.
+3. Block geometry/scale; then materials, UV and rig.
+4. Export/import only to the requested format and destination.
+5. Build the map and systems in the target project; respect client-server order.
+6. Integrate UI, animation, VFX and audio according to real dependencies.
+7. Do QA/playtest only if requested or explicitly part of the deliverable.
 
-Si faltan datos no críticos, sigue con una suposición conservadora y anótala. Pregunta únicamente por una decisión que cambie sustancialmente el resultado o requiera una autorización que el usuario no haya dado.
-
-
+If non-critical data is missing, continue with a conservative assumption and write it down. Ask only about a decision that substantially changes the result or requires authorization the user has not given.

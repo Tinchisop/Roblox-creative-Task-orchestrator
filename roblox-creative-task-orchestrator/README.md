@@ -1,24 +1,24 @@
 # Roblox Creative Task Orchestrator
 
-Skill principal para dividir pedidos de Roblox Studio/Blender en subtareas, seleccionar guías internas y referencias, y coordinar el orden de trabajo sin salirse del alcance del usuario.
+Main skill that splits Roblox Studio/Blender requests into subtasks, picks the right internal guides and references, and orders the work without going beyond what the user asked.
 
-## Instalar
+## Install
 
-Copia esta carpeta completa (la que contiene SKILL.md) a:
+Copy this whole folder (the one containing SKILL.md) to:
 
 - Claude Code: ~/.claude/skills/roblox-creative-task-orchestrator/
-- Codex: ~/.codex/skills/roblox-creative-task-orchestrator/ (o $CODEX_HOME/skills/)
+- Codex: ~/.codex/skills/roblox-creative-task-orchestrator/ (or $CODEX_HOME/skills/)
 
-En Windows, ~ es C:\Users\<usuario>. Reinicia el agente o abre una sesión nueva. También puedes usar install.ps1 / install.sh de la raíz del repositorio.
+On Windows, ~ is C:\Users\<user>. Restart the agent or open a new session. You can also use install.ps1 / install.sh from the repository root.
 
-## Contenido
+## Contents
 
-- SKILL.md: router principal.
-- CREDITS.md: autores y licencias de todo lo incluido.
-- references/: matriz de rutas, catálogo de skills, recursos, referencias visuales, índices, notas y licencias originales.
-- library/skills/: 30 skills completas para leer selectivamente.
-- library/archive-guides/: 274 guías SKILL.md adicionales de 16 colecciones.
-- library/knowledge-vault/: 1.633 notas Markdown de fwjelaa vault (CC BY 4.0); sin sus imágenes ni binarios.
-- assets/visual-references/: 37 imágenes de referencia de Expedición Prisma y el estilo voxel relacionado.
+- SKILL.md: main router.
+- CREDITS.md: authors and licenses of everything included.
+- references/: routing matrix, skill catalog, resources, visual references, indexes, notes and original licenses.
+- library/skills/: 30 full skills to read selectively.
+- library/archive-guides/: 274 extra SKILL.md guides from 16 collections.
+- library/knowledge-vault/: 1,633 Markdown notes from fwjelaa vault (CC BY 4.0), without its images or binaries.
+- assets/visual-references/: 37 reference images for Expedición Prisma and the related voxel style.
 
-Los packs grandes RBXL/RBXM/ZIP/RAR no están incluidos; se indexan por nombre en references/asset-reference-catalog.md.
+Large RBXL/RBXM/ZIP/RAR packs are not included; they are listed by name in references/asset-reference-catalog.md.

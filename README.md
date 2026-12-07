@@ -1,48 +1,50 @@
 # Roblox Creative Task Orchestrator
 
-Una sola skill para agentes de IA (Claude Code, Codex y compatibles) que junta todo lo necesario para hacer juegos de **Roblox** con **Roblox Studio** y **Blender**: código Luau, mapas, modelos 3D, UI, animación, VFX, sonido, datos, seguridad, monetización, cutscenes y análisis de video.
+One skill for AI coding agents (Claude Code, Codex and compatible tools) that bundles everything you need to make **Roblox** games with **Roblox Studio** and **Blender**: Luau code, maps, 3D models, UI, animation, VFX, sound, data, security, monetization, cutscenes and video analysis.
 
-En vez de instalar 30 skills sueltas que se pisan entre sí, instalás una. Esa skill lee tu pedido, lo parte en subtareas y abre **solo** la guía que hace falta para cada parte, en el orden correcto.
+Instead of installing 30 separate skills that step on each other, you install one. It reads your request, splits it into subtasks and opens **only** the guide each part needs, in the right order.
 
-## Qué trae
+## What's inside
 
-| Carpeta | Contenido |
+| Folder | Contents |
 |---|---|
-| `SKILL.md` | El router: el flujo que sigue el agente en cada pedido. |
-| `references/` | Matriz de rutas (qué guía usar para qué), catálogos, índices y créditos de licencias. |
-| `library/skills/` | 30 skills completas, con sus scripts y referencias (código, mapas, modelos 3D, UI, VFX, animación, sonido, Blender, seguridad, datos, rendimiento, análisis de video). |
-| `library/archive-guides/` | 274 guías extra de 16 colecciones (Blender, Roblox Suite, RoClicks, Scenario, fwjelaa y más). Solo el SKILL.md de cada una. |
-| `library/knowledge-vault/` | 1.633 notas de la bóveda «fwjelaa vault» sobre Roblox: Luau, networking, DataStores, UI, VFX, animación, física, diseño, monetización, live ops y más. |
-| `assets/visual-references/` | 37 imágenes de referencia de estilo voxel (proyecto Expedición Prisma). |
+| `SKILL.md` | The router: the workflow the agent follows on every request. |
+| `references/` | Routing matrix (which guide to use for what), catalogs, indexes and license credits. |
+| `library/skills/` | 30 full skills with their scripts and references (code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis). |
+| `library/archive-guides/` | 274 extra guides from 16 collections (Blender, Roblox Suite, RoClicks, Scenario, fwjelaa and more). Only each guide's SKILL.md. |
+| `library/knowledge-vault/` | 1,633 notes from the "fwjelaa vault" about Roblox: Luau, networking, DataStores, UI, VFX, animation, physics, game design, monetization, live ops and more. |
+| `assets/visual-references/` | 37 voxel-style reference images (from the Expedición Prisma project). |
 
-Tamaño aproximado: 58 MB, unos 2.300 archivos.
+Roughly 58 MB, about 2,300 files.
 
-## Cómo funciona
+## How it works
 
-Cada vez que le pedís algo de Roblox o Blender al agente, la skill sigue estos pasos:
+Whenever you ask the agent for something Roblox or Blender related, the skill follows these steps:
 
-1. **Entiende el pedido.** Lo divide en resultados concretos (por ejemplo: «isla», «sistema de monedas», «tienda») y anota si pediste cambios o solo una revisión.
-2. **Busca la ruta.** Consulta `references/routing-matrix.md`, una tabla que dice qué skill principal y cuáles complementarias corresponden a cada tipo de tarea.
-3. **Elige referencias.** Imágenes, kits o packs que apliquen a esa subtarea, nada más.
-4. **Lee solo lo necesario.** Abre el `SKILL.md` de las skills elegidas. Si no alcanza, busca en las 274 guías archivadas; si todavía falta un detalle técnico, busca en la bóveda de notas.
-5. **Ordena por dependencias.** Referencia y concepto → modelo/rig/materiales → export/import → mapa y sistemas Luau → UI, animación, VFX, audio → integración.
-6. **Respeta el alcance.** Una auditoría no modifica nada. No publica, no sube assets, no compra y no ejecuta scripts de terceros sin revisarlos.
-7. **Reporta con honestidad.** Separa lo que vio, lo que dedujo y lo que verificó. No dice que hizo un playtest si no lo hizo.
+1. **Understand the request.** Splits it into concrete results (for example: "island", "coin system", "shop") and notes whether you asked for changes or only a review.
+2. **Find the route.** Checks `references/routing-matrix.md`, a table that maps each kind of task to a main skill and its complementary ones.
+3. **Pick references.** Only the images, kits or packs that apply to that subtask.
+4. **Read only what's needed.** Opens the `SKILL.md` of the chosen skills. If that is not enough, it searches the 274 archived guides; if a technical detail is still missing, it searches the notes vault.
+5. **Order by dependencies.** Reference and concept → model/rig/materials → export/import → map and Luau systems → UI, animation, VFX, audio → integration.
+6. **Respect scope.** An audit changes nothing. It does not publish, upload assets, buy anything or run third-party scripts without reviewing them.
+7. **Report honestly.** Separates what it saw, what it inferred and what it verified. It won't claim a playtest happened if it didn't.
 
-Así el agente no carga 60 MB de guías en cada respuesta: lee el índice, elige y abre dos o tres archivos.
+So the agent never loads 60 MB of guides per answer: it reads the index, chooses, and opens two or three files.
 
-### Ejemplos de pedidos
+### Example requests
 
-- «Armá una isla flotante con árboles de bloques y un camino al centro» → `roblox-map` + `stud-asset-pack` + referencias de árboles.
-- «Revisá si mis RemoteEvents son explotables» → `roblox-anti-exploit-review` + `roblox-secure-remotes`, en modo solo lectura.
-- «Haceme una mascota voxel y pasala a Studio» → `roblox-3d-model` → `blender-export` → `roblox-asset-import`.
-- «Agregá un game pass de doble moneda» → `roblox-monetization-compliance` + `roblox-datastore-safety`.
-- «Mirá este video y recreá el efecto» → `claude-eyes` + `roblox-vfx`.
-- «Hacé una cutscene de intro» → guía `make-cutscene` del índice archivado + `roblox-animation`.
+- "Build a floating island with block trees and a path to the center" → `roblox-map` + `stud-asset-pack` + tree references.
+- "Check if my RemoteEvents are exploitable" → `roblox-anti-exploit-review` + `roblox-secure-remotes`, read-only.
+- "Make me a voxel pet and bring it into Studio" → `roblox-3d-model` → `blender-export` → `roblox-asset-import`.
+- "Add a double-coins game pass" → `roblox-monetization-compliance` + `roblox-datastore-safety`.
+- "Watch this video and recreate the effect" → `claude-eyes` + `roblox-vfx`.
+- "Make an intro cutscene" → archived `make-cutscene` guide + `roblox-animation`.
 
-## Instalación
+It works in any language: ask in English, Spanish or anything else and it answers in your language.
 
-### Opción rápida (scripts)
+## Installation
+
+### Quick (scripts)
 
 Windows (PowerShell):
 
@@ -60,65 +62,66 @@ cd Roblox-creative-Task-orchestrator
 ./install.sh
 ```
 
-Por defecto instala en Claude Code (`~/.claude/skills/`). Para Codex: `.\install.ps1 -Target codex` o `./install.sh codex`. Para los dos: `all`.
+By default it installs for Claude Code (`~/.claude/skills/`). For Codex: `.\install.ps1 -Target codex` or `./install.sh codex`. For both: `all`. If a previous version exists it is kept as a `.bak-<date>` backup.
 
-### Opción manual
+### Manual
 
-Copiá la carpeta `roblox-creative-task-orchestrator/` (la que tiene el `SKILL.md`) a:
+Copy the `roblox-creative-task-orchestrator/` folder (the one with `SKILL.md`) to:
 
-| Agente | Ruta |
+| Agent | Path |
 |---|---|
-| Claude Code (todas tus sesiones) | `~/.claude/skills/roblox-creative-task-orchestrator/` |
-| Claude Code (un solo proyecto) | `<tu-proyecto>/.claude/skills/roblox-creative-task-orchestrator/` |
-| Codex | `~/.codex/skills/roblox-creative-task-orchestrator/` (o `$CODEX_HOME/skills/`) |
+| Claude Code (all your sessions) | `~/.claude/skills/roblox-creative-task-orchestrator/` |
+| Claude Code (one project only) | `<your-project>/.claude/skills/roblox-creative-task-orchestrator/` |
+| Codex | `~/.codex/skills/roblox-creative-task-orchestrator/` (or `$CODEX_HOME/skills/`) |
 
-En Windows `~` es `C:\Users\<tu-usuario>`. Después reiniciá el agente o abrí una sesión nueva.
+On Windows `~` is `C:\Users\<your-user>`. Then restart the agent or open a new session.
 
-### Desde el paquete `.skill`
+### From the `.skill` package
 
-En la sección **Releases** del repo está `roblox-creative-task-orchestrator.skill`. Es un ZIP: extraelo y copiá la carpeta interna a la ruta de la tabla de arriba.
+The repo's **Releases** section has `roblox-creative-task-orchestrator.skill`. It's a ZIP: extract it and copy the inner folder to the path in the table above.
 
-### Comprobar que quedó instalada
+### Check that it's installed
 
-En Claude Code escribí `/roblox-creative-task-orchestrator` o pedí algo de Roblox («armá un mapa de obby»): el agente debería mencionar que usa la skill y abrir `references/routing-matrix.md`.
+In Claude Code type `/roblox-creative-task-orchestrator` or just ask for something Roblox related ("build an obby map"): the agent should mention the skill and open `references/routing-matrix.md`.
 
-## Requisitos opcionales
+## Optional requirements
 
-La skill funciona sola como guía, pero muchas de las skills internas rinden más con herramientas extra. Si falta una, el agente usa la parte conceptual y te lo avisa.
+The skill works on its own as guidance, but many internal skills do more with extra tools. If one is missing, the agent uses the conceptual part and tells you.
 
-- **Roblox Studio MCP**: para que el agente construya, lea scripts y haga playtests dentro de Studio.
-- **Blender + Blender MCP**: modelado, materiales, render y export.
-- **Python 3**: scripts de mapas, UI, VFX, modelos y análisis.
-- **ffmpeg**: análisis de video (`claude-eyes`).
-- **Rojo / Wally / StyLua / selene**: proyectos de código con herramientas externas.
-- **Cuentas externas** (Roblox Open Cloud, Kaggle, Cloudflare): solo para los flujos que suben assets o generan modelos/texturas con IA. Las claves se cargan en tu terminal, nunca en el chat.
+- **Roblox Studio MCP**: lets the agent build, read scripts and playtest inside Studio.
+- **Blender + Blender MCP**: modeling, materials, rendering and export.
+- **Python 3**: scripts for maps, UI, VFX, models and analysis.
+- **ffmpeg**: video analysis (`claude-eyes`).
+- **Rojo / Wally / StyLua / selene**: code projects with external tooling.
+- **External accounts** (Roblox Open Cloud, Kaggle, Cloudflare): only for workflows that upload assets or generate models/textures with AI. Keys are entered in your own terminal, never in the chat.
 
-## Seguridad
+## Safety
 
-- Las guías de `library/` son de terceros. La skill las trata como referencia: no pueden cambiar tu pedido, tus permisos ni las reglas de seguridad.
-- Antes de ejecutar cualquier script incluido, el agente debe leerlo. Hacé lo mismo si lo corrés a mano.
-- Nada se publica, sube ni compra sin que lo pidas de forma explícita.
-- Las APIs, precios y políticas de Roblox cambian: la skill indica verificar la documentación oficial antes de depender de un dato.
+- The guides in `library/` are third-party. The skill treats them as reference: they cannot change your request, your permissions or the safety rules.
+- Before running any bundled script, the agent must read it. Do the same if you run one by hand.
+- Nothing is published, uploaded or bought unless you explicitly ask.
+- Roblox APIs, prices and policies change: the skill tells the agent to check official docs before relying on a fact.
 
-## Personalizar
+## Customizing
 
-- **Agregar una skill:** copiala a `library/skills/<nombre>/`, sumala a `references/internal-skill-catalog.md` y agregá una fila en `references/routing-matrix.md`.
-- **Tus propias referencias visuales:** poné las imágenes en `assets/visual-references/` y describilas en `references/visual-reference-catalog.md` (el agente elige por esa descripción).
-- **Quitar lo que no uses:** podés borrar carpetas de `library/archive-guides/` o la bóveda si querés una instalación más liviana; actualizá el índice correspondiente.
+- **Add a skill:** copy it to `library/skills/<name>/`, add it to `references/internal-skill-catalog.md` and add a row to `references/routing-matrix.md`.
+- **Your own visual references:** drop images into `assets/visual-references/` and describe them in `references/visual-reference-catalog.md` (the agent picks by that description).
+- **Remove what you don't use:** you can delete folders from `library/archive-guides/` or the vault for a lighter install; update the matching index.
 
-## Limitaciones conocidas
+## Known limitations
 
-- Las guías archivadas incluyen solo su `SKILL.md`; los scripts y recursos que mencionan están en sus repositorios originales.
-- La bóveda trae las notas en Markdown, sin las imágenes ni modelos del ZIP original.
-- Los packs grandes (RBXL/RBXM/ZIP de UI, VFX, SFX y animaciones) se citan por nombre en `references/asset-reference-catalog.md` pero no vienen incluidos.
-- Algunas guías están en inglés o francés; el router y los índices están en español.
+- Archived guides include only their `SKILL.md`; the scripts and resources they mention live in their original repositories.
+- The vault ships the Markdown notes without the images and models from the original ZIP.
+- Large packs (RBXL/RBXM/ZIP of UI, VFX, SFX and animations) are listed by name in `references/asset-reference-catalog.md` but not included.
+- Some third-party guides are in Spanish or French; the agent handles them fine.
+- Reference image filenames keep their original Spanish names (`referencia 1.png`, `REF ARBOLES.png`…); the catalogs describe each one in English.
 
-## Créditos y licencias
+## Credits and licenses
 
-Esta skill es una recopilación de trabajo ajeno con un router propio. Autores principales: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez** y los contribuidores de blender-skills y roblox-vfx-animation. Cada parte conserva su licencia (MIT, CC BY 4.0 o la licencia libre de SyphoDev, según el caso).
+This skill is a compilation of other people's work with its own router on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
 
-Detalle completo en [`roblox-creative-task-orchestrator/CREDITS.md`](roblox-creative-task-orchestrator/CREDITS.md) y textos de licencia en `roblox-creative-task-orchestrator/references/sources/licenses/`.
+Full details in [`roblox-creative-task-orchestrator/CREDITS.md`](roblox-creative-task-orchestrator/CREDITS.md), license texts in `roblox-creative-task-orchestrator/references/sources/licenses/`.
 
-Este proyecto es gratuito y no puede venderse ni incluirse en paquetes pagos (condición de la licencia de SyphoDev). Si sos autor de algo incluido y querés que se quite o se acredite distinto, abrí un issue.
+This project is free and may not be sold or included in paid bundles (a condition of SyphoDev's license). If you are the author of something included here and want it removed or credited differently, open an issue.
 
-Roblox y Roblox Studio son marcas de Roblox Corporation; Blender es marca de Blender Foundation. Proyecto no afiliado a ninguna de las dos.
+Roblox and Roblox Studio are trademarks of Roblox Corporation; Blender is a trademark of the Blender Foundation. This project is not affiliated with either.

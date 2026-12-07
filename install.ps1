@@ -1,7 +1,7 @@
-# Instala la skill Roblox Creative Task Orchestrator.
-# Uso: .\install.ps1                 (Claude Code)
+# Installs the Roblox Creative Task Orchestrator skill.
+# Usage: .\install.ps1                 (Claude Code)
 #      .\install.ps1 -Target codex   (Codex)
-#      .\install.ps1 -Target all     (los dos)
+#      .\install.ps1 -Target all     (both)
 param(
     [ValidateSet('claude', 'codex', 'all')]
     [string]$Target = 'claude'
@@ -10,7 +10,7 @@ $ErrorActionPreference = 'Stop'
 $name = 'roblox-creative-task-orchestrator'
 $source = Join-Path $PSScriptRoot $name
 if (-not (Test-Path (Join-Path $source 'SKILL.md'))) {
-    throw "No encuentro $source\SKILL.md. Ejecuta el script desde la raiz del repositorio."
+    throw "Cannot find $source\SKILL.md. Run the script from the repository root."
 }
 $codexHome = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
 $roots = @()
@@ -22,9 +22,9 @@ foreach ($root in $roots) {
     if (Test-Path $dest) {
         $backup = "$dest.bak-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
         Move-Item $dest $backup
-        Write-Host "Version anterior guardada en $backup"
+        Write-Host "Previous version backed up to $backup"
     }
     Copy-Item -Recurse $source $dest
-    Write-Host "Instalada en $dest"
+    Write-Host "Installed to $dest"
 }
-Write-Host 'Listo. Reinicia el agente o abre una sesion nueva.'
+Write-Host 'Done. Restart the agent or open a new session.'

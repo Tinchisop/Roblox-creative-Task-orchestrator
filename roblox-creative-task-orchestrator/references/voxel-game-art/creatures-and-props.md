@@ -1,49 +1,49 @@
-# Criaturas y props
+# Creatures and props
 
-## Diseña desde una silueta
+## Design from a silhouette
 
-Antes de detallar, describe al personaje en una frase y decide:
+Before adding detail, describe the character in one sentence and decide:
 
-- Forma dominante: larga, redonda, compacta, alta, baja, flotante, simétrica o asimétrica.
-- Centro de masa y postura: plantígrado pesado, cuadrúpedo bajo, bípedo erguido, volador o suspendido.
-- Tres rasgos de identidad como máximo: por ejemplo alas en abanico, cuernos ramificados y núcleo luminoso.
-- Rasgo que debe leerse a distancia: color, forma de cabeza, cola, alas o efecto mágico.
+- Dominant shape: long, round, compact, tall, low, floating, symmetric or asymmetric.
+- Center of mass and posture: heavy plantigrade, low quadruped, upright biped, flyer or suspended.
+- Three identity traits at most: for example fan wings, branching horns and a glowing core.
+- The trait that must read at a distance: color, head shape, tail, wings or magic effect.
 
-Construye primero torso y cabeza, luego extremidades y apéndices, después placas y marcas. Si es una criatura voladora, comprueba también la silueta con alas plegadas y abiertas.
+Build torso and head first, then limbs and appendages, then plates and markings. For a flying creature, also check the silhouette with wings folded and open.
 
-## Proporción y módulos
+## Proportion and modules
 
-- Relaciona cabeza, torso y extremidades con el tamaño de bloque dominante del modelo.
-- Marca articulaciones con cambios de volumen o una banda/material distinto.
-- Separa las alas del torso con una raíz articulada; no las hagas parecer parte de la espalda cuando están abiertas.
-- Da espacio visual a tentáculos, cuernos, plumas, aletas y colas. Cruces accidentales en la vista frontal hacen que la forma se vuelva confusa.
-- Mantén cara y ojos legibles. En modelos pequeños, pocos píxeles contrastantes funcionan mejor que una cara llena de microdetalle.
-- Para armadura mecánica, usa piezas escalonadas, placas superpuestas, costuras y unos pocos trazos emisivos.
-- Para criaturas orgánicas, usa bloques agrupados en masas y transiciones de valor; no conviertas cada bloque en un adorno independiente.
+- Relate head, torso and limbs to the model's dominant block size.
+- Mark joints with volume changes or a different band/material.
+- Separate wings from the torso with a jointed root; don't make them look like part of the back when open.
+- Give tentacles, horns, feathers, fins and tails visual room. Accidental crossings in the front view make the shape confusing.
+- Keep face and eyes readable. On small models, a few contrasting pixels work better than a face full of micro-detail.
+- For mechanical armor, use stepped pieces, overlapping plates, seams and a few emissive strokes.
+- For organic creatures, use blocks grouped into masses and value transitions; don't turn every block into a separate ornament.
 
-## Variantes
+## Variants
 
-Cuando el usuario pida una colección, repite una estructura común y varía solo rasgos seleccionados: tipo de cuerpo, apéndice, paleta secundaria, pose, peana o efecto. Haz que las rarezas se distingan con material y acento, no solo con saturación.
+When the user asks for a collection, repeat a common structure and vary only selected traits: body type, appendage, secondary palette, pose, pedestal or effect. Make rarities stand apart through material and accent, not only saturation.
 
-Para huevos, reliquias y objetos flotantes:
+For eggs, relics and floating objects:
 
-- Da una forma exterior clara y un núcleo o patrón central.
-- Usa una peana solo cuando ayude a contar escala, rareza o exhibición.
-- Separa el brillo del objeto y el halo de luz que proyecta.
-- En una colección, alinea tamaños y bases; cambia forma, patrón y color para comunicar niveles.
+- Give a clear outer shape and a core or central pattern.
+- Use a pedestal only when it helps tell scale, rarity or display.
+- Separate the object's own glow from the light halo it casts.
+- In a collection, align sizes and bases; change shape, pattern and color to communicate tiers.
 
-## Hojas de modelo
+## Model sheets
 
-Si se necesita fabricar o riggear el modelo, presenta como mínimo tres cuartos y lateral; añade frente, espalda y detalle de cara si la anatomía o los accesorios lo requieren. Conserva proporción y escala entre vistas. Para una ficha de criatura, indica colores dominantes, material emissive, pivotes sugeridos y expresiones o poses útiles.
+If the model must be built or rigged, present at least three-quarter and side views; add front, back and face detail if the anatomy or accessories need it. Keep proportion and scale between views. For a creature sheet, list dominant colors, emissive material, suggested pivots and useful expressions or poses.
 
-## Lectura en juego
+## In-game readability
 
-Revisa a la distancia donde jugará el usuario:
+Check at the distance the player will see it:
 
-- ¿El jugador reconoce cabeza, dirección de avance y puntos de contacto?
-- ¿La criatura se separa del fondo y de otras criaturas?
-- ¿La cola, alas o cuernos se distinguen de la silueta del torso?
-- ¿Los efectos luminosos mantienen contraste sin tapar la cara?
-- ¿La pose expresa peso, velocidad o amenaza aun sin animación?
+- Does the player recognize the head, direction of travel and contact points?
+- Does the creature stand out from the background and other creatures?
+- Do the tail, wings or horns separate from the torso silhouette?
+- Do glow effects keep contrast without covering the face?
+- Does the pose express weight, speed or threat even without animation?
 
-Usa las referencias de criaturas y accesorios en assets/visual-references/, especialmente las fichas de modelos y las capturas de criaturas en el catálogo.
+Use the creature and accessory references in assets/visual-references/, especially the model sheets and creature captures listed in the catalog.

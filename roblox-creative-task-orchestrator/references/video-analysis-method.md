@@ -1,10 +1,10 @@
-# Análisis de videos de referencia
+# Analyzing reference videos
 
-Usa esta guía si el usuario pide observar un clip, reconstruir su contenido, diagnosticar un fallo visible o comparar una reproducción con una referencia.
+Use this guide when the user asks to watch a clip, rebuild its content, diagnose a visible bug or compare a reproduction with a reference.
 
-- Consulta primero library/skills/claude-eyes/SKILL.md. Comprueba ffmpeg/ffprobe y el sistema operativo. Inspecciona el script antes de ejecutarlo; guarda los cuadros en una carpeta de trabajo adecuada y no subas el video a servicios externos sin autorización.
-- Recorre las hojas de cuadros en orden y extrae cuadros adicionales alrededor de acciones rápidas, cambios de cámara o errores. Si el audio importa, usa una herramienta que permita escucharlo; no completes lo que no sea visible/audible con una suposición.
-- Separa lo observado, lo inferido, lo verificado y lo pendiente. Registra timestamps cuando sean útiles.
-- Para comparar un bug, describe primero la secuencia reproducible y el resultado visible. No cambies el proyecto si el pedido es diagnóstico.
-- Si el usuario pide aprender una técnica, usa learn.md como referencia para valorar qué conocimiento es concreto y reusable. No escribas al vault Obsidian ni imites su proceso de instalación salvo que el usuario lo pida.
-- Si el video no puede leerse en este entorno, dilo y continúa con las imágenes fijas disponibles sin afirmar que viste el clip.
+- Check library/skills/claude-eyes/SKILL.md first. Check ffmpeg/ffprobe and the operating system. Inspect the script before running it; save the frames in a suitable working folder and don't upload the video to external services without authorization.
+- Go through the frame sheets in order and extract extra frames around fast actions, camera changes or errors. If audio matters, use a tool that can listen to it; never fill in what isn't visible/audible with a guess.
+- Separate what was observed, inferred, verified and pending. Record timestamps when useful.
+- To compare a bug, first describe the reproducible sequence and the visible result. Don't change the project if the request is a diagnosis.
+- If the user asks to learn a technique, use learn.md as a reference to judge which knowledge is concrete and reusable. Don't write to an Obsidian vault or imitate its installation process unless the user asks.
+- If the video can't be read in this environment, say so and continue with the available still images without claiming you saw the clip.

@@ -1,51 +1,51 @@
-# Lenguaje visual
+# Visual language
 
-## Firma general
+## Overall signature
 
-El lenguaje común de las referencias es un mundo de volúmenes construidos, no una textura plana de píxeles. Las formas principales son escalonadas, cúbicas o facetadas; las piezas se leen por silueta y por contraste de planos. Los detalles pequeños sirven para marcar articulaciones, placas, ojos, energía o bordes, sin cubrir toda la forma.
+The shared language of the references is a world of built volumes, not a flat pixel texture. The main shapes are stepped, cubic or faceted; pieces read through silhouette and plane contrast. Small details mark joints, plates, eyes, energy or edges without covering the whole shape.
 
-Hay dos tratamientos de superficie compatibles pero distintos:
+There are two compatible but distinct surface treatments:
 
-1. **Voxel escultórico:** grupos de bloques de tamaños relacionados, escalones visibles en el contorno, sombras de contacto, ojos y zonas luminosas; frecuente en criaturas y props.
-2. **Bloque técnico con placas:** superficies compuestas por módulos repetidos, pequeños relieves o studs, líneas negras y acentos de color; frecuente en modelos de juego y piezas mecánicas.
+1. **Sculptural voxel:** groups of related-size blocks, visible steps along the outline, contact shadows, eyes and glowing areas; common in creatures and props.
+2. **Technical block with plates:** surfaces made of repeated modules, small reliefs or studs, black lines and color accents; common in game models and mechanical pieces.
 
-Escoge uno como base para cada asset. Si los combinas, limita el segundo a armadura, accesorios o zonas focales.
+Pick one as the base for each asset. If you combine them, limit the second to armor, accessories or focal areas.
 
-## Forma y nivel de detalle
+## Shape and level of detail
 
-- Diseña la masa primaria con bloques grandes; añade bloques medianos para músculos, placas, ramas o patrones; reserva los más pequeños para cara, articulaciones y señales luminosas.
-- Usa escalones regulares para curvas voxel. Cambia la dirección o profundidad de los escalones para definir planos y evitar una silueta dentada sin intención.
-- Alterna superficies amplias y zonas densas. Deja respirar cabeza, torso, copa de árbol o edificio antes de añadir ornamentación.
-- Para siluetas delicadas (alas, tentáculos, antenas, cuernos), usa cadenas de bloques decrecientes y una punta visible.
-- Prueba el asset en silueta negra o con iluminación plana. Si se confunde, rediseña la forma antes de sumar texturas.
+- Design the primary mass with big blocks; add medium blocks for muscles, plates, branches or patterns; save the smallest for face, joints and glowing signals.
+- Use regular steps for voxel curves. Change step direction or depth to define planes and avoid an unintentionally jagged silhouette.
+- Alternate broad surfaces and dense areas. Let the head, torso, tree crown or building breathe before adding ornament.
+- For delicate silhouettes (wings, tentacles, antennae, horns), use chains of decreasing blocks and a visible tip.
+- Test the asset as a black silhouette or with flat lighting. If it is confusing, redesign the shape before adding textures.
 
-## Paleta
+## Palette
 
-Usa una base, un tono de sombra y uno de luz por material. Limita los acentos a uno o dos colores.
+Use one base, one shadow and one light tone per material. Limit accents to one or two colors.
 
-| Familia | Base sugerida | Acento sugerido | Uso |
+| Family | Suggested base | Suggested accent | Use |
 |---|---|---|---|
-| Bosque vivo | verdes hoja #279447, #56C83C | lima #B5EB54, flor rosa #E996D6 | copas, praderas y aldeas |
-| Hielo | azul claro #9DDCF2, blanco frío #E8F4F8 | cian #49D9FF, azul profundo #3B70C6 | bestias, hielo, nieve |
-| Dorado celestial | marfil #F3F1E9, oro #E7B940 | luz cálida #FFF07A, azul tela #4084BD | alas, halos, huevos y reliquias |
-| Magia violeta | carbón #171321, berenjena #3D235E | magenta #F13DFF, lavanda #C17CFF | portales, cristales, energía |
-| Fuego | carbón #201C1A, rojo oscuro #7A2419 | naranja #FF6A19, amarillo #FFD64A | bioma volcánico y jefes |
-| Tecnología oceánica | azul marino #123E77, teal #148FA8 | cian #31E8F0, blanco frío #EAF4F6 | criaturas marinas y máquinas |
+| Living forest | leaf greens #279447, #56C83C | lime #B5EB54, pink flower #E996D6 | canopies, meadows and villages |
+| Ice | light blue #9DDCF2, cold white #E8F4F8 | cyan #49D9FF, deep blue #3B70C6 | beasts, ice, snow |
+| Celestial gold | ivory #F3F1E9, gold #E7B940 | warm light #FFF07A, cloth blue #4084BD | wings, halos, eggs and relics |
+| Violet magic | charcoal #171321, eggplant #3D235E | magenta #F13DFF, lavender #C17CFF | portals, crystals, energy |
+| Fire | charcoal #201C1A, dark red #7A2419 | orange #FF6A19, yellow #FFD64A | volcanic biome and bosses |
+| Ocean tech | navy #123E77, teal #148FA8 | cyan #31E8F0, cold white #EAF4F6 | sea creatures and machines |
 
-Los hexadecimales son puntos de partida, no valores extraídos de las imágenes. Ajusta saturación y brillo a la iluminación de la escena. En una toma oscura, no subas todo el material al mismo nivel que el neón.
+The hex values are starting points, not values sampled from the images. Adjust saturation and brightness to the scene's lighting. In a dark shot, don't push every material to the same level as the neon.
 
-## Luz, contorno y atmósfera
+## Light, outline and atmosphere
 
-- **Showcase de modelo:** fondo gris azulado o verde pálido, luz grande desde arriba/lateral, sombra de contacto clara y suficiente contraste para leer el volumen. Una cuadrícula de estudio puede ayudar a comunicar escala.
-- **Día de aventura:** cielo azul, horizonte alto o visible, luz cálida, sombras largas suaves y vegetación saturada. Mantén legible el detalle del terreno.
-- **Atardecer:** base cálida naranja/arena, contraluz en siluetas y luces puntuales. La distancia puede perder contraste con bruma ligera.
-- **Noche mágica:** fondo azul-violeta o casi negro, siluetas profundas y pocos emisivos muy brillantes. Añade bloom, niebla y partículas como capas controladas.
-- **Contorno:** usa un filo oscuro o coloreado con grosor consistente para separar el personaje del fondo. Algunas referencias muestran borde pixelado oscuro; otras usan un borde azul eléctrico. Escoge según la paleta y mantenlo fino para no convertir el modelo en una pegatina.
-- **Sombras:** deben anclar las piezas. Sombras grandes ayudan a dar escala; evita que atraviesen la cara o borren detalles esenciales.
+- **Model showcase:** bluish-gray or pale green background, large light from above/side, clear contact shadow and enough contrast to read the volume. A studio grid can help communicate scale.
+- **Adventure day:** blue sky, high or visible horizon, warm light, soft long shadows and saturated vegetation. Keep terrain detail readable.
+- **Sunset:** warm orange/sand base, backlit silhouettes and point lights. Distance can lose contrast with light haze.
+- **Magic night:** blue-violet or near-black background, deep silhouettes and a few very bright emissives. Add bloom, fog and particles as controlled layers.
+- **Outline:** use a dark or colored rim with consistent thickness to separate the character from the background. Some references show a dark pixelated edge; others use an electric-blue rim. Choose according to the palette and keep it thin so the model doesn't look like a sticker.
+- **Shadows:** they must anchor the pieces. Large shadows help sell scale; avoid them crossing the face or erasing essential detail.
 
-## Presentación
+## Presentation
 
-- En un render de asset, muestra tres cuartos y un plano lateral si la forma tiene alas, cola, tentáculos o apéndices.
-- En un entorno, usa primer plano para profundidad, foco en plano medio y una silueta reconocible en el fondo.
-- Las secuencias de varias vistas deben conservar encuadre, escala, iluminación y fondo.
-- Elige fondo acorde al propósito: neutral para revisar el modelo; cielo y terreno para mostrarlo en juego; oscuro para magia luminosa.
+- In an asset render, show three-quarter and a side view if the shape has wings, tail, tentacles or appendages.
+- In an environment, use a foreground for depth, focus in the midground and a recognizable silhouette in the background.
+- Multi-view sequences must keep framing, scale, lighting and background.
+- Choose the background for the purpose: neutral to review the model; sky and terrain to show it in-game; dark for glowing magic.
