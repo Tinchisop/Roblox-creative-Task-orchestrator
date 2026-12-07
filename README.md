@@ -62,7 +62,7 @@ cd Roblox-creative-Task-orchestrator
 ./install.sh
 ```
 
-By default it installs for Claude Code (`~/.claude/skills/`). For Codex: `.\install.ps1 -Target codex` or `./install.sh codex`. For both: `all`. If a previous version exists it is kept as a `.bak-<date>` backup.
+By default it installs for Claude Code (`~/.claude/skills/`). For Codex: `.\install.ps1 -Target codex` or `./install.sh codex`. For both: `all`. If a previous version exists it is moved to `skills-backup/` next to the skills folder (outside it, so the agent does not load it twice).
 
 ### Manual
 

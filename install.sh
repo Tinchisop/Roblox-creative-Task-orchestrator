@@ -20,7 +20,8 @@ for root in "${roots[@]}"; do
   dest="$root/$name"
   mkdir -p "$root"
   if [ -e "$dest" ]; then
-    backup="$dest.bak-$(date +%Y%m%d-%H%M%S)"
+    mkdir -p "$(dirname "$root")/skills-backup"
+    backup="$(dirname "$root")/skills-backup/$name-$(date +%Y%m%d-%H%M%S)"
     mv "$dest" "$backup"
     echo "Previous version backed up to $backup"
   fi

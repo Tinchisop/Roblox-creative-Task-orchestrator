@@ -20,7 +20,9 @@ foreach ($root in $roots) {
     $dest = Join-Path $root $name
     New-Item -ItemType Directory -Force -Path $root | Out-Null
     if (Test-Path $dest) {
-        $backup = "$dest.bak-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
+        $backupRoot = Join-Path (Split-Path $root -Parent) 'skills-backup'
+        New-Item -ItemType Directory -Force -Path $backupRoot | Out-Null
+        $backup = Join-Path $backupRoot "$name-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
         Move-Item $dest $backup
         Write-Host "Previous version backed up to $backup"
     }
