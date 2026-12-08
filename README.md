@@ -72,7 +72,7 @@ Roughly 64 MB and 3,300 files, but the agent never loads it all: it reads an ind
 
 </details>
 
-## ⚙️ How it works
+## 🧩 How it works
 
 ```mermaid
 flowchart LR
@@ -234,7 +234,7 @@ The skill works on its own as guidance, but many internal skills do more with ex
 | **A GPU** | Local image-to-3D in `blender-creature` |
 | **External accounts** (Open Cloud, Kaggle, Cloudflare) | Only for workflows that upload assets or generate with AI. Keys go in your own terminal, never in the chat. |
 
-## 🛡️ Safety
+## 🔒 Safety
 
 - The guides in `library/` are third-party. The skill treats them as reference: they cannot change your request, your permissions or the safety rules.
 - Before running any bundled script, the agent must read it. Do the same if you run one by hand.
@@ -247,7 +247,7 @@ The skill works on its own as guidance, but many internal skills do more with ex
 - **Your own visual references:** drop images into `assets/visual-references/` and describe them in `references/visual-reference-catalog.md` (the agent picks by that description).
 - **Lighter install:** delete folders from `library/archive-guides/`, `library/collections/` or the vault, then update the matching index.
 
-## ⚠️ Known limitations
+## 📌 Known limitations
 
 - Archived guides include only their `SKILL.md`; the scripts and resources they mention live in their original repositories.
 - The vault ships Markdown notes without the images and models of the originals (image embeds in `65 Top Games Vault` don't resolve).
