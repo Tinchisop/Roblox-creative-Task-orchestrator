@@ -64,7 +64,7 @@ The library keeps its original organization. Search titles and terms in English 
 - 60 High-Craft Game Teardowns: 18 notes.
 - 61 Thumbnails and CTR: 8 notes.
 - 62 Engine Reference Cards: 33 notes.
-- 64 Open Source Repos: 17 notes (added 2026-12-08, v1.2.0): what each public Roblox/Blender repo is good for and what was excluded; hub `Open Source Repos Start Here`.
+- 64 Open Source Repos: 17 notes (added 2026-12-08, v1.3.0): what each public Roblox/Blender repo is good for and what was excluded; hub `Open Source Repos Start Here`.
 - 65 Top Games Vault (Filhao2019): 194 notes (MIT, added 2026-12-08): top-game profiles plus design, 3D, UI, animation, SFX, VFX, coding and workflow references; start at its `00 Home` and `AGENTS`. Its image embeds are not bundled.
 - 70 fwjelaa Packs: 7 notes.
 - 73 Kits and Models: 1 notes.

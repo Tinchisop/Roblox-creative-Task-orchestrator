@@ -1,6 +1,6 @@
 # Collections, agents and open-source repos
 
-Material added in v1.2.0 from public repositories. Everything bundled here is MIT (license copies in references/sources/licenses/<owner>_<repo>/) except SyphoDev's skills and agents, which use the SyphoDev free license. Read the vault hub `library/knowledge-vault/64 Open Source Repos/Open Source Repos Start Here.md` first: it says which repo fits which task and which repos were left out.
+Material added in v1.3.0 from public repositories. Everything bundled here is MIT (license copies in references/sources/licenses/<owner>_<repo>/) except SyphoDev's skills and agents, which use the SyphoDev free license. Read the vault hub `library/knowledge-vault/64 Open Source Repos/Open Source Repos Start Here.md` first: it says which repo fits which task and which repos were left out.
 
 ## library/collections/
 

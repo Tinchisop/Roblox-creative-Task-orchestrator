@@ -19,7 +19,7 @@ Instead of installing 30 separate skills that step on each other, you install on
 
 Roughly 64 MB, about 3,300 files.
 
-## What's new in v1.2.0
+## What's new in v1.3.0
 
 Reviewed 23 public Roblox/Blender repos and kept what helps:
 

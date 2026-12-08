@@ -49,7 +49,7 @@ Use them to compare hierarchy, icons, cards or interaction when the request call
 - Advanced Dynamic Movement System V4.1 (1).rbxl; OnePieceKit.rbxl; redcube (1).rbxl; Rivals Modded (1) (1).rbxl; Smash Eggs For Animals v7 (Newest).rbxl
 - Throw Food For Animals: attached folder, no visible files during inspection.
 
-## Public repositories (v1.2.0)
+## Public repositories (v1.3.0)
 
 The MIT parts of several public repos are bundled in library/collections/, library/agents/ and the vault (see references/collections-index.md). Repos with GPL, research-only or unclear licenses are described in `library/knowledge-vault/64 Open Source Repos/` but not copied: fetch them from their own GitHub page and check their license before using them. Never download RBXL archives or "free tool" executables without inspecting them; one listed repo (DataForge-Lua) was excluded as a likely malware lure.
 

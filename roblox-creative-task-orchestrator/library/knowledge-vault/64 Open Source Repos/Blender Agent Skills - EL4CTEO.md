@@ -1,6 +1,6 @@
 ---
 tags: [blender, ai-skills, rigging, retopology, baking, geometry-nodes, npr, type/reference, area/3d, level/intermediate]
-source: "github.com/EL4CTEO/blender-skills v1.2.0, reviewed 2026-12-08"
+source: "github.com/EL4CTEO/blender-skills v1.3.0, reviewed 2026-12-08"
 ---
 # Blender Agent Skills - EL4CTEO
 
