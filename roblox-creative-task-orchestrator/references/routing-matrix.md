@@ -26,7 +26,7 @@ Choose by the requested result, not by surface keyword matches. Combine only the
 | Sound, ambience, footsteps, interface | roblox-sfx | Audio guides from the archived index if more sound design is needed | SFX (2).zip if an existing sound must be located |
 | AI-generated texture for an asset | roblox-texture-gen if Studio MCP and its workflow are available | blender-uv-texturing and roblox-asset-import to apply/import | Surface, palette, size and target asset |
 | Turning a reference or image into a model | roblox-3d-model or the make-model guide, depending on the available method | blender-modeling, materials, export, asset import | Orthographic capture(s); use several angles when precise geometry is needed |
-| Learning from a video / documenting a technique | claude-eyes to inspect frames; references/video-analysis-method.md as the adapted method | The Roblox/Blender skill for the topic | Attached video and references/video-analysis-method.md; separate observed, inferred, verified and pending |
+| Learning from a video / documenting a technique | learn-from-videos (protocol and vault integration), with claude-eyes to inspect frames | The Roblox/Blender skill for the topic | Attached video; 63 Video Lessons hub to avoid duplicates; separate observed, inferred, verified and pending |
 
 ## Resolving overlaps
 

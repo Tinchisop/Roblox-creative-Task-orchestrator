@@ -236,5 +236,5 @@ The point is predictability: players learn that Friday means something new, and 
 
 <!-- related:start -->
 ## Related
-[[Update Cadence and Hype Cycles]] · [[Event Calendars and Content Planning]] · [[Monetization Overview]] · [[Ads and Rewarded Video]] · [[Thumbnails Icons and Store Page]] · [[Robux Price Points and Offer Design]] · [[Pricing and Store Design]] · [[Subscriptions and Premium Payouts]]
+[[Update Cadence and Hype Cycles]] · [[Event Calendars and Content Planning]] · [[Monetization Overview]] · [[Ads and Rewarded Video]] · [[Thumbnails Icons and Store Page]] · [[Robux Price Points and Offer Design]] · [[Pricing and Store Design]] · [[Subscriptions and Premium Payouts]] · [[Short Gameplay Cutscenes, Event Intros and Skill-Check Minigames]]
 <!-- related:end -->

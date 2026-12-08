@@ -9,6 +9,7 @@ This skill is a compilation. The router (SKILL.md, references/routing-matrix.md 
 | roblox-3d-model, roblox-animation, roblox-build-orchestrator, roblox-code, roblox-map, roblox-sfx, roblox-texture-gen, roblox-ui, roblox-vfx | SyphoDev (SyphoDev YouTube channel) | SyphoDev free license: use and modification allowed, free sharing with a link to the channel; selling them or putting them in a paid bundle is forbidden. Text in references/sources/licenses/roblox-ai-skills-main/LICENSE.txt. Fredoka fonts under SIL OFL 1.1. |
 | roblox-anti-exploit-review, roblox-asset-import, roblox-datastore-safety, roblox-debugging, roblox-monetization-compliance, roblox-performance-audit, roblox-secure-remotes | fwjelaa (FWJ STUDIOS), "fwjelaa vault" | CC BY 4.0 |
 | claude-eyes | fwjelaa (FWJ STUDIOS) | Free skill from the author; credit fwjelaa |
+| learn-from-videos | Written for this repository (adapted from the user's /learn protocol) | Same terms as the router |
 | roblox-vfx-animation | roblox-vfx-animation contributors | MIT (see its LICENSE and third_party/) |
 | roblox-simulator-ui (includes Simulator-UI-Starter.rbxlx) | Kit and style by Santchez (@santchez_as) | No explicit license in the package; the author's credit is kept |
 | blender-* (9 skills), roblox-blender, stud-asset-pack | .skill packages contributed by the person who assembled this compilation | No explicit license in the package |
@@ -36,6 +37,8 @@ Only each guide's SKILL.md was copied. Original licenses in references/sources/l
 ## Knowledge vault (library/knowledge-vault/)
 
 1,633 notes from "fwjelaa vault" © 2026 fwjelaa, under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. License copy in references/sources/licenses/fwjelaa-vault-0.1.0/LICENSE.md. Short quotes from the Roblox documentation inside the notes are CC BY 4.0 © Roblox Corporation. The vault's images, models and binary packs were not included.
+
+The 13 notes in library/knowledge-vault/63 Video Lessons/ were written for this repository from frame-by-frame analysis of public videos (UI kits, TikTok clips). They describe techniques and timing in our own words; no art, audio or code from those videos is included.
 
 ## Visual references (assets/visual-references/)
 

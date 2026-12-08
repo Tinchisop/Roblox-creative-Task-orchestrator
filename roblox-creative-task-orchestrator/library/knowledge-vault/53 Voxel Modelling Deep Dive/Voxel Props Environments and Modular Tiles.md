@@ -223,5 +223,5 @@ Goal: a forest zone kit with grass plateaus, cliffs one tile high, and a dirt pa
 
 <!-- related:start -->
 ## Related
-[[Environment and Level Pipeline]] · [[Voxel Art - Studs Outlines and Style Kits]] · [[Noise Functions and Terrain Generation]] · [[Voxel Characters - Proportions Joints and Rigging]] · [[Voxel and Blocky Modeling]] · [[Voxel Chibi Heroes - Class Roster and Rarity Ladder]]
+[[Environment and Level Pipeline]] · [[Voxel Art - Studs Outlines and Style Kits]] · [[Noise Functions and Terrain Generation]] · [[Voxel Characters - Proportions Joints and Rigging]] · [[Voxel and Blocky Modeling]] · [[Voxel Chibi Heroes - Class Roster and Rarity Ladder]] · [[AI World Building - Voxel Lanes, Island Chains and Hub Clearings]]
 <!-- related:end -->

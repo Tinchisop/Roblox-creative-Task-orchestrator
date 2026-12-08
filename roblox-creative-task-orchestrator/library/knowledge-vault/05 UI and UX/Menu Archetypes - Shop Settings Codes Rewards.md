@@ -295,5 +295,5 @@ See also: [[UI Design Systems]], [[HUD Design]], [[Pricing and Store Design]], [
 
 <!-- related:start -->
 ## Related
-[[Settings Menu Design for Roblox - Layout, Controls and Motion]] · [[Gamepad and Console UX]] · [[Responsive UI for Phone Tablet Console and PC]] · [[Tutorial Step Design Patterns - Teach by Doing]] · [[Notification and Toast Systems]] · [[Designing Roblox UI in Figma - Frames, Safe Areas and Tokens]] · [[Onboarding and FTUE - Tutorials That Keep Players]] · [[Layout - Scale Offset and Constraints]]
+[[Settings Menu Design for Roblox - Layout, Controls and Motion]] · [[Gamepad and Console UX]] · [[Responsive UI for Phone Tablet Console and PC]] · [[Tutorial Step Design Patterns - Teach by Doing]] · [[Notification and Toast Systems]] · [[Designing Roblox UI in Figma - Frames, Safe Areas and Tokens]] · [[Onboarding and FTUE - Tutorials That Keep Players]] · [[Layout - Scale Offset and Constraints]] · [[Simulator HUD Kit Anatomy - Panels, Toasts and Teleport Wipe]]
 <!-- related:end -->

@@ -154,5 +154,5 @@ Twenty-eight players in a plaza is a crowd big enough to feel lively and small e
 
 <!-- related:start -->
 ## Related
-[[Teardown - Fling Things and People]] · [[Teardown - Ride A Pet]] · [[Teardown - Build A Boat For Treasure]] · [[Teardown - Sol's RNG]] · [[Teardown - Natural Disaster Survival]] · [[Teardown - Bee Swarm Simulator]] · [[Teardown - Tower of Hell]] · [[Teardown - Escape Tsunami for Brainrots]]
+[[Teardown - Fling Things and People]] · [[Teardown - Ride A Pet]] · [[Teardown - Build A Boat For Treasure]] · [[Teardown - Sol's RNG]] · [[Teardown - Natural Disaster Survival]] · [[Teardown - Bee Swarm Simulator]] · [[Teardown - Tower of Hell]] · [[Teardown - Escape Tsunami for Brainrots]] · [[Top Donator Shrine - Donation Leaderboards with a Live Statue]]
 <!-- related:end -->

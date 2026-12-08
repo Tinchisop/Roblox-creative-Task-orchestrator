@@ -8,7 +8,7 @@ The large originals stay wherever they were on the machine of the person who ass
 - claude-eyes-v1.zip is included as library/skills/claude-eyes/ for video analysis tasks.
 - The packages are listed in references/internal-skill-catalog.md.
 - Skill collections arrived inside ZIPs and their selected SKILL.md files are in library/archive-guides/, indexed in references/archive-skill-index.md. Those copies do not include the scripts or materials that came with the original guides.
-- fwjelaa-vault-0.1.0.zip contributed 1,633 Markdown notes, included in library/knowledge-vault/; its images, models and other media were not copied. The original ZIP is still needed for those binaries.
+- fwjelaa-vault-0.1.0.zip contributed 1,633 Markdown notes, included in library/knowledge-vault/ (the vault now has 1,646 with the 13 notes of 63 Video Lessons); its images, models and other media were not copied. The original ZIP is still needed for those binaries.
 
 ## Delivered skill collections and pipelines
 

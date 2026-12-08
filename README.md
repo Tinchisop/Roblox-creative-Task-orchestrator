@@ -1,6 +1,6 @@
 # Roblox Creative Task Orchestrator
 
-One skill for AI coding agents (Claude Code, Codex and compatible tools) that bundles everything you need to make **Roblox** games with **Roblox Studio** and **Blender**: Luau code, maps, 3D models, UI, animation, VFX, sound, data, security, monetization, cutscenes and video analysis.
+One skill for AI coding agents (Claude Code, Codex and compatible tools) that bundles everything you need to make **Roblox** games with **Roblox Studio** and **Blender**: Luau code, maps, 3D models, UI, animation, VFX, sound, data, security, monetization, cutscenes, video analysis and **learning new techniques from videos**.
 
 Instead of installing 30 separate skills that step on each other, you install one. It reads your request, splits it into subtasks and opens **only** the guide each part needs, in the right order.
 
@@ -10,9 +10,9 @@ Instead of installing 30 separate skills that step on each other, you install on
 |---|---|
 | `SKILL.md` | The router: the workflow the agent follows on every request. |
 | `references/` | Routing matrix (which guide to use for what), catalogs, indexes and license credits. |
-| `library/skills/` | 30 full skills with their scripts and references (code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis). |
+| `library/skills/` | 31 full skills with their scripts and references (code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis, learning from videos). |
 | `library/archive-guides/` | 274 extra guides from 16 collections (Blender, Roblox Suite, RoClicks, Scenario, fwjelaa and more). Only each guide's SKILL.md. |
-| `library/knowledge-vault/` | 1,633 notes from the "fwjelaa vault" about Roblox: Luau, networking, DataStores, UI, VFX, animation, physics, game design, monetization, live ops and more. |
+| `library/knowledge-vault/` | 1,646 notes: 1,633 from the "fwjelaa vault" about Roblox (Luau, networking, DataStores, UI, VFX, animation, physics, game design, monetization, live ops and more) plus `63 Video Lessons`, 13 notes learned from 41 videos. |
 | `assets/visual-references/` | 37 voxel-style reference images (from the Expedición Prisma project). |
 
 Roughly 58 MB, about 2,300 files.
@@ -38,9 +38,33 @@ So the agent never loads 60 MB of guides per answer: it reads the index, chooses
 - "Make me a voxel pet and bring it into Studio" → `roblox-3d-model` → `blender-export` → `roblox-asset-import`.
 - "Add a double-coins game pass" → `roblox-monetization-compliance` + `roblox-datastore-safety`.
 - "Watch this video and recreate the effect" → `claude-eyes` + `roblox-vfx`.
+- "Learn from these 10 TikToks and save what's useful" → `learn-from-videos` + `claude-eyes`, writing into `63 Video Lessons`.
 - "Make an intro cutscene" → archived `make-cutscene` guide + `roblox-animation`.
 
 It works in any language: ask in English, Spanish or anything else and it answers in your language.
+
+## Teaching it with videos
+
+The skill can grow. Send the agent videos (YouTube links, TikToks or local screen recordings) and ask it to learn from them. The `learn-from-videos` skill makes frame sheets with `claude-eyes`, groups the clips by technique, and writes **only new, reusable knowledge** into `library/knowledge-vault/63 Video Lessons/`. It improves existing notes instead of duplicating them, and labels every claim:
+
+| Label | Meaning |
+|---|---|
+| OBSERVED | Seen or heard in the video |
+| INFERRED | Technical judgement, not shown in the video |
+| VERIFIED | Tested in a test place or confirmed in official docs |
+| PENDING | Could not be determined (e.g. audio without a transcriber) |
+
+### How to send videos so it learns the most
+
+- **Process over results.** Videos that show the steps (Properties panel, Explorer, code, curve editor, the prompt itself) teach far more than finished showcases.
+- **One topic per clip, 10-90 s.** For long tutorials, send the link plus the timestamps you care about.
+- **Say what to learn.** One line per video: "the reveal timing", "the shop layout", "how the trail fades".
+- **Clean sources.** Original recordings or YouTube links beat re-uploads with burned-in captions and music; 720p or more.
+- **Narration needs audio.** YouTube captions work out of the box; for local files install Whisper so the voice can be transcribed.
+- **Project files beat videos.** If the creator shares an `.rbxl`, `.rbxm`, prompt or script, send it too.
+- **Group batches by theme** (all UI, all VFX) and afterwards let the agent rebuild 2-3 techniques in a test place, which is the only way they become VERIFIED.
+
+Hype edits ("made in one prompt"), hidden prompts ("full prompt in my Discord") and fan art of existing franchises teach the least.
 
 ## Installation
 

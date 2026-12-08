@@ -58,6 +58,7 @@ The library keeps its original organization. Search titles and terms in English 
 - 55 Modelling Nuance and Readability: 9 notes.
 - 56 Field Notes: 22 notes.
 - 57 API and Concept Atlas: 310 notes.
+- 63 Video Lessons: 13 notes (added 2026-12-07 with /aprender; UI kit, system showcase, AI-built creatures/worlds and VFX beat videos, see its hub).
 - 58 Player QoL and Game Tweaks: 29 notes.
 - 59 Viral and Trend Game Teardowns: 17 notes.
 - 60 High-Craft Game Teardowns: 18 notes.

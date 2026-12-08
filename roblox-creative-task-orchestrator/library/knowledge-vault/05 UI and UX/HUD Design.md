@@ -283,5 +283,5 @@ See also: [[Safe Areas and Insets]], [[Responsive UI for Phone Tablet Console an
 
 <!-- related:start -->
 ## Related
-[[UI Asset Pipeline]] · [[Settings Menu Design for Roblox - Layout, Controls and Motion]] · [[Gamepad and Console UX]] · [[UI Layout Objects - Lists Grids and Pages]] · [[UI Motion Language and Timing]] · [[Designing Roblox UI in Figma - Frames, Safe Areas and Tokens]] · [[Declarative UI - React-Lua and Fusion]] · [[Touch Gestures - Pinch, Pan, Swipe and Long Press]] · [[Off-Screen Objective Markers and Waypoint Arrows]]
+[[UI Asset Pipeline]] · [[Settings Menu Design for Roblox - Layout, Controls and Motion]] · [[Gamepad and Console UX]] · [[UI Layout Objects - Lists Grids and Pages]] · [[UI Motion Language and Timing]] · [[Designing Roblox UI in Figma - Frames, Safe Areas and Tokens]] · [[Declarative UI - React-Lua and Fusion]] · [[Touch Gestures - Pinch, Pan, Swipe and Long Press]] · [[Off-Screen Objective Markers and Waypoint Arrows]] · [[Simulator HUD Kit Anatomy - Panels, Toasts and Teleport Wipe]]
 <!-- related:end -->

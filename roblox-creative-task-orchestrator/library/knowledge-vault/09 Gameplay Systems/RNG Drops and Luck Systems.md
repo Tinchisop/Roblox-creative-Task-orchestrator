@@ -266,5 +266,5 @@ Roblox's rules on paid random items (items bought with Robux, directly or throug
 
 <!-- related:start -->
 ## Related
-[[Pity Timer]] · [[Drop Tables Rarity and Pity Systems]] · [[Paid Random Items and Odds Disclosure in Practice]] · [[Quests and Objectives]] · [[Damage Formula Pipeline - Armor, Resistances, Crits and Order of Operations]] · [[Combat Systems Architecture]]
+[[Pity Timer]] · [[Drop Tables Rarity and Pity Systems]] · [[Paid Random Items and Odds Disclosure in Practice]] · [[Quests and Objectives]] · [[Damage Formula Pipeline - Armor, Resistances, Crits and Order of Operations]] · [[Combat Systems Architecture]] · [[Reward Reveals - Silhouettes, Odds Callouts, Hatches and Pass Unlocks]]
 <!-- related:end -->

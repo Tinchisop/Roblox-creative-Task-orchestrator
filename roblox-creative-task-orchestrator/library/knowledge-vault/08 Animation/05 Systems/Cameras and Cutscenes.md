@@ -252,5 +252,5 @@ The senior trade-off: cinematic camera work sells moments, but every second of t
 
 <!-- related:start -->
 ## Related
-[[Layering Camera Feedback on the Default Camera]] · [[Ability Kits Architecture]] · [[First-Person Viewmodels - Arms Rig, Sway and Camera Binding]] · [[VFX Timing with Animation]] · [[Hit Reactions Stagger and Hit-Stop]] · [[Emotes and Social Animation]] · [[Weapon and Combat Animation]] · [[Custom Locomotion Controller Design]] · [[Enemy and NPC Animation]]
+[[Layering Camera Feedback on the Default Camera]] · [[Ability Kits Architecture]] · [[First-Person Viewmodels - Arms Rig, Sway and Camera Binding]] · [[VFX Timing with Animation]] · [[Hit Reactions Stagger and Hit-Stop]] · [[Emotes and Social Animation]] · [[Weapon and Combat Animation]] · [[Custom Locomotion Controller Design]] · [[Enemy and NPC Animation]] · [[Short Gameplay Cutscenes, Event Intros and Skill-Check Minigames]]
 <!-- related:end -->

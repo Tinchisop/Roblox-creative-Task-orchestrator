@@ -1,6 +1,6 @@
 # Included standalone skills
 
-The folders under library/skills/ hold 30 self-contained guides: the 29 contributed .skill packages plus claude-eyes, extracted from claude-eyes-v1.zip. Open a folder's SKILL.md only when the matrix says it helps with the request. Its local references/scripts are part of that copy; do not run scripts or external dependencies without inspecting them and checking that they apply.
+The folders under library/skills/ hold 31 self-contained guides: the 29 contributed .skill packages, claude-eyes (extracted from claude-eyes-v1.zip) and learn-from-videos (written for this repository). Open a folder's SKILL.md only when the matrix says it helps with the request. Its local references/scripts are part of that copy; do not run scripts or external dependencies without inspecting them and checking that they apply.
 
 ## Orchestration
 
@@ -43,5 +43,6 @@ The folders under library/skills/ hold 30 self-contained guides: the 29 contribu
 - roblox-vfx-animation: integrating VFX and animation with Roblox Studio.
 - roblox-sfx: finding and wiring sound in Roblox, subject to the available tools and permissions.
 - claude-eyes: local video analysis through frame sheets, useful for timing, visual bugs and rebuilding sequences.
+- learn-from-videos: turns videos into vault notes (group by technique, certainty labels, no duplicates, hub/index updates) and tells the user how to send videos that teach the most.
 
 Names match library/skills/<name>/SKILL.md. The full description and local resources are in that folder. For extra guides that only came inside ZIPs, check references/archive-skill-index.md and read only the chosen guide.

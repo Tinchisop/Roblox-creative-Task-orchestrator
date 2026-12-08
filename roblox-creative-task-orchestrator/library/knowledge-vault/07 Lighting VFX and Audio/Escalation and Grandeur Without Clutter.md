@@ -111,5 +111,5 @@ Escalation is not "add more each beat". Measure peak particles, parts, beams and
 
 <!-- related:start -->
 ## Related
-[[VFX Previews in Blender for Roblox - Colour and Framing]] · [[Elemental VFX Kits - Fire, Ice, Earth, Water, Wind and Lightning]] · [[Projectile VFX - Muzzle, Travel and Impact]] · [[Ice Ball Cast to Explosion - Approved Recipe]] · [[Designing VFX Textures and Flipbooks in Figma]] · [[Auras, Shields and Status Effects]] · [[Beams and Trails]] · [[AoE Telegraphs - Readable Ground Warnings]]
+[[VFX Previews in Blender for Roblox - Colour and Framing]] · [[Elemental VFX Kits - Fire, Ice, Earth, Water, Wind and Lightning]] · [[Projectile VFX - Muzzle, Travel and Impact]] · [[Ice Ball Cast to Explosion - Approved Recipe]] · [[Designing VFX Textures and Flipbooks in Figma]] · [[Auras, Shields and Status Effects]] · [[Beams and Trails]] · [[AoE Telegraphs - Readable Ground Warnings]] · [[Ultimates, Finishers and Catch Cinematics - Beat Sheets from AI VFX Clips]]
 <!-- related:end -->
