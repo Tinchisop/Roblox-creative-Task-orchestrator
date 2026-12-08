@@ -75,7 +75,7 @@ Roughly 64 MB and 3,300 files, but the agent never loads it all: it reads an ind
 ## 🧩 How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A([Your request]) --> B{{"Router<br/>SKILL.md"}}
     B --> C["routing-matrix.md<br/>task → skill"]
     C --> D["34 full skills"]
