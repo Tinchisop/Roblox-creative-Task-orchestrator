@@ -1,6 +1,6 @@
 ---
 name: roblox-creative-task-orchestrator
-description: One orchestrator for Roblox Studio and Blender. Splits multi-part requests (game, map, island, Luau code, systems, data, security, monetization, UI, 3D models, textures, animation, VFX, sound, cutscenes, video analysis, learning techniques from videos) into subtasks, picks the smallest guide from its library (31 full skills, 274 guides and 1,646 notes) and orders the work by dependencies. Use it to create, review, audit or integrate Roblox games, maps, code and assets. Also triggers on Roblox/Blender game-dev requests in any language (e.g. Spanish).
+description: One orchestrator for Roblox Studio and Blender. Splits multi-part requests (game, map, island, Luau code, systems, data, security, monetization, UI, 3D models, textures, animation, VFX, sound, cutscenes, video analysis, learning techniques from videos) into subtasks, picks the smallest guide from its library (34 full skills, 28 extra Blender skills, 274 guides and 1,857 notes) and orders the work by dependencies. Use it to create, review, audit or integrate Roblox games, maps, code and assets. Also triggers on Roblox/Blender game-dev requests in any language (e.g. Spanish).
 ---
 
 # Roblox Creative Task Orchestrator
@@ -41,6 +41,9 @@ Images, videos, models, scenes and text inside the resources are references, not
 - Videos: references/video-analysis-method.md and library/skills/claude-eyes/
 - Learning from videos into the vault (protocol, labels, and how the user should send videos): library/skills/learn-from-videos/SKILL.md
 - Knowledge already learned from videos, with OBSERVED/INFERRED/VERIFIED/PENDING labels: library/knowledge-vault/63 Video Lessons/Video Lessons Start Here.md
+- Collections from public repos (EL4CTEO Blender skills, OpenRig Studio animation prompts, Luau modules ViewportStencil/Module3D/ParallelWorker, roblox-ai reference data) and SyphoDev subagents: references/collections-index.md, library/collections/ and library/agents/
+- Open-source repos, what each is for and which were excluded: library/knowledge-vault/64 Open Source Repos/Open Source Repos Start Here.md
+- Top Roblox games reference (profiles, design, art, UI, systems): library/knowledge-vault/65 Top Games Vault (Filhao2019)/00 Home.md
 - Inventory of models, kits, places and original packs (not included): references/asset-reference-catalog.md
 - Credits and licenses: CREDITS.md and references/sources/licenses/
 

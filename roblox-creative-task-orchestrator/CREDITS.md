@@ -6,11 +6,12 @@ This skill is a compilation. The router (SKILL.md, references/routing-matrix.md 
 
 | Skills | Author / source | License |
 |---|---|---|
-| roblox-3d-model, roblox-animation, roblox-build-orchestrator, roblox-code, roblox-map, roblox-sfx, roblox-texture-gen, roblox-ui, roblox-vfx | SyphoDev (SyphoDev YouTube channel) | SyphoDev free license: use and modification allowed, free sharing with a link to the channel; selling them or putting them in a paid bundle is forbidden. Text in references/sources/licenses/roblox-ai-skills-main/LICENSE.txt. Fredoka fonts under SIL OFL 1.1. |
+| roblox-3d-model, roblox-animation, roblox-build-orchestrator, roblox-code, roblox-map, roblox-sfx, roblox-texture-gen, roblox-ui, roblox-vfx, create-roblox-game, roblox-skills-setup (and the 7 agents in library/agents/syphodev/) | SyphoDev (github.com/SyphoDev-yt/roblox-ai-skills) (SyphoDev YouTube channel) | SyphoDev free license: use and modification allowed, free sharing with a link to the channel; selling them or putting them in a paid bundle is forbidden. Text in references/sources/licenses/roblox-ai-skills-main/LICENSE.txt. Fredoka fonts under SIL OFL 1.1. |
 | roblox-anti-exploit-review, roblox-asset-import, roblox-datastore-safety, roblox-debugging, roblox-monetization-compliance, roblox-performance-audit, roblox-secure-remotes | fwjelaa (FWJ STUDIOS), "fwjelaa vault" | CC BY 4.0 |
 | claude-eyes | fwjelaa (FWJ STUDIOS) | Free skill from the author; credit fwjelaa |
 | learn-from-videos | Written for this repository (adapted from the user's /learn protocol) | Same terms as the router |
 | roblox-vfx-animation | roblox-vfx-animation contributors | MIT (see its LICENSE and third_party/) |
+| blender-creature | UIverse (github.com/VynoxGames/claude-roblox-blender-skill-uiverse) | MIT (LICENSE in its folder and references/sources/licenses/VynoxGames_claude-roblox-blender-skill-uiverse/) |
 | roblox-simulator-ui (includes Simulator-UI-Starter.rbxlx) | Kit and style by Santchez (@santchez_as) | No explicit license in the package; the author's credit is kept |
 | blender-* (9 skills), roblox-blender, stud-asset-pack | .skill packages contributed by the person who assembled this compilation | No explicit license in the package |
 
@@ -34,9 +35,26 @@ Only each guide's SKILL.md was copied. Original licenses in references/sources/l
 | roblox-game-skill-main | Author of the original repository | No explicit license |
 | voxel-game-art | Package by the person who assembled this compilation | No explicit license |
 
+## Collections from public repositories (library/collections/)
+
+Copied with their license file; copies also in references/sources/licenses/<owner>_<repo>/.
+
+| Folder | Source | License |
+|---|---|---|
+| el4cteo-blender-skills | EL4CTEO, github.com/EL4CTEO/blender-skills | MIT |
+| openrig-studio (prompts, examples, docs) | OpenRig Studio contributors, github.com/hildlabs/openrig-studio | MIT |
+| luau-modules/ViewportStencil | Aziorux (Sebas_Devv), github.com/sebasvcx/ViewportStencil | MIT |
+| luau-modules/Module3D | TheNexusAvenger, github.com/TheNexusAvenger/Module3D | MIT |
+| luau-modules/ParallelWorker | Max G. (MaximumADHD), github.com/MaximumADHD/Roblox-Parallel-Worker | MIT |
+| roblox-ai-refs (text files only, no game art) | Isaiah Boyd, github.com/isaiahagi/roblox-ai | MIT |
+
 ## Knowledge vault (library/knowledge-vault/)
 
 1,633 notes from "fwjelaa vault" © 2026 fwjelaa, under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. License copy in references/sources/licenses/fwjelaa-vault-0.1.0/LICENSE.md. Short quotes from the Roblox documentation inside the notes are CC BY 4.0 © Roblox Corporation. The vault's images, models and binary packs were not included.
+
+The 194 notes in library/knowledge-vault/65 Top Games Vault (Filhao2019)/ come from github.com/Filhao2019/Roblox-Obsidian-Vault, MIT © 2026 Filhao2019 (copy in references/sources/licenses/Filhao2019_Roblox-Obsidian-Vault/). Its images were not copied, so image embeds in those notes do not resolve. Its "LihFolk V2" folder was skipped because it repeats fwjelaa notes already included.
+
+The 17 notes in library/knowledge-vault/64 Open Source Repos/ were written for this repository after reading the public repos they describe. Repos whose files are not included (GPL, research-only, unclear license or unsafe) are only described there: rojo-rbx/remodel, rojo-rbx/run-in-roblox, latte-soft/wax, fiveman1/rbxm-parser-ts, Gl2imm/RBX_Toolbox, Roblox/cube, Hcoder10/blocksfield, TabooHarmony/roblox-headless-renderer, Anime-Vanguards/roblox-object-renderer, Emancyphur/Roblox-Studio-Tutorials, LeonetKenner/RobloxRBXLArchive, MaximumADHD/Source2Roblox. erolilhan/DataForge-Lua was rejected as a likely malware lure.
 
 The 13 notes in library/knowledge-vault/63 Video Lessons/ were written for this repository from frame-by-frame analysis of public videos (UI kits, TikTok clips). They describe techniques and timing in our own words; no art, audio or code from those videos is included.
 

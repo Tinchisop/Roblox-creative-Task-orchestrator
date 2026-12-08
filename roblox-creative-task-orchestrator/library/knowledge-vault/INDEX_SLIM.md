@@ -1624,6 +1624,223 @@ One line per note: `title | path | tags | ~whole-note tokens`. Grep it for an AP
 - UserInputService - Engine Reference Card | 62 Engine Reference Cards/UserInputService - Engine Reference Card.md | reference, engine, userinputservice | ~1.4k tok
 - Workspace - Engine Reference Card | 62 Engine Reference Cards/Workspace - Engine Reference Card.md | reference, engine, workspace | ~1.3k tok
 
+## 64 Open Source Repos
+
+- AI 3D Generation - Roblox Cube 3D and CubePart | 64 Open Source Repos/AI 3D Generation - Roblox Cube 3D and CubePart.md | ai-3d, text-to-3d, roblox-cube, cubepart, generation | ~0.3k tok
+- AI Skill Pack - SyphoDev roblox-ai-skills | 64 Open Source Repos/AI Skill Pack - SyphoDev roblox-ai-skills.md | ai-skills, claude-code, pipeline, agents, syphodev | ~0.5k tok
+- Agent Game Pipeline - Blocksfield | 64 Open Source Repos/Agent Game Pipeline - Blocksfield.md | ai-agents, pipeline, automation, studio-mcp, judge-loop, kits | ~0.4k tok
+- Animation Rules - OpenRig Studio | 64 Open Source Repos/Animation Rules - OpenRig Studio.md | animation, r15, r6, keyframes, ik, easing, ai-animation | ~1.0k tok
+- Blender Addon - RBX Toolbox | 64 Open Source Repos/Blender Addon - RBX Toolbox.md | blender, addon, avatar, ugc, layered-clothing, dummies | ~0.3k tok
+- Blender Agent Skills - EL4CTEO | 64 Open Source Repos/Blender Agent Skills - EL4CTEO.md | blender, ai-skills, rigging, retopology, baking, geometry-nodes, npr | ~0.4k tok
+- Blender Creature Skill - UIverse | 64 Open Source Repos/Blender Creature Skill - UIverse.md | blender, creature, pet, image-to-3d, low-poly, roblox-export | ~0.2k tok
+- File and CI Tooling - Lune Remodel run-in-roblox Wax rbxm-parser | 64 Open Source Repos/File and CI Tooling - Lune Remodel run-in-roblox Wax rbxm-parser.md | tooling, lune, remodel, ci, bundler, rbxm, file-format, rojo | ~0.5k tok
+- Headless Checks - roblox-headless-renderer | 64 Open Source Repos/Headless Checks - roblox-headless-renderer.md | tooling, headless, rendering, ui-check, verification, ci, security | ~0.5k tok
+- Offline Rendering - roblox-object-renderer | 64 Open Source Repos/Offline Rendering - roblox-object-renderer.md | tooling, rendering, vfx-preview, video, performance, draw-calls | ~0.3k tok
+- Open Source Repos Start Here | 64 Open Source Repos/Open Source Repos Start Here.md | hub, open-source, repos, tooling | ~1.1k tok
+- Parallel Luau - Roblox-Parallel-Worker | 64 Open Source Repos/Parallel Luau - Roblox-Parallel-Worker.md | luau, parallel, actors, performance, multithreading | ~0.3k tok
+- Reference Library - isaiahagi roblox-ai | 64 Open Source Repos/Reference Library - isaiahagi roblox-ai.md | references, art-direction, ui, maps, vfx, genres, scale, lighting | ~0.6k tok
+- Top Games Vault - Filhao2019 | 64 Open Source Repos/Top Games Vault - Filhao2019.md | top-games, game-design, ui, vfx, audio, coding, references | ~0.4k tok
+- Tutorial Index - Emancyphur Roblox Studio Tutorials | 64 Open Source Repos/Tutorial Index - Emancyphur Roblox Studio Tutorials.md | tutorials, beginner, teams, doors, loadouts, lighting, scripting | ~0.5k tok
+- Use With Care - RBXL Archive and Source2Roblox | 64 Open Source Repos/Use With Care - RBXL Archive and Source2Roblox.md | archive, places, source-engine, import, risk, copyright | ~0.3k tok
+- ViewportFrame Tricks - ViewportStencil and Module3D | 64 Open Source Repos/ViewportFrame Tricks - ViewportStencil and Module3D.md | luau, viewportframe, vfx, ui, portals, cracks, 3d-in-ui | ~0.6k tok
+
+## 65 Top Games Vault (Filhao2019)
+
+- 00 Home | 65 Top Games Vault (Filhao2019)/00 Home.md | home, moc | ~1.3k tok
+- AGENTS | 65 Top Games Vault (Filhao2019)/AGENTS.md | reference | ~2.0k tok
+- Top Games Vault License | 65 Top Games Vault (Filhao2019)/Top Games Vault License.md | reference | ~0.3k tok
+- 99 Nights in the Forest | 65 Top Games Vault (Filhao2019)/01 Games/99 Nights in the Forest.md | game, stub | ~0.4k tok
+- Adopt Me | 65 Top Games Vault (Filhao2019)/01 Games/Adopt Me.md | game, roleplay, pets, trading, kids | ~1.2k tok
+- Anime Adventures | 65 Top Games Vault (Filhao2019)/01 Games/Anime Adventures.md | game, tower-defense, anime, gacha | ~2.2k tok
+- Blade Ball | 65 Top Games Vault (Filhao2019)/01 Games/Blade Ball.md | game, stub | ~0.4k tok
+- Blox Fruits | 65 Top Games Vault (Filhao2019)/01 Games/Blox Fruits.md | game, rpg, action-rpg, anime, trading | ~1.7k tok
+- Brainrot Games Roundup | 65 Top Games Vault (Filhao2019)/01 Games/Brainrot Games Roundup.md | game, brainrot, simulator, tycoon, roundup | ~1.6k tok
+- Break and Steal an Egg | 65 Top Games Vault (Filhao2019)/01 Games/Break and Steal an Egg.md | game, stub | ~0.4k tok
+- Brookhaven RP | 65 Top Games Vault (Filhao2019)/01 Games/Brookhaven RP.md | game, roleplay, life-sim, social | ~1.3k tok
+- Dandys World | 65 Top Games Vault (Filhao2019)/01 Games/Dandys World.md | game, stub | ~0.4k tok
+- Dont Splash | 65 Top Games Vault (Filhao2019)/01 Games/Dont Splash.md | game, stub | ~0.3k tok
+- Doors | 65 Top Games Vault (Filhao2019)/01 Games/Doors.md | game, horror, research | ~1.2k tok
+- Dress To Impress | 65 Top Games Vault (Filhao2019)/01 Games/Dress To Impress.md | game, roleplay, dress-up, social | ~1.8k tok
+- Evade | 65 Top Games Vault (Filhao2019)/01 Games/Evade.md | game, survival, horror, nextbot, movement | ~1.6k tok
+- Fisch | 65 Top Games Vault (Filhao2019)/01 Games/Fisch.md | game, fishing, simulation, adventure | ~1.9k tok
+- Fish It | 65 Top Games Vault (Filhao2019)/01 Games/Fish It.md | game, fishing, simulation, idle | ~1.9k tok
+- Forsaken | 65 Top Games Vault (Filhao2019)/01 Games/Forsaken.md | game, stub | ~0.4k tok
+- Games MOC | 65 Top Games Vault (Filhao2019)/01 Games/Games MOC.md | games, moc | ~1.0k tok
+- Grow a Garden | 65 Top Games Vault (Filhao2019)/01 Games/Grow a Garden.md | game, simulator, farming, tycoon | ~2.1k tok
+- Jujutsu Shenanigans | 65 Top Games Vault (Filhao2019)/01 Games/Jujutsu Shenanigans.md | game, stub | ~0.4k tok
+- Murder Mystery 2 | 65 Top Games Vault (Filhao2019)/01 Games/Murder Mystery 2.md | game, survival, 1-vs-all, trading, social-deduction | ~1.2k tok
+- Pet Simulator 99 | 65 Top Games Vault (Filhao2019)/01 Games/Pet Simulator 99.md | game, pets, gacha, simulator | ~2.1k tok
+- Pressure | 65 Top Games Vault (Filhao2019)/01 Games/Pressure.md | game, horror, research | ~0.9k tok
+- Rivals | 65 Top Games Vault (Filhao2019)/01 Games/Rivals.md | game, shooter, fps, competitive | ~1.3k tok
+- Sols RNG | 65 Top Games Vault (Filhao2019)/01 Games/Sols RNG.md | game, rng, incremental, simulator | ~1.6k tok
+- Steal An Egg | 65 Top Games Vault (Filhao2019)/01 Games/Steal An Egg.md | game, simulation, tycoon, steal-and-collect, pets | ~2.0k tok
+- Steal a Brainrot | 65 Top Games Vault (Filhao2019)/01 Games/Steal a Brainrot.md | game, tycoon, brainrot | ~1.3k tok
+- The Strongest Battlegrounds | 65 Top Games Vault (Filhao2019)/01 Games/The Strongest Battlegrounds.md | game, battlegrounds, fighting, anime | ~2.0k tok
+- Throw Food For Animals | 65 Top Games Vault (Filhao2019)/01 Games/Throw Food For Animals.md | game, stub | ~0.4k tok
+- Top Games Chart 2026-11-02 | 65 Top Games Vault (Filhao2019)/01 Games/Top Games Chart 2026-11-02.md | games, charts, data | ~1.1k tok
+- Tower Defense Simulator | 65 Top Games Vault (Filhao2019)/01 Games/Tower Defense Simulator.md | game, stub | ~0.4k tok
+- Violence District | 65 Top Games Vault (Filhao2019)/01 Games/Violence District.md | game, survival, asymmetric-horror, 1-vs-all | ~2.0k tok
+- Core Gameplay Loops | 65 Top Games Vault (Filhao2019)/02 Game Design/Core Gameplay Loops.md | game-design, loops, genres, compulsion | ~2.6k tok
+- Game Design MOC | 65 Top Games Vault (Filhao2019)/02 Game Design/Game Design MOC.md | game-design, moc | ~1.1k tok
+- Game Design References | 65 Top Games Vault (Filhao2019)/02 Game Design/Game Design References.md | game-design, references, links | ~5.8k tok
+- Genre Playbooks | 65 Top Games Vault (Filhao2019)/02 Game Design/Genre Playbooks.md | game-design, genres, playbook | ~2.3k tok
+- Live Ops and Update Cadence | 65 Top Games Vault (Filhao2019)/02 Game Design/Live Ops and Update Cadence.md | game-design, liveops, events, updates, halloween | ~2.8k tok
+- Monetization Patterns | 65 Top Games Vault (Filhao2019)/02 Game Design/Monetization Patterns.md | game-design, monetization, robux, passes, policy | ~4.0k tok
+- Onboarding and First Session | 65 Top Games Vault (Filhao2019)/02 Game Design/Onboarding and First Session.md | game-design, onboarding, ftue, d1 | ~2.5k tok
+- Retention and Progression Systems | 65 Top Games Vault (Filhao2019)/02 Game Design/Retention and Progression Systems.md | game-design, retention, progression, rebirth, events | ~3.2k tok
+- Roblox Discovery Algorithm and Metrics | 65 Top Games Vault (Filhao2019)/02 Game Design/Roblox Discovery Algorithm and Metrics.md | game-design, discovery, analytics, payouts, ads | ~4.0k tok
+- Social Features and Multiplayer Hooks | 65 Top Games Vault (Filhao2019)/02 Game Design/Social Features and Multiplayer Hooks.md | game-design, social, trading, multiplayer, co-play | ~2.1k tok
+- Steal and Collect Tycoon Formula | 65 Top Games Vault (Filhao2019)/02 Game Design/Steal and Collect Tycoon Formula.md | game-design, tycoon, steal, brainrot, eggs, formula | ~3.0k tok
+- Thumbnails Icons and Titles | 65 Top Games Vault (Filhao2019)/02 Game Design/Thumbnails Icons and Titles.md | game-design, thumbnails, icons, titles, ctr | ~2.1k tok
+- What Every Roblox Game Needs | 65 Top Games Vault (Filhao2019)/02 Game Design/What Every Roblox Game Needs.md | game-design, checklist, launch, compliance, mobile | ~3.3k tok
+- What Makes a Roblox Game Go Viral | 65 Top Games Vault (Filhao2019)/02 Game Design/What Makes a Roblox Game Go Viral.md | game-design, virality, tiktok, youtube, brainrot, marketing | ~5.4k tok
+- 3D Asset References | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/3D Asset References.md | 3d, references, links | ~4.3k tok
+- 3D Assets MOC | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/3D Assets MOC.md | 3d, moc, index | ~0.7k tok
+- Art Styles of Top Games | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Art Styles of Top Games.md | 3d, art-style, games | ~2.4k tok
+- Characters Pets and Creatures | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Characters Pets and Creatures.md | 3d, characters, pets, rigging, creatures | ~1.7k tok
+- Environment and Map Design | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Environment and Map Design.md | 3d, environment, maps, level-design | ~1.7k tok
+- Environment and Materials Visual Study | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Environment and Materials Visual Study.md | visual-reference, study, roblox | ~1.3k tok
+- Fidelity Tiers Low to High | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Fidelity Tiers Low to High.md | 3d, fidelity, art-style, performance | ~3.0k tok
+- Free and Paid Asset Sources | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Free and Paid Asset Sources.md | 3d, assets, licenses, security | ~1.9k tok
+- Lighting and Atmosphere | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Lighting and Atmosphere.md | 3d, lighting, atmosphere, post-processing | ~1.3k tok
+- Materials Textures and PBR | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Materials Textures and PBR.md | 3d, materials, textures, pbr | ~1.4k tok
+- Modeling for Roblox | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Modeling for Roblox.md | 3d, blender, pipeline, import | ~2.1k tok
+- Performance Budgets and Optimization | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Performance Budgets and Optimization.md | 3d, performance, mobile, streaming | ~1.6k tok
+- Voxel and Brainrot Model Style | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/Voxel and Brainrot Model Style.md | 3d, voxel, brainrot, low-poly, blender, workflow | ~3.9k tok
+- When to Use Which Fidelity | 65 Top Games Vault (Filhao2019)/03 3D Assets and Models/When to Use Which Fidelity.md | 3d, fidelity, decision-guide | ~1.6k tok
+- Brainrot and Simulator UI Patterns | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Brainrot and Simulator UI Patterns.md | ui, brainrot, simulator, hud, billboard, rarity, mutation | ~2.5k tok
+- Cartoony UI Figma Guide | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Cartoony UI Figma Guide.md | ui, figma, visual-style, agent-brief | ~4.0k tok
+- Color Typography and Iconography | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Color Typography and Iconography.md | ui, color, fonts, icons | ~1.6k tok
+- Figma Workflow for Roblox UI | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Figma Workflow for Roblox UI.md | ui, figma, workflow, ai-agent, mcp | ~3.8k tok
+- HUD and Currency Displays | 65 Top Games Vault (Filhao2019)/04 UI and GUI/HUD and Currency Displays.md | ui, hud, currency | ~1.4k tok
+- Inventory Trading and Collection UI | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Inventory Trading and Collection UI.md | ui, inventory, trading, index | ~1.2k tok
+- Mobile Console and Responsive UI | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Mobile Console and Responsive UI.md | ui, mobile, console, responsive | ~1.4k tok
+- Notifications Popups and Rewards | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Notifications Popups and Rewards.md | ui, notifications, popups, rewards | ~1.2k tok
+- Roblox Top 30 UI Study 2026-11-19 | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Roblox Top 30 UI Study 2026-11-19.md | ui, visual-reference, roblox, case-study | ~7.0k tok
+- Roblox Top 50 UI Study Ranks 31-50 2026-11-19 | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Roblox Top 50 UI Study Ranks 31-50 2026-11-19.md | ui, visual-reference, roblox, case-study | ~8.0k tok
+- Roblox UI Patterns from the Top 30 | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Roblox UI Patterns from the Top 30.md | ui, visual-reference, roblox, design-workflow | ~1.5k tok
+- Shop and Monetization UI | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Shop and Monetization UI.md | ui, shop, monetization | ~1.2k tok
+- Stud UI Figma Guide | 65 Top Games Vault (Filhao2019)/04 UI and GUI/Stud UI Figma Guide.md | ui, figma, visual-style, agent-brief | ~4.6k tok
+- UI Animation and Juice | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI Animation and Juice.md | ui, animation, tween, juice | ~1.3k tok
+- UI Breakdown of Top Games | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI Breakdown of Top Games.md | ui, gui, games, breakdown | ~4.1k tok
+- UI Design Principles for Roblox | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI Design Principles for Roblox.md | ui, gui, principles, design | ~1.4k tok
+- UI Implementation in Luau | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI Implementation in Luau.md | ui, luau, code, components | ~6.2k tok
+- UI Layout and Motion Visual Study | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI Layout and Motion Visual Study.md | visual-reference, study, roblox | ~1.1k tok
+- UI MOC | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI MOC.md | ui, moc, index | ~1.2k tok
+- UI References | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI References.md | ui, references, links | ~4.8k tok
+- UI Tools Plugins and Kits | 65 Top Games Vault (Filhao2019)/04 UI and GUI/UI Tools Plugins and Kits.md | ui, tools, plugins, frameworks | ~1.9k tok
+- Animation Implementation in Luau | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Animation Implementation in Luau.md | animation, luau, code, cutscenes, camera | ~3.5k tok
+- Animation MOC | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Animation MOC.md | animation, moc, cutscenes | ~0.7k tok
+- Animation Poses and Timing Visual Study | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Animation Poses and Timing Visual Study.md | visual-reference, study, roblox | ~0.9k tok
+- Animation Principles for Roblox | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Animation Principles for Roblox.md | animation, principles, priority | ~1.9k tok
+- Animation References | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Animation References.md | animation, references, links | ~6.7k tok
+- Blender and Other Animation Tools | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Blender and Other Animation Tools.md | animation, blender, mixamo, mocap, ai, cascadeur | ~1.5k tok
+- Combat and Ability Animations | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Combat and Ability Animations.md | animation, combat, abilities, ragdoll, guns | ~2.0k tok
+- Crouch Crawl Slide and Climb | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Crouch Crawl Slide and Climb.md | animation, movement, parkour, climbing | ~1.3k tok
+- Cutscenes and Camera Work | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Cutscenes and Camera Work.md | animation, cutscenes, camera, cinematics | ~2.0k tok
+- Emotes and Social Animations | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Emotes and Social Animations.md | animation, emotes, dance, social, roleplay | ~0.9k tok
+- Idle and Breathing | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Idle and Breathing.md | animation, idle, breathing | ~0.9k tok
+- Jump Fall and Land | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Jump Fall and Land.md | animation, jump, fall, landing | ~0.9k tok
+- Locomotion Walk Run Sprint | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Locomotion Walk Run Sprint.md | animation, locomotion, walk, run | ~1.5k tok
+- Moon Animator Guide | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Moon Animator Guide.md | animation, moon-animator, eclipse-animator, tools, ik, face | ~2.1k tok
+- Swim and Other Movement | 65 Top Games Vault (Filhao2019)/05 Animation and Cutscenes/Swim and Other Movement.md | animation, swim, sit, vehicles, fishing, carrying, tools | ~1.9k tok
+- Ambience and Music | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Ambience and Music.md | audio, music, ambience, licensing, loudness | ~3.3k tok
+- Audio Implementation in Luau | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Audio Implementation in Luau.md | audio, luau, code, soundmanager, audioplayer | ~6.5k tok
+- Audio MOC | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Audio MOC.md | audio, moc, index | ~0.8k tok
+- Audio References | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Audio References.md | audio, references, links | ~3.7k tok
+- Combat and Impact Sounds | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Combat and Impact Sounds.md | audio, combat, impact, footsteps, sfx | ~2.0k tok
+- LihFolk SFX Guide | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/LihFolk SFX Guide.md | audio, sfx, moc, lihfolk | ~1.2k tok
+- Making SFX | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Making SFX.md | audio, sfx, tools, workflow, upload | ~2.5k tok
+- SFX of Top Games | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/SFX of Top Games.md | audio, sfx, games, music | ~3.4k tok
+- Sound Sources and Libraries | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Sound Sources and Libraries.md | audio, sources, licensing, libraries | ~2.3k tok
+- Spatial Audio Visual Study | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/Spatial Audio Visual Study.md | visual-reference, study, roblox | ~0.6k tok
+- UI Sounds | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/UI Sounds.md | audio, ui, sfx, rewards | ~1.6k tok
+- What Makes a Sound Satisfying | 65 Top Games Vault (Filhao2019)/06 SFX and Audio/What Makes a Sound Satisfying.md | audio, sound-design, juice, principles | ~2.6k tok
+- Combat and Ability VFX | 65 Top Games Vault (Filhao2019)/07 VFX/Combat and Ability VFX.md | vfx, stub | ~0.2k tok
+- Environmental and Weather VFX | 65 Top Games Vault (Filhao2019)/07 VFX/Environmental and Weather VFX.md | vfx, research | ~1.0k tok
+- Particles and Beams Visual Study | 65 Top Games Vault (Filhao2019)/07 VFX/Particles and Beams Visual Study.md | visual-reference, study, roblox | ~1.0k tok
+- Reward and Rarity VFX | 65 Top Games Vault (Filhao2019)/07 VFX/Reward and Rarity VFX.md | vfx, stub | ~0.2k tok
+- VFX Fundamentals | 65 Top Games Vault (Filhao2019)/07 VFX/VFX Fundamentals.md | vfx, fundamentals, particleemitter, beam, trail, postprocessing | ~2.9k tok
+- VFX Implementation in Luau | 65 Top Games Vault (Filhao2019)/07 VFX/VFX Implementation in Luau.md | vfx, luau, code, tweenservice, replication | ~4.5k tok
+- VFX MOC | 65 Top Games Vault (Filhao2019)/07 VFX/VFX MOC.md | moc | ~0.3k tok
+- VFX Packs and Marketplaces | 65 Top Games Vault (Filhao2019)/07 VFX/VFX Packs and Marketplaces.md | vfx, packs, marketplace, assets, licensing | ~3.4k tok
+- VFX References | 65 Top Games Vault (Filhao2019)/07 VFX/VFX References.md | vfx, stub | ~0.1k tok
+- VFX Textures and Flipbooks | 65 Top Games Vault (Filhao2019)/07 VFX/VFX Textures and Flipbooks.md | vfx, research | ~1.0k tok
+- VFX of Top Games | 65 Top Games Vault (Filhao2019)/07 VFX/VFX of Top Games.md | vfx, games, breakdown | ~5.2k tok
+- VFXmith Reference Library | 65 Top Games Vault (Filhao2019)/07 VFX/VFXmith Reference Library.md | vfx, particles, reference, vfxmith | ~0.8k tok
+- VFXmith Source and Security Review | 65 Top Games Vault (Filhao2019)/07 VFX/VFXmith Source and Security Review.md | vfx, provenance, security, asset-review | ~0.7k tok
+- Code Performance and Optimization | 65 Top Games Vault (Filhao2019)/08 Coding/Code Performance and Optimization.md | coding, stub | ~0.1k tok
+- Coding MOC | 65 Top Games Vault (Filhao2019)/08 Coding/Coding MOC.md | moc | ~0.5k tok
+- Coding References | 65 Top Games Vault (Filhao2019)/08 Coding/Coding References.md | coding, research | ~0.7k tok
+- Combat Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Combat Systems.md | coding, stub | ~0.1k tok
+- Data Saving and Player Profiles | 65 Top Games Vault (Filhao2019)/08 Coding/Data Saving and Player Profiles.md | coding, persistence, data-stores | ~1.6k tok
+- Fishing Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Fishing Systems.md | coding, stub | ~0.1k tok
+- Networking and Remotes | 65 Top Games Vault (Filhao2019)/08 Coding/Networking and Remotes.md | coding, research | ~0.9k tok
+- Open Source Libraries | 65 Top Games Vault (Filhao2019)/08 Coding/Open Source Libraries.md | coding, stub | ~0.1k tok
+- Pet Egg and Gacha Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Pet Egg and Gacha Systems.md | coding, stub | ~0.1k tok
+- Project Architecture and Frameworks | 65 Top Games Vault (Filhao2019)/08 Coding/Project Architecture and Frameworks.md | coding, stub | ~0.1k tok
+- Round-Based and Horror Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Round-Based and Horror Systems.md | coding, stub | ~0.1k tok
+- Security and Anti-Exploit | 65 Top Games Vault (Filhao2019)/08 Coding/Security and Anti-Exploit.md | coding, research | ~1.0k tok
+- Steal and Base Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Steal and Base Systems.md | coding, stub | ~0.1k tok
+- Tower Defense Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Tower Defense Systems.md | coding, stub | ~0.1k tok
+- Trading Systems | 65 Top Games Vault (Filhao2019)/08 Coding/Trading Systems.md | coding, stub | ~0.1k tok
+- Animation Video Library | 65 Top Games Vault (Filhao2019)/09 Visual References/Animation Video Library.md | visual-reference, animation | ~4.5k tok
+- Cartoony Roblox UI Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Cartoony Roblox UI Board 2.md | visual-reference, ui, cartoony | ~6.7k tok
+- Cartoony Roblox UI Board 3 | 65 Top Games Vault (Filhao2019)/09 Visual References/Cartoony Roblox UI Board 3.md | visual-reference, ui, cartoony | ~5.7k tok
+- Cartoony Roblox UI Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Cartoony Roblox UI Board.md | visual-reference, ui, cartoony | ~6.2k tok
+- Fisch Model and Island Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Fisch Model and Island Board 2.md | visual-reference, 3d, environment, fisch | ~3.6k tok
+- Fisch Model and Island Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Fisch Model and Island Board.md | visual-reference, 3d, environment, fisch | ~7.4k tok
+- Game Towns Islands and Buildings Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game Towns Islands and Buildings Board 2.md | visual-reference, 3d, environment, buildings | ~6.7k tok
+- Game Towns Islands and Buildings Board 3 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game Towns Islands and Buildings Board 3.md | visual-reference, 3d, environment, buildings | ~6.9k tok
+- Game Towns Islands and Buildings Board 4 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game Towns Islands and Buildings Board 4.md | visual-reference, 3d, environment, buildings | ~1.6k tok
+- Game Towns Islands and Buildings Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Game Towns Islands and Buildings Board.md | visual-reference, 3d, environment, buildings | ~6.6k tok
+- Game UI Screenshot Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game UI Screenshot Board 2.md | visual-reference, ui | ~2.9k tok
+- Game UI Screenshot Board 3 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game UI Screenshot Board 3.md | visual-reference, ui | ~3.6k tok
+- Game UI Screenshot Board 4 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game UI Screenshot Board 4.md | visual-reference, ui | ~3.2k tok
+- Game UI Screenshot Board 5 | 65 Top Games Vault (Filhao2019)/09 Visual References/Game UI Screenshot Board 5.md | visual-reference, ui | ~1.5k tok
+- Game UI Screenshot Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Game UI Screenshot Board.md | visual-reference, ui | ~4.4k tok
+- Horror Environment and Prop Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Horror Environment and Prop Board 2.md | visual-reference, 3d, environment, horror | ~4.0k tok
+- Horror Environment and Prop Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Horror Environment and Prop Board.md | visual-reference, 3d, environment, horror | ~5.6k tok
+- Horror Roblox UI Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Horror Roblox UI Board 2.md | visual-reference, ui, horror | ~5.4k tok
+- Horror Roblox UI Board 3 | 65 Top Games Vault (Filhao2019)/09 Visual References/Horror Roblox UI Board 3.md | visual-reference, ui, horror | ~3.5k tok
+- Horror Roblox UI Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Horror Roblox UI Board.md | visual-reference, ui, horror | ~5.1k tok
+- Media Attribution and Reuse | 65 Top Games Vault (Filhao2019)/09 Visual References/Media Attribution and Reuse.md | visual-reference, attribution | ~0.6k tok
+- Roblox Game Thumbnail Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox Game Thumbnail Board 2.md | visual-reference, thumbnails, marketing | ~3.5k tok
+- Roblox Game Thumbnail Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox Game Thumbnail Board.md | visual-reference, thumbnails, marketing | ~3.5k tok
+- Roblox High Fidelity Model Board 2 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board 2.md | visual-reference, 3d, lighting | ~2.7k tok
+- Roblox High Fidelity Model Board 3 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board 3.md | visual-reference, 3d, lighting | ~2.7k tok
+- Roblox High Fidelity Model Board 4 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board 4.md | visual-reference, 3d, lighting | ~2.8k tok
+- Roblox High Fidelity Model Board 5 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board 5.md | visual-reference, 3d, lighting | ~2.9k tok
+- Roblox High Fidelity Model Board 6 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board 6.md | visual-reference, 3d, lighting | ~2.9k tok
+- Roblox High Fidelity Model Board 7 | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board 7.md | visual-reference, 3d, lighting | ~0.6k tok
+- Roblox High Fidelity Model Board | 65 Top Games Vault (Filhao2019)/09 Visual References/Roblox High Fidelity Model Board.md | visual-reference, 3d, lighting | ~2.8k tok
+- VFX Pack Board | 65 Top Games Vault (Filhao2019)/09 Visual References/VFX Pack Board.md | visual-reference, vfx | ~4.0k tok
+- Visual References MOC | 65 Top Games Vault (Filhao2019)/09 Visual References/Visual References MOC.md | visual-reference, moc | ~1.1k tok
+- Animation and Cutscene Brief | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Animation and Cutscene Brief.md | reference-workflow | ~0.6k tok
+- Branding and Thumbnail Brief | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Branding and Thumbnail Brief.md | reference-workflow | ~0.6k tok
+- Device and Multiplayer Test Plan | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Device and Multiplayer Test Plan.md | qa, devices, multiplayer, reference-workflow | ~0.8k tok
+- Evidence and Quality Review | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Evidence and Quality Review.md | evidence, quality, reference-workflow | ~0.6k tok
+- Feature Triage and Build Contract | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Feature Triage and Build Contract.md | planning, feature-contract, reference-workflow | ~0.8k tok
+- Reference Driven Roblox Workflow | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Reference Driven Roblox Workflow.md | reference-workflow | ~0.7k tok
+- Reference Workflows MOC | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Reference Workflows MOC.md | reference-workflow, moc | ~1.0k tok
+- Release and Rollback Runbook | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Release and Rollback Runbook.md | release-planning, recovery, reference-workflow | ~0.8k tok
+- Research Coverage and Next Additions | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Research Coverage and Next Additions.md | research, coverage, reference-workflow | ~0.8k tok
+- Roblox AI External Library | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Roblox AI External Library.md | references, external-source | ~1.3k tok
+- Style and Environment Brief | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Style and Environment Brief.md | reference-workflow | ~0.6k tok
+- Third Party Asset Intake Review | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Third Party Asset Intake Review.md | asset-review, security, reference-workflow | ~0.8k tok
+- Troubleshooting Index | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Troubleshooting Index.md | troubleshooting, evidence, reference-workflow | ~0.9k tok
+- UI Build Brief | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/UI Build Brief.md | reference-workflow | ~0.6k tok
+- VFX and Audio Brief | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/VFX and Audio Brief.md | reference-workflow | ~1.0k tok
+- Vault Tools and Evidence | 65 Top Games Vault (Filhao2019)/10 Reference Workflows/Vault Tools and Evidence.md | tools, evidence, reference-workflow | ~0.6k tok
+- Asset Intake Record | 65 Top Games Vault (Filhao2019)/Templates/Asset Intake Record.md | template, asset-review, evidence | ~0.4k tok
+- Evidence Record | 65 Top Games Vault (Filhao2019)/Templates/Evidence Record.md | template, evidence | ~0.3k tok
+- Feature Build Contract | 65 Top Games Vault (Filhao2019)/Templates/Feature Build Contract.md | template, planning, feature-contract | ~0.4k tok
+- Game Profile | 65 Top Games Vault (Filhao2019)/Templates/Game Profile.md | game, {{genre}} | ~0.4k tok
+- Playtest Record | 65 Top Games Vault (Filhao2019)/Templates/Playtest Record.md | template, qa, evidence | ~0.3k tok
+- Reference Selection Sheet | 65 Top Games Vault (Filhao2019)/Templates/Reference Selection Sheet.md | template, reference-workflow | ~0.3k tok
+- Release Record | 65 Top Games Vault (Filhao2019)/Templates/Release Record.md | template, release-planning, evidence | ~0.4k tok
+- Visual Reference Template | 65 Top Games Vault (Filhao2019)/Templates/Visual Reference Template.md | template, visual-reference | ~0.3k tok
+
 ## 70 fwjelaa Packs
 
 - debate | 70 fwjelaa Packs/debate.md |  | ~130 tok

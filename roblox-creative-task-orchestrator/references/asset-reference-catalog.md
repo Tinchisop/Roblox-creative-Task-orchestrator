@@ -8,7 +8,7 @@ The large originals stay wherever they were on the machine of the person who ass
 - claude-eyes-v1.zip is included as library/skills/claude-eyes/ for video analysis tasks.
 - The packages are listed in references/internal-skill-catalog.md.
 - Skill collections arrived inside ZIPs and their selected SKILL.md files are in library/archive-guides/, indexed in references/archive-skill-index.md. Those copies do not include the scripts or materials that came with the original guides.
-- fwjelaa-vault-0.1.0.zip contributed 1,633 Markdown notes, included in library/knowledge-vault/ (the vault now has 1,646 with the 13 notes of 63 Video Lessons); its images, models and other media were not copied. The original ZIP is still needed for those binaries.
+- fwjelaa-vault-0.1.0.zip contributed 1,633 Markdown notes, included in library/knowledge-vault/ (the vault now has 1,857 with 63 Video Lessons, 64 Open Source Repos and 65 Top Games Vault); its images, models and other media were not copied. The original ZIP is still needed for those binaries.
 
 ## Delivered skill collections and pipelines
 
@@ -48,6 +48,10 @@ Use them to compare hierarchy, icons, cards or interaction when the request call
 - A Ton Of VFX (1).rbxl; going crazy VFX (1).rbxl; Lightning & Fire skills.rbxl
 - Advanced Dynamic Movement System V4.1 (1).rbxl; OnePieceKit.rbxl; redcube (1).rbxl; Rivals Modded (1) (1).rbxl; Smash Eggs For Animals v7 (Newest).rbxl
 - Throw Food For Animals: attached folder, no visible files during inspection.
+
+## Public repositories (v1.2.0)
+
+The MIT parts of several public repos are bundled in library/collections/, library/agents/ and the vault (see references/collections-index.md). Repos with GPL, research-only or unclear licenses are described in `library/knowledge-vault/64 Open Source Repos/` but not copied: fetch them from their own GitHub page and check their license before using them. Never download RBXL archives or "free tool" executables without inspecting them; one listed repo (DataForge-Lua) was excluded as a likely malware lure.
 
 RBXL files are complete reference places, not targets to modify. Open a copy, locate the specific system and review scripts before reusing any content.
 

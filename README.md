@@ -10,12 +10,26 @@ Instead of installing 30 separate skills that step on each other, you install on
 |---|---|
 | `SKILL.md` | The router: the workflow the agent follows on every request. |
 | `references/` | Routing matrix (which guide to use for what), catalogs, indexes and license credits. |
-| `library/skills/` | 31 full skills with their scripts and references (code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis, learning from videos). |
+| `library/skills/` | 34 full skills with their scripts and references (code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis, learning from videos, whole-game pipeline, image-to-3D creatures). |
+| `library/collections/` | 28 more Blender agent skills (EL4CTEO), OpenRig Studio animation prompts, Luau modules (ViewportStencil, Module3D, ParallelWorker) and the roblox-ai reference data. See `references/collections-index.md`. |
+| `library/agents/syphodev/` | 7 optional subagents (map, mesh, UI, VFX, SFX, animation, market scout). |
 | `library/archive-guides/` | 274 extra guides from 16 collections (Blender, Roblox Suite, RoClicks, Scenario, fwjelaa and more). Only each guide's SKILL.md. |
-| `library/knowledge-vault/` | 1,646 notes: 1,633 from the "fwjelaa vault" about Roblox (Luau, networking, DataStores, UI, VFX, animation, physics, game design, monetization, live ops and more) plus `63 Video Lessons`, 13 notes learned from 41 videos. |
+| `library/knowledge-vault/` | 1,857 notes: 1,633 from the "fwjelaa vault" about Roblox (Luau, networking, DataStores, UI, VFX, animation, physics, game design, monetization, live ops and more), `63 Video Lessons` (13 notes learned from 41 videos), `64 Open Source Repos` (17 notes: which public repo to use for what, and which to avoid) and `65 Top Games Vault` (194 notes on the top Roblox games, by Filhao2019). |
 | `assets/visual-references/` | 37 voxel-style reference images (from the Expedición Prisma project). |
 
-Roughly 58 MB, about 2,300 files.
+Roughly 64 MB, about 3,300 files.
+
+## What's new in v1.2.0
+
+Reviewed 23 public Roblox/Blender repos and kept what helps:
+
+- **3 new full skills:** `create-roblox-game` and `roblox-skills-setup` (SyphoDev), `blender-creature` (image → 3D creature with a local AI model, UIverse).
+- **`library/collections/`:** 28 tested Blender agent skills (EL4CTEO), OpenRig Studio's R15/R6 animation prompts, three Luau modules (ViewportStencil, Module3D, ParallelWorker) and the roblox-ai reference data.
+- **Vault `64 Open Source Repos`:** 17 notes on which repo to use for what (file tooling and CI, headless checks, ViewportFrame tricks, Parallel Luau, AI animation rules, AI 3D) and which ones we left out and why.
+- **Vault `65 Top Games Vault`:** 194 notes profiling the top Roblox games (Filhao2019, MIT).
+- New rows in the routing matrix so the agent picks these automatically.
+
+Only MIT or freely licensed material is bundled. GPL, research-only and unclear repos are described but not copied, and one repo was rejected as a likely malware lure.
 
 ## How it works
 
@@ -104,6 +118,10 @@ On Windows `~` is `C:\Users\<your-user>`. Then restart the agent or open a new s
 
 The repo's **Releases** section has `roblox-creative-task-orchestrator.skill`. It's a ZIP: extract it and copy the inner folder to the path in the table above.
 
+### Optional: SyphoDev subagents
+
+`library/agents/syphodev/` has 7 subagent definitions used by the `create-roblox-game` pipeline. To use them in Claude Code, copy the `.md` files to `~/.claude/agents/` (or `<your-project>/.claude/agents/`). The skill works without them.
+
 ### Check that it's installed
 
 In Claude Code type `/roblox-creative-task-orchestrator` or just ask for something Roblox related ("build an obby map"): the agent should mention the skill and open `references/routing-matrix.md`.
@@ -142,7 +160,7 @@ The skill works on its own as guidance, but many internal skills do more with ex
 
 ## Credits and licenses
 
-This skill is a compilation of other people's work with its own router on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
+This skill is a compilation of other people's work with its own router on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez**, **EL4CTEO**, **OpenRig Studio**, **Filhao2019**, **isaiahagi**, **TheNexusAvenger**, **MaximumADHD**, **Sebas_Devv** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
 
 Full details in [`roblox-creative-task-orchestrator/CREDITS.md`](roblox-creative-task-orchestrator/CREDITS.md), license texts in `roblox-creative-task-orchestrator/references/sources/licenses/`.
 

@@ -26,6 +26,14 @@ Choose by the requested result, not by surface keyword matches. Combine only the
 | Sound, ambience, footsteps, interface | roblox-sfx | Audio guides from the archived index if more sound design is needed | SFX (2).zip if an existing sound must be located |
 | AI-generated texture for an asset | roblox-texture-gen if Studio MCP and its workflow are available | blender-uv-texturing and roblox-asset-import to apply/import | Surface, palette, size and target asset |
 | Turning a reference or image into a model | roblox-3d-model or the make-model guide, depending on the available method | blender-modeling, materials, export, asset import | Orthographic capture(s); use several angles when precise geometry is needed |
+| Whole game from a genre, across several sessions | create-roblox-game (one section per session, HANDOFF.md) | roblox-skills-setup first on a new machine; SyphoDev agents in library/agents/syphodev/ only if the user wants subagents | 65 Top Games Vault (games in that genre); 59/60 teardowns |
+| Creature or pet from reference images with local AI 3D | blender-creature | roblox-3d-model, blender-export, roblox-asset-import | Reference images (front/side); 64 Open Source Repos/Blender Creature Skill - UIverse |
+| Blender step not covered by the blender-* skills (sculpt, retopo, baking, geometry nodes, rigging, hair, clothing, LODs, asset QA) | library/collections/el4cteo-blender-skills/ (start with skills/blender-core) | blender-export, roblox-asset-import | collections-index.md; 64 Open Source Repos/Blender Agent Skills - EL4CTEO |
+| Character animation as keyframes / AI-written clips | roblox-animation | collections/openrig-studio/prompts (R15/R6 rules, tested poses) | 64 Open Source Repos/Animation Rules - OpenRig Studio |
+| 3D model inside UI, fake holes/portals/cracks | roblox-ui or roblox-vfx | collections/luau-modules/Module3D or ViewportStencil | 64 Open Source Repos/ViewportFrame Tricks - ViewportStencil and Module3D |
+| Heavy CPU work, Parallel Luau, Actors | roblox-performance-audit or roblox-code | collections/luau-modules/ParallelWorker | 64 Open Source Repos/Parallel Luau - Roblox-Parallel-Worker |
+| File tooling, CI, rbxm/rbxl parsing, headless checks | roblox-code | archived Roblox Suite rojo/testing guides | 64 Open Source Repos/File and CI Tooling; Headless Checks; Offline Rendering |
+| Study what top games do (loop, monetization, art, UI) | roblox-build-orchestrator or the domain skill | archived fwjelaa trend guides | 65 Top Games Vault (Filhao2019)/00 Home, then Games MOC |
 | Learning from a video / documenting a technique | learn-from-videos (protocol and vault integration), with claude-eyes to inspect frames | The Roblox/Blender skill for the topic | Attached video; 63 Video Lessons hub to avoid duplicates; separate observed, inferred, verified and pending |
 
 ## Resolving overlaps

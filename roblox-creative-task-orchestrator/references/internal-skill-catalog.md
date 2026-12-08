@@ -1,12 +1,14 @@
 # Included standalone skills
 
-The folders under library/skills/ hold 31 self-contained guides: the 29 contributed .skill packages, claude-eyes (extracted from claude-eyes-v1.zip) and learn-from-videos (written for this repository). Open a folder's SKILL.md only when the matrix says it helps with the request. Its local references/scripts are part of that copy; do not run scripts or external dependencies without inspecting them and checking that they apply.
+The folders under library/skills/ hold 34 self-contained guides: the 29 contributed .skill packages, claude-eyes (extracted from claude-eyes-v1.zip), learn-from-videos (written for this repository), and since v1.2.0 create-roblox-game, roblox-skills-setup (SyphoDev) and blender-creature (UIverse). More Blender skills, Luau modules and SyphoDev agents live in library/collections/ and library/agents/, indexed in references/collections-index.md. Open a folder's SKILL.md only when the matrix says it helps with the request. Its local references/scripts are part of that copy; do not run scripts or external dependencies without inspecting them and checking that they apply.
 
 ## Orchestration
 
 - roblox-build-orchestrator: coordinates the production phases of a Roblox game.
 - blender-skill-harmonizer: orders handoffs and resolves conflicts between Blender skills.
 - roblox-blender: integrated Roblox Studio and Blender workflow (guide written in French).
+- create-roblox-game: genre → playable, published game, one section per session with a HANDOFF.md between sessions (pairs with the SyphoDev agents in library/agents/syphodev/).
+- roblox-skills-setup: checks the tools on this machine (Python, Rojo, Wally, Lune, Selene, StyLua, Blender, Studio MCP) and writes each skill's LOCAL.md.
 
 ## Roblox code and systems
 
@@ -32,6 +34,7 @@ The folders under library/skills/ hold 31 self-contained guides: the 29 contribu
 - blender-lighting: lighting.
 - blender-rendering: render, color and image/video output.
 - roblox-texture-gen: texture generation for Roblox when its dependencies are available.
+- blender-creature: reference images → Roblox-ready creature/pet/prop with a local image-to-3D model (Hunyuan3D-2), then cleanup, scale and decimation in Blender. Needs a GPU and its own Python environment.
 
 ## Interface, animation, VFX and audio
 

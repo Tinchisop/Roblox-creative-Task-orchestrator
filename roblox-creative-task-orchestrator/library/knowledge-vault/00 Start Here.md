@@ -63,6 +63,9 @@ About 1,300 notes (roughly twenty-five thick textbooks of original fwjelaa writi
 **Looking for the official docs:**
 [[Resource Library Start Here]]
 
+**Using public repos, tools and other people's skills:**
+[[Open Source Repos Start Here]] → [[File and CI Tooling - Lune Remodel run-in-roblox Wax rbxm-parser]] → [[Animation Rules - OpenRig Studio]] → [[Top Games Vault - Filhao2019]]
+
 **Something is broken or slow:**
 [[Debugging Start Here]] → [[The Debugging Method - Reproduce Isolate Bisect]] → [[Reading Luau Errors and Stack Traces]] → [[Performance Fundamentals]] → [[MicroProfiler Guide]] → [[Hunting Memory Leaks Step by Step]] → [[Debugger Breakpoints and Logging]] → [[Troubleshooting Table]] (animation)
 
@@ -743,6 +746,15 @@ Start at [[Resource Library Start Here]]: 17 topic notes that link only to first
 
 ### 56 Field Notes (21 notes)
 Start at [[Field Notes Start Here]]: 20 hard-won lessons from a shipped action RPG (camera, UI, input, animation, audio, data, Studio automation, many-agent workflows).
+
+### 63 Video Lessons
+Start at [[Video Lessons Start Here]]: techniques extracted from videos (UI shops, panel entrances).
+
+### 64 Open Source Repos (17 notes)
+Start at [[Open Source Repos Start Here]]: what each public Roblox/Blender repo is good for, picked by task (file tooling and CI, headless checks, ViewportFrame tricks, Parallel Luau, AI animation rules, AI 3D, Blender agent skills), plus the repos we excluded and why.
+
+### 65 Top Games Vault (Filhao2019) (194 notes)
+Start at [[00 Home]] and [[AGENTS]] in that folder: profiles of the top Roblox games (loop, virality, monetization, art, UI, animation, SFX, VFX, systems) and design, 3D, UI, coding and workflow references. Summary in [[Top Games Vault - Filhao2019]]. Images are not bundled.
 
 ### Reference
 - [[Obsidian Vaults for AI Agents - Structure, Graph and Theming]] (how this vault is structured and searched)
