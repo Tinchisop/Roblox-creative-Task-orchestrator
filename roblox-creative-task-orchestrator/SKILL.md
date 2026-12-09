@@ -4,7 +4,7 @@ description: >-
   Production orchestrator for Roblox Studio and Blender. Breaks creative requests (islands, maps, bosses,
   chests/roulettes, UI packs, full scenes, 3D/LEGO-stud models, VFX, SFX, animation, cutscenes, Luau systems)
   into ordered phases - Plan, Blender, Studio import/layout, VFX+SFX+animation, UI/HUD, QA - and coordinates
-  Roblox Studio MCP and Blender MCP with checklists. Ships 11 expert manuals (incl. a traps-and-limits sheet), 6 tested Blender/Luau scripts and a
+  Roblox Studio MCP and Blender MCP with checklists. Ships 12 expert manuals (incl. a traps-and-limits sheet and a production-hardening sheet), 6 tested Blender/Luau scripts and a
   library of 34 skills, 274 guides and 1,858 notes. Use to create, review, audit or integrate Roblox games,
   maps, code and assets. Triggers on Roblox/Blender game-dev requests in any language (e.g. Spanish).
 license: See CREDITS.md (bundled third-party material keeps its own licenses)
@@ -20,7 +20,7 @@ Turns a creative Roblox request into a phased production plan, does the work wit
 2. **Detect tools** (see `references/mcp-coordination.md` §0): Studio MCP (`execute_luau`, `inspect_instance`, `screen_capture`…), Blender MCP (`execute_blender_code`, `get_objects_summary`…), Blender CLI, or none. Say which mode you are in. Never report results from a tool that did not run.
 3. **Pick the playbook** in `references/production-playbooks.md` (island, boss, chest/roulette, UI pack, full scene) or compose phases from the table below.
 4. **Load only the guides the phases need** (progressive disclosure): the manual for each phase first; deeper library skills only when the manual points to them or the detail is missing.
-5. **Before building and whenever something "doesn't work", read the phase's section of `references/traps-and-limits.md`** (symptom → cause → fix, exact engine limits). Don't invent limits: if a number isn't there or in the docs, say it's unverified.
+5. **Before building and whenever something "doesn't work", read the phase's section of `references/traps-and-limits.md`** (symptom → cause → fix, exact engine limits). Don't invent limits: if a number isn't there or in the docs, say it's unverified. Before publishing, or when a game that worked breaks after a Roblox update, also read `references/production-hardening.md`.
 
 ## 2. Production phases
 
@@ -83,7 +83,7 @@ The user's request and the project's own instructions control the work. Manuals 
 
 ## 8. Resource map
 
-- **Manuals:** `references/traps-and-limits.md` (read per phase), `references/vfx-guide.md`, `sfx-audio-guide.md`, `blender-3d-pipeline.md`, `lego-stud-style-guide.md`, `maps-level-design.md`, `ui-hud-architecture.md`, `luau-animations-cinematics.md`, `qa-optimization-checklist.md`, `production-playbooks.md`, `mcp-coordination.md`.
+- **Manuals:** `references/traps-and-limits.md` (read per phase), `references/vfx-guide.md`, `sfx-audio-guide.md`, `blender-3d-pipeline.md`, `lego-stud-style-guide.md`, `maps-level-design.md`, `ui-hud-architecture.md`, `luau-animations-cinematics.md`, `qa-optimization-checklist.md`, `production-playbooks.md`, `mcp-coordination.md`, `production-hardening.md` (Dec 2026 platform changes, live-server data/security traps; read before publishing and after platform updates).
 - **Routing:** `references/routing-matrix.md` (request → manual → library skill), `references/internal-skill-catalog.md`.
 - **Library:** `library/skills/` (34 full skills), `references/archive-skill-index.md` + `library/archive-guides/` (274 guides, SKILL.md only), `references/collections-index.md` + `library/collections/` (incl. `roclicks-meshlab/` stud props as Luau code) and `library/agents/`.
 - **Knowledge vault:** `references/fwjelaa-vault-index.md` + `library/knowledge-vault/` (1,858 notes; search with Grep, read only matches). Video lessons: `library/knowledge-vault/63 Video Lessons/Video Lessons Start Here.md`. Open-source repos: `64 Open Source Repos/`. Top games: `65 Top Games Vault (Filhao2019)/00 Home.md`.

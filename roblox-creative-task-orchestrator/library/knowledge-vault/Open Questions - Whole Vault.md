@@ -221,3 +221,23 @@ See also: [[00 Start Here]], [[Glossary]], [[Open Questions]].
 - Default camera zoom distances and the starting camera distance (about 12 to 13 studs) are set by the camera scripts and not documented on the StarterPlayer page.
 - Voxel grain: older voxel notes use 0.3 and 0.4 stud grains; [[Voxel Scale Grids and Stud Alignment]] prefers binary 0.25 and 0.5 for anything tiled or scripted. Both are reasonable; pick one per project.
 - [[MagicaVoxel]]'s 256 voxels per axis limit and its OBJ exporter behaviour come from community sources; [[Blockbench]] glTF unit mapping and Goxel face merging are unconfirmed.
+
+## Round 10 additions (December 2026)
+
+Checked 2026-12-09 by roblox-creative-task-orchestrator (adaptation under CC BY 4.0); details, priorities and sources in `references/production-hardening.md`.
+
+### Resolved or corrected
+- `MarketplaceService:PromptProductPurchase` is **not** marked deprecated on its reference page (Round 3 said it was). Marked deprecated: `GetProductInfo`, `PlayerOwnsAsset`, `PlayerOwnsBundle`, `PromptPremiumPurchase`. `GetProductInfoAsync`, `PlayerOwnsAssetAsync` and `PlayerOwnsBundleAsync` exist (that they replace them is inferred from the names).
+- `UnreliableRemoteEvent` payload limit is 1,000 bytes (docs); notes that keep snapshots under 900 bytes are using a safety margin.
+- DataStore limits: per experience and shared with Open Cloud, plus per-server defaults (`60 + players × 40`); storage `500 MB + 1 MB × lifetime users`; throttled requests queue up to 30, then fail with 301-306; a failed write may still have reached the backend.
+- MemoryStore data expires after at most 45 days. `DataModel.ServerLowMemoryWarning` exists (event, no parameters; trigger undocumented).
+
+### Platform changes found
+- Pass free trials (live 2 Dec 2026): ownership checks return true during a trial. PlayerCharacterDestroyBehavior on by default (11 Nov 2026; opt-out removed end of Feb 2027). Avatar Joint Upgrade forced for R15 on 18 Feb 2027. Content property serialization (Rojo >= 7.7.1). `game.ServerRegion`. Cross-game ban lists (29 Jan 2027). IARC in Australia (26 Jan 2027). Minimum draw distance 500 studs. `AudioFader.Volume` range 0-10. Teleports testable in Studio.
+
+### Still not verified
+- A 6-second per-key DataStore write cooldown (the limits page now states per-key throughput only); DataStores storing `buffer`; behaviour past the storage limit; `SetRateLimitForRequestType` allowed range.
+- ProcessReceipt: auto-refund of unprocessed receipts, retry on another server, behaviour at server shutdown (docs only say it retries on the next join).
+- MessagingService limits, Studio support and delivery guarantees (absent from the class and guide pages); collision group maximum (PhysicsService deprecated, no value on the page); `Humanoid:MoveTo` 8-second timeout (not stated).
+- Server-side distance or line-of-sight checks for ProximityPrompt (not documented: always validate on the server).
+- `PromptRobuxTransferAsync` rules; `GetPassOwnershipAsync` time field types.

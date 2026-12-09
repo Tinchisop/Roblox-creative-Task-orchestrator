@@ -102,6 +102,7 @@ Look up a bug by what you see, not by API name. Grep this file for the words you
 - death animation never plays, body falls apart | BreakJointsOnDeath left true | Set BreakJointsOnDeath = false before death | [[Humanoid States and Animation]] [[Ragdolls and Physics-Based Animation]]
 - skinned mesh crumples at shoulders and hips, fine in Blender | More than 4 bone influences per vertex | Limit Total 4, Normalize All, re-export | [[Weight Painting and Skinning for Roblox]]
 - blade twists inside the hand during swings | Grip correction spring active during attacks | Lock the grip during attack clips | [[Held Weapons on Motor6D - Locking the Grip During Attacks]]
+- accessories or procedural attachments break on R15 after 18 Feb 2027 | Avatar Joint Upgrade forced: AccessoryRigidConstraint replaces AccessoryWeld, Attachment.CFrame must not be animated | Test with the upgrade on now; remove AccessoryWeld lookups and attachment animation | [[Open Questions - Whole Vault]] (production-hardening H3, 2026-12)
 
 ## VFX, particles, beams and highlights
 
@@ -218,6 +219,8 @@ Look up a bug by what you see, not by API name. Grep this file for the words you
 - data restore gets overwritten | Restored with SetAsync while the player was online | Restore only while the player is offline and unlocked | [[Data Loss Prevention and Recovery]] [[Resetting One Player's Data Safely]]
 - one player's saves throttle while the server's request budget looks fine | Per-key write throughput (4 MB per minute, rounded up per KB) exceeded by a large profile | Save less often or shrink the profile | [[DataStore Fundamentals]] [[Engine Limits, Quotas and Defaults - Cheat Sheet]]
 - MemoryStore SetAsync or AddAsync errors on the expiration argument | Expiration above 3,888,000 s (45 days) | Clamp expirations to 45 days | [[MemoryStore Service]] [[Engine Limits, Quotas and Defaults - Cheat Sheet]]
+- saves write zeros or empty leaderstats when players leave (since Nov 2026) | PlayerCharacterDestroyBehavior is on: the Player is destroyed 5 s after PlayerRemoving handlers, the save read Instances after yielding | Copy the profile table before the first yield and save the copy | [[Saving Correctly - Autosave and BindToClose]] (production-hardening H2, 2026-12)
+- saves fail with errors 301-306 while a back-office or Open Cloud job runs | DataStore budgets are per experience and shared with Open Cloud | Run jobs off-peak and throttled; idempotent UpdateAsync writes | [[DataStore Fundamentals]] (production-hardening H5, 2026-12)
 
 ## Monetization and receipts
 
@@ -241,6 +244,7 @@ Look up a bug by what you see, not by API name. Grep this file for the words you
 - selling a crate or loot box for Robux with random rewards | Paid random items need disclosed odds | Show final-outcome odds before purchase, from the same table the server rolls | [[Paid Random Items and Odds Disclosure in Practice]] [[Regional Compliance - Paid Random Items and Country Rules]]
 - players go too long without a rare drop and want a bad-luck guarantee | Independent rolls with no pity counter | Pity counter kept with the drop table and saved per player | [[Drop Tables Rarity and Pity Systems]] [[Rarity Ladders and Drop Pacing Math]]
 - purchase not granted until the player rejoins or buys again | ProcessReceipt returned NotProcessedYet (player absent or save failed); Roblox re-sends only on rejoin or the next purchase | Keep it pending; grant idempotently by PurchaseId when the receipt returns | [[Developer Products and ProcessReceipt]] [[Purchase Data and Receipts]]
+- players who never paid keep VIP items or pass rewards (since Dec 2026) | Pass free trial: UserOwnsGamePassAsync and PromptGamePassPurchaseFinished report ownership during the trial | Save permanent rewards only when GetPassOwnershipAsync(...).Owned is true; session perks on .Active | [[Game Passes]] (production-hardening H1, 2026-12)
 
 ## Performance, memory and lag
 
@@ -298,6 +302,8 @@ Look up a bug by what you see, not by API name. Grep this file for the words you
 - Rojo deleted the hand-built map on connect | $path on Workspace without ignoring unknown instances | Map code containers only, or $ignoreUnknownInstances: true | [[External Tooling - Rojo Wally Selene StyLua]]
 - every Studio test feels laggy | Network emulation left on | Zero it after network tests | [[Studio Settings and Shortcuts]]
 - tuned values lost when pressing Stop | Values tuned during a play test | Copy, Stop, paste; or tune attributes in Edit | [[Studio Interface Tour]] [[Testing Modes - Play Run and Multi-Client]]
+- Rojo build fails with "Property type mismatch ... SharedString" or "Content property conflict" | Asset properties now serialize as *Content (Nov 2026) | Rojo >= 7.7.1; set either X or XContent, never both | [[Open Questions - Whole Vault]] (production-hardening H4, 2026-12)
+- teleport code works in Team Test but not live (or the reverse) | Studio test teleports: TeleportAsync only, PrivateServerId never empty in Team Test, empty JobId in Local Test | Pass server role in teleport data; treat Studio as smoke test | [[Teleporting and Multi-Place Games]] (production-hardening H6, 2026-12)
 
 ## Building, importing and modelling
 
@@ -333,6 +339,7 @@ Look up a bug by what you see, not by API name. Grep this file for the words you
 - loading screen never goes away for some players | WaitForChild without timeout on a streamed instance | Timeouts plus a watchdog | [[Streaming Joins - Frozen Players and Loading Screen Teardown]]
 - other players hang frozen in mid-air after spawning | Their client has not started simulating yet | Expected; spawn on the ground, optional cosmetic fade | [[Streaming Joins - Frozen Players and Loading Screen Teardown]]
 - players stuck after a join fix | Server anchored roots and missed the unanchor | Never anchor to hide join poses | [[Streaming Joins - Frozen Players and Loading Screen Teardown]]
+- low-end devices show empty areas in the distance after Nov 2026 | Minimum draw distance rose to 500 studs while StreamingTargetRadius is smaller | Review StreamingTargetRadius against 500 studs | [[Open Questions - Whole Vault]] (production-hardening H10, 2026-12)
 
 ## Security and exploits
 
@@ -366,3 +373,5 @@ Look up a bug by what you see, not by API name. Grep this file for the words you
 - Discord link or social handles no longer show in game, AllowedExternalLinkReferences is always empty | In-game social links ended early 2026; the field is legacy | Put links on the game page (shown to age-checked 16+); in game say "see our game page" | [[Discord Servers for Roblox Games]] [[API Renames and Deprecations 2025-2026]]
 - live bug reports cannot be matched to a server | No job id or version in logs | Log JobId and place version | [[Debugging Live Servers]]
 - error report fragments into thousands of unique errors | Error messages contain ids and numbers | Normalise numbers, ids and quotes before reporting | [[Error Handling - pcall xpcall and Promise Patterns]] [[Crash and Error Telemetry]]
+- Kids & Select game disappears for players in Australia (from 26 Jan 2027) | IARC questionnaire not accepted in Configure | Review and accept the pre-filled IARC rating | [[Age Checks and Safety Features]] (production-hardening H8, 2026-12)
+

@@ -48,7 +48,7 @@ One request becomes four subtasks, each with the smallest guide that fits. The a
 | Folder | Contents |
 |---|---|
 | `SKILL.md` | The orchestrator: phase pipeline, decomposition rules, MCP rules and the error checklist. |
-| `references/` (manuals) | **11 expert manuals** written for this skill and checked against the Creator Hub (Dec 2026): traps and limits (symptom → cause → fix), VFX, SFX/audio, Blender → Roblox pipeline, LEGO/stud style, maps and level design, UI/HUD, Luau + animation + cinematics, QA and optimisation, production playbooks, MCP coordination. |
+| `references/` (manuals) | **12 expert manuals** written for this skill and checked against the Creator Hub (Dec 2026): traps and limits (symptom → cause → fix), VFX, SFX/audio, Blender → Roblox pipeline, LEGO/stud style, maps and level design, UI/HUD, Luau + animation + cinematics, QA and optimisation, production playbooks, MCP coordination. |
 | `scripts/` | **6 tested tools:** Blender export checker/fixer/FBX exporter, multi-angle visual check, LEGO brick generator, read-only Studio scene audit, VFX player and SFX mixer modules. |
 | `references/` (indexes) | Routing matrix (which manual and skill to use for what), catalogs, indexes and license credits. |
 | `library/skills/` | **34 full skills** with their scripts and references: code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis, learning from videos, whole-game pipeline and image-to-3D creatures. |

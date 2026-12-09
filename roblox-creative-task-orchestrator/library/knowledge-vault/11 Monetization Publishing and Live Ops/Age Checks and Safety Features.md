@@ -230,6 +230,14 @@ If your game is cooperative and chat matters, the Text Chat matchmaking signal h
 [[Text Chat Customization with TextChatService]] · Community and Moderation Start Here · Discord Servers for Roblox Games · Voice Chat and Safety Features · Official Docs - Security and Moderation · Roblox Policies on AI-Generated Content
 <!-- auto-links:end -->
 
+## Update December 2026: IARC ratings in Australia
+
+- From 26 Jan 2027 Kids & Select experiences need a completed IARC questionnaire to stay playable in Australia. Roblox pre-fills existing ones and notifies creators by the end of December; the creator accepts in Configure. Not accepted in time: the game "may be removed" from the Kids & Select catalog in Australia.
+- Source: https://devforum.roblox.com/t/introducing-iarc-age-ratings-in-australia/4985897 (confirmed). Treatment of PolicyService-gated loot boxes: pending.
+
+> Added by roblox-creative-task-orchestrator (adaptation under CC BY 4.0 of the fwjelaa vault), checked 2026-12-09. Full finding: `references/production-hardening.md` H8.
+
+
 <!-- related:start -->
 ## Related
 [[Policy and Age Rules 2026]] · [[TextChatService - Engine Reference Card]] · [[Voice Chat and Safety Features]] · [[API Renames and Deprecations 2025-2026]] · [[Discord Servers for Roblox Games]] · [[Block and Mute Respecting Platform Rules]]

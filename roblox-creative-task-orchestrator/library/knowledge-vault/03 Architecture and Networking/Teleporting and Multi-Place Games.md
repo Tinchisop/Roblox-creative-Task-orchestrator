@@ -331,6 +331,15 @@ The senior trade-off: splitting a game into places allows bigger worlds and sepa
 [[Official Docs - Networking and Multiplayer]] · Multiplayer Services Start Here · Server Shutdowns Soft Updates and Migration · Server Browsers and Server Lists · Session Lock
 <!-- auto-links:end -->
 
+## Update December 2026: teleports in Studio tests
+
+- Test and Team Test can now run `TeleportAsync` within the same experience without publishing. `Teleport`, `TeleportPartyAsync`, `TeleportToPlaceAsync` and `GetPlayerPlaceInstanceAsync` are unsupported in testing; VIP teleports fail in Team Test.
+- Local Test: `game.JobId` and `game.PrivateServerId` are always empty. Team Test: `PrivateServerId` is never empty and `ReservedServerId` may not match it. Don't detect server type from these ids; pass it in teleport data.
+- Source: https://devforum.roblox.com/t/test-teleports-in-studio/4977640 (confirmed).
+
+> Added by roblox-creative-task-orchestrator (adaptation under CC BY 4.0 of the fwjelaa vault), checked 2026-12-09. Full finding: `references/production-hardening.md` H6.
+
+
 <!-- related:start -->
 ## Related
 [[TeleportService - Engine Reference Card]] · [[Joining Friends Parties and Private Servers]] · [[Server Hop Rejoin and Server Lists with Ping]] · [[Server Browsers and Server Lists]] · [[Server Shutdowns Soft Updates and Migration]] · [[Client-Server Model]]

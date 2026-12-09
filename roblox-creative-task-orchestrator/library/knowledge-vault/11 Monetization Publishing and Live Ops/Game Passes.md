@@ -285,6 +285,15 @@ Turn pass effects off where they would break the tutorial. The reference project
 [[Official Docs - Monetization]] · Shop with Game Passes and Developer Products End to End · Purchase Data and Receipts · Skill - Roblox Monetization Compliance · Genre Playbook - Simulators · UGC Pricing Limiteds and Marketplace Rules
 <!-- auto-links:end -->
 
+## Update December 2026: pass free trials
+
+- Since 2 Dec 2026 a pass can offer a one-session free trial (minimum one hour, one per player per pass). During the trial `UserOwnsGamePassAsync` returns true and `PromptGamePassPurchaseFinished(player, passId, true)` fires, as for a purchase. When the trial ends nothing fires.
+- Grant saved or permanent rewards only when `MarketplaceService:GetPassOwnershipAsync(player, passId).Owned` is true; use `.Active` for session perks. Re-check ownership instead of caching it in the profile.
+- Source: https://devforum.roblox.com/t/introducing-pass-free-trials/4995943 (confirmed).
+
+> Added by roblox-creative-task-orchestrator (adaptation under CC BY 4.0 of the fwjelaa vault), checked 2026-12-09. Full finding: `references/production-hardening.md` H1.
+
+
 <!-- related:start -->
 ## Related
 [[Shop with Game Passes and Developer Products End to End]] · [[Robux Price Points and Offer Design]] · [[Purchase Data and Receipts]] · [[Subscriptions and Premium Payouts]] · [[Refunds Chargebacks and Purchase Support]] · [[Roblox Policies Ratings and Compliance]] · [[Paid Random Items and Odds Disclosure in Practice]] · [[Economy Inflation Sinks and Faucets Math]] · [[Ads and Rewarded Video]] · [[Community Building]]

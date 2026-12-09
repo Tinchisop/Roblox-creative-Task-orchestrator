@@ -333,6 +333,15 @@ The reference project's leaderboard service applied the most important rule here
 [[Skill - Roblox DataStore Safety]] · Debugging DataStore Problems · Cookbook - Data and Saving · Session Lock · Official Docs - Data and Persistence · Saved Inventory End to End
 <!-- auto-links:end -->
 
+## Update December 2026: the Player is destroyed 5 seconds after PlayerRemoving
+
+- From 11 Nov 2026 `PlayerCharacterDestroyBehavior` `Default` behaves as `Enabled`: `Destroy()` runs on the Player 5 s after `PlayerRemoving` handlers, and on the Character right after `CharacterRemoving` handlers. The opt-out is removed at the end of February 2027.
+- A save that yields and then reads leaderstats, attributes or children of the Player saves empty values. Copy the profile table before the first yield and save the copy.
+- Source: https://devforum.roblox.com/t/playercharacterdestroybehavior-will-be-default-on-november-11/4975616 (confirmed).
+
+> Added by roblox-creative-task-orchestrator (adaptation under CC BY 4.0 of the fwjelaa vault), checked 2026-12-09. Full finding: `references/production-hardening.md` H2.
+
+
 <!-- related:start -->
 ## Related
 [[Cookbook - Data and Saving]] · [[Debugging DataStore Problems]] · [[Data Schema Design and Migrations]] · [[Open Cloud APIs]] · [[Serial-Numbered Limited Items - Atomic Counters]] · [[Trading Systems Without Duplication]] · [[MemoryStore Service]] · [[Schema Migrations - Worked Case Studies]] · [[Global State and Live Config]] · [[HttpService and External APIs]]
