@@ -45,3 +45,4 @@ source: "22 GitHub repositories reviewed 2026-12-08"
 - Read a tool's README and scripts before running it; nothing here was executed during the review.
 - Art, thumbnails and screenshots of other games are reference only, never assets to ship.
 - APIs and versions were current on 2026-12-08; check each repo before relying on a flag or command.
+- [[Traps and Studio MCP - roblox-brain and others]] — roblox-brain traps, roclicks meshlab, SyphoDev prover, mcp-for-blender inspection, Obsidian GDD vaults and MCP Notes Tools (2026-12-08)

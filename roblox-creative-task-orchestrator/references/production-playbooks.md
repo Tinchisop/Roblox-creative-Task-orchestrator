@@ -13,6 +13,15 @@ How the orchestrator breaks common creative requests into ordered phases. Every 
 
 Systems code (data, remotes, economy) runs alongside phases 3-5, before UI that depends on it. Get the user's approval at the end of phase 1 for large jobs and after the greybox for maps.
 
+## Plan-phase documents
+
+Keep the plan in files the next session (or agent) can read, not only in chat:
+
+- **Mini GDD** (one page per feature): player fantasy, core loop (action → reward → spend → stronger action), session length, progression curve (what the player unlocks at minutes 1, 5, 15, 60), reward table with sources and sinks, pacing of the level (tension / release beats, where the landmarks and rewards sit), retention hooks (daily, streaks, goals), and how each will be tested (concept → prototype → build).
+- **Decision records (ADR)** for choices that are expensive to undo, one short note each: *Decision / Why / Trade-offs / When to revisit*. Examples: Audio API vs legacy Sound, meshes vs parts for the stud look, streaming mode for the hub, server-authoritative combat model.
+- **Diagrams as data:** state machines (boss phases, UI flow), skill trees and economy loops as Obsidian `.canvas` (JSON) or Mermaid, so they diff in git; keep binary assets out of the vault.
+- If the project vault is reachable over MCP (see `mcp-coordination.md` §3b), read it before planning and append a change note after each phase.
+
 ## Island (floating island, biome, hub)
 
 1. **Plan:** purpose (hub, level, biome), radius, connection to other islands, landmark, 3-5 zones, style (stud / voxel / low-poly), budget (parts, meshes).

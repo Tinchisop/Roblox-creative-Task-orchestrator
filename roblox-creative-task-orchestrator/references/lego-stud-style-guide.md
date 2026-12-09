@@ -56,6 +56,18 @@ When a kit must be meshes (thousands of repeated pieces, custom silhouettes, a h
 - Pivot at the bottom centre; sizes in whole studs so pieces snap on Studio's 1-stud grid.
 - In Studio: `CollisionFidelity = Box` for bricks (their collision is a box anyway), `RenderFidelity = Automatic`.
 
+## 6b. Stud models as code (meshlab + Lune)
+
+A third route, bundled in `library/collections/roclicks-meshlab/` (RoClicks, MIT; read its `BRIEF.md` first): each prop is a Luau function that adds triangles to an `EditableMesh`. The same file runs under **Lune** (a stand-in EditableMesh writes an `.obj`) and inside Studio.
+
+1. Model: `return function(em, lib, Shapes, part) … end` using `S:bevelBox`, `S:box`, `S:lathe`, `S:loft`, `S:tube`; units are studs, front faces −Z, ground Y = 0; a separately moving piece is its own `part("Name")`. Ambient occlusion is baked into vertex colours between `Shapes.beginBake` and `Shapes.finishBake`.
+2. Studs are a **tiling normal map** (one UV unit = one stud cell, cell 0.6 studs in that kit), not geometry: far cheaper than modelled studs.
+3. Build and look: `lune run meshlab/run <Name>` → `blender -b -P meshlab/render.py -- out/<Name>.obj out/<Name>.png hero 1.4`. Check hero, front, side and rear renders for floating pieces, reversed faces, holes and proportions against a 5-stud character; batch renders on a labelled contact sheet.
+4. Into Roblox: run live on EditableMesh (`StudioBuild.luau`, needs "Allow Mesh & Image APIs"), bake to data modules (`tools/bake_meshdata`), or export OBJ parts + `tools/pack_glb.py` and import with Scale Unit = Stud (merge meshes off; parts arrive rotated 180° on Y).
+5. Limits and gotchas: 20,000 triangles / 60,000 vertices per EditableMesh (small props 200-3k, vehicles < 15k); in Lune 0.10.5 `CFrame.lookAt` is wrong for directions with a Z component (use the kit's `Props.lookAt`); lathed shapes shear the stud grid unless each rib gets its own UV island.
+
+Review the kit's scripts before running them (they are local only: no network calls).
+
 ## 7. Blockout checkpoint for maps
 
 For a whole map: block every zone with plain named parts (`BLOCKOUT_Shop`, `BLOCKOUT_Spawn`), screenshot, and let the user approve or move blocks before decorating (`maps-level-design.md`).
@@ -72,4 +84,4 @@ For a whole map: block every zone with plain named parts (`BLOCKOUT_Shop`, `BLOC
 
 ## Sources
 
-Style doctrine summarised in our own words from zriptic/roclicks-skills `studify` (MIT) and the user's `stud-asset-pack` skill; brick proportions from standard LEGO geometry ratios.
+Style doctrine summarised in our own words from zriptic/roclicks-skills `studify` (MIT) and the user's `stud-asset-pack` skill; brick proportions from standard LEGO geometry ratios. meshlab route: zriptic/roclicks-skills `meshlab/` and roclicks.gg "stud models with Lune" (MIT), bundled unchanged.

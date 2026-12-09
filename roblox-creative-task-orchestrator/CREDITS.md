@@ -50,7 +50,7 @@ Copied with their license file; copies also in references/sources/licenses/<owne
 
 ## Manuals and scripts written for this skill (references/, scripts/) — v1.4.0
 
-The ten manuals in references/ (vfx-guide, sfx-audio-guide, blender-3d-pipeline, lego-stud-style-guide, maps-level-design, ui-hud-architecture, luau-animations-cinematics, qa-optimization-checklist, production-playbooks, mcp-coordination) and the five scripts in scripts/ are original work of this repository. Facts were checked against the Roblox Creator Hub and DevForum (December 2026). Knowledge from these MIT-licensed repositories was studied and rewritten in our own words; no text or code was copied, and each manual lists its sources at the end:
+The manuals in references/ (ten in v1.4.0, plus traps-and-limits in v1.5.0) (vfx-guide, sfx-audio-guide, blender-3d-pipeline, lego-stud-style-guide, maps-level-design, ui-hud-architecture, luau-animations-cinematics, qa-optimization-checklist, production-playbooks, mcp-coordination) and the five scripts in scripts/ are original work of this repository. Facts were checked against the Roblox Creator Hub and DevForum (December 2026). Knowledge from these MIT-licensed repositories was studied and rewritten in our own words; no text or code was copied, and each manual lists its sources at the end:
 
 | Source | Author | License | Used for |
 |---|---|---|---|
@@ -59,7 +59,10 @@ The ten manuals in references/ (vfx-guide, sfx-audio-guide, blender-3d-pipeline,
 | github.com/Frxctured/roblox-vfxmith | Frxctured | MIT | ParticleEmitter usage statistics |
 | github.com/gogolumo/rbsmithy-roblox-claude-skill | RBSmithy | MIT | QA playbook topics |
 | github.com/MSayib/roblox-dev-skill | MSayib | MIT | Built-in Studio MCP notes, engine changes |
-| github.com/zriptic/roclicks-skills (studify) | RoClicks | MIT | Stud style rules (already bundled as an archived guide) |
+| github.com/zriptic/roclicks-skills (studify, meshlab, ui-maker) | RoClicks | MIT | Stud style rules, meshlab pipeline (bundled unchanged in library/collections/roclicks-meshlab/), HTML-first UI flow |
+| github.com/TabooHarmony/roblox-brain (v3) | Bloxec (TabooHarmony) | MIT | traps-and-limits.md, Studio MCP rules, UI/audio/camera/animation traps (field values marked as such) |
+| github.com/ahujasid/mcp-for-blender | ahujasid | GPL-3.0 (MIT up to v2.3.4) | Only the idea of multi-angle / wireframe / X-ray inspection; visual_check.py is original code |
+| community.obsidian.md/plugins/mcp-notes-tools | msnp1381 | 0BSD | Described in mcp-coordination.md §3b; not bundled |
 
 ## Knowledge vault (library/knowledge-vault/)
 

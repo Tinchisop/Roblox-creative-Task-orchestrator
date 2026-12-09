@@ -97,6 +97,10 @@ From concept to a clean `MeshPart` in Studio, with Blender MCP and Roblox Studio
 2. Studio MCP: import (or `insert_asset` once uploaded) → `inspect_instance` to read size/tris/fidelity → `execute_luau` with `qa_audit.luau` → `screen_capture` from the player camera.
 3. Fix in Blender, re-export with the same file name, re-import (replace), re-check. Never fix scale in Studio by resizing a MeshPart you will re-import later.
 
+## 10. Studio-like preview renders
+
+A model judged under Blender's default look (filmic curve, HDRI, soft light) reads differently in Roblox. For previews that match a default Studio place (Future-style lighting, early afternoon): one warm **sun** high up with crisp shadows (energy ~3.2, colour ≈ RGB 255/246/232, angular size ~2.5°); a flat grey-blue **ambient fill** from the world, not an HDRI; a blue gradient **sky visible to the camera only** (horizon ≈ 196/222/245, zenith ≈ 86/156/230) that doesn't light the model; colour management **Standard, look None** (no filmic curve) so saturated colours stay saturated. `scripts/blender/visual_check.py --studio-light` applies this; `library/collections/roclicks-meshlab/render.py` is a complete reference renderer.
+
 ## Sources
 
-Creator Hub "Export requirements" and Blender pages; DevForum staff posts on the importer limits (checked 2026-12). Presets cross-checked with EL4CTEO/blender-skills `blender-export-pipelines` (MIT, bundled in library/collections). Budgets and modeling rules: craft knowledge, consistent with RobLe3/cc-blender-skill and arjun988/blender-skills.
+Creator Hub "Export requirements" and Blender pages; DevForum staff posts on the importer limits (checked 2026-12). Presets cross-checked with EL4CTEO/blender-skills `blender-export-pipelines` (MIT, bundled in library/collections). Budgets and modeling rules: craft knowledge, consistent with RobLe3/cc-blender-skill and arjun988/blender-skills. Preview lighting values from roclicks `meshlab/render.py` (MIT). Multi-angle inspection idea (front/back/left/right/top/three-quarter; solid, wireframe, X-ray; animation strips) from the `look` tool of ahujasid/mcp-for-blender; no code taken (GPL-3.0 since v2.4.0).

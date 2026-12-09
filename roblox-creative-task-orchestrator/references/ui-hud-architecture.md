@@ -77,6 +77,12 @@ Rules: animate `UIScale`, `Position`, `Rotation`, transparency; not `Size` of la
 - `CanvasGroup` and large images cost memory; reuse image ids; keep UI textures ≤ 1024².
 - Disable invisible ScreenGuis (`Enabled = false`) rather than only hiding children.
 
+## 7b. Design in HTML first (optional, for big UI packs)
+
+For a shop/inventory/HUD set, approving pixels is cheaper in a browser than in Studio. The RoClicks *roblox-ui-maker* flow (archived guide in `library/archive-guides/roclicks-skills-main/`): design every screen in HTML/CSS from a style reference, **with all states** (empty, full, locked, hover/pressed, error) and a **phone layout**; get approval; then export each screen to JSON and build the ScreenGui from it (frames, UICorner, UIStroke, UIGradient natively; complex art rasterised at 2× and uploaded as images); finally compare a mock render of the Roblox result against the approved HTML. Keep the HTML as the source of truth and regenerate instead of hand-editing the Studio copy. For quick work, the headless JSON mockups in `library/skills/roblox-ui/` do the same job with less setup.
+
+Engine traps that break approved designs (insets, top bar, text caps under UIScale, CanvasGroup blur, 3-slot mobile hotbar, portrait phones): `traps-and-limits.md` §5.
+
 ## 8. Checklist
 
 - [ ] Layers as separate ScreenGuis; `ResetOnSpawn = false`; safe insets set.

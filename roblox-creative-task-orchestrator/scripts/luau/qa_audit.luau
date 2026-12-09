@@ -13,9 +13,11 @@
 local CONFIG = {
 	maxListed = 8, -- worst offenders listed per check
 	highParticleRate = 60, -- enabled emitters above this Rate are flagged
+	mobileRateCap = 100, -- one emitter makes ~100 particles/s on mobile (field value): higher Rate is wasted there
+	brightRoomLights = 12, -- this many enabled lights inside one model usually blows a room out
 	longParticleLifetime = 5, -- seconds
 	bigParticleSize = 30, -- studs, max of the Size sequence
-	highlightLimit = 31, -- client display limit per the Highlight class reference
+	highlightLimit = 255, -- client display limit (Creator Hub highlighting guide); disabled ones count
 	shadowLightBudget = 8,
 	emitterBudget = 120, -- ParticleEmitters in the place (always-on + templates in Workspace)
 	root = workspace, -- audit this subtree for 3D checks (set to a Model to audit one build)
@@ -98,6 +100,8 @@ end
 local emitters: { ParticleEmitter } = {}
 local beams, trails, highlights = 0, 0, 0
 local shadowLights: { Instance } = {}
+local disabledHighlights: { Instance } = {}
+local lightsPerModel: { [Instance]: number } = {}
 
 for _, inst in CONFIG.root:GetDescendants() do
 	if inst:IsA("BasePart") then
@@ -130,9 +134,16 @@ for _, inst in CONFIG.root:GetDescendants() do
 		trails += 1
 	elseif inst:IsA("Highlight") then
 		highlights += 1
+		if not (inst :: Highlight).Enabled then
+			table.insert(disabledHighlights, inst)
+		end
 	elseif inst:IsA("Light") then
 		if (inst :: Light).Shadows and (inst :: Light).Enabled then
 			table.insert(shadowLights, inst)
+		end
+		local owner = inst:FindFirstAncestorOfClass("Model")
+		if owner and (inst :: Light).Enabled then
+			lightsPerModel[owner] = (lightsPerModel[owner] or 0) + 1
 		end
 	end
 end
@@ -166,7 +177,15 @@ local hotEmitters: { Instance } = {}
 local longLife: { Instance } = {}
 local bigSize: { Instance } = {}
 local litGlow: { Instance } = {}
+local overMobileCap: { Instance } = {}
+local previewTextures: { Instance } = {}
 for _, e in emitters do
+	if e.Rate > CONFIG.mobileRateCap then
+		table.insert(overMobileCap, e)
+	end
+	if string.find(e.Texture, "vfxpreview", 1, true) then
+		table.insert(previewTextures, e)
+	end
 	if e.Enabled and e.Rate > CONFIG.highParticleRate then
 		table.insert(hotEmitters, e)
 	end
@@ -200,9 +219,28 @@ listSome(
 	"glows usually want LightInfluence 0"
 )
 listSome("Enabled lights with Shadows", shadowLights, string.format("budget ~%d", CONFIG.shadowLightBudget))
+listSome("Disabled Highlights", disabledHighlights, "still take a slot of the 255: delete the ones you won't reuse")
+listSome(
+	"Emitters with Rate above the mobile cap",
+	overMobileCap,
+	"phones cap at ~100/s: add emitters or bigger particles"
+)
+listSome(
+	"Emitters using local vfxpreview textures",
+	previewTextures,
+	"exist only in local Studio: upload them or they are invisible live"
+)
+local brightModels: { Instance } = {}
+for model, n in lightsPerModel do
+	if n >= CONFIG.brightRoomLights then
+		table.insert(brightModels, model)
+	end
+end
+listSome("Models with many enabled lights", brightModels, "light pools add up and blow rooms out; merge or dim")
 
 -- 4. Audio ----------------------------------------------------------------------------------------
 local noGroup: { Instance } = {}
+local loud: { Instance } = {}
 local sounds = 0
 for _, inst in game:GetDescendants() do
 	local ok, isSound = pcall(function()
@@ -212,6 +250,9 @@ for _, inst in game:GetDescendants() do
 		sounds += 1
 		if (inst :: Sound).SoundGroup == nil then
 			table.insert(noGroup, inst)
+		end
+		if (inst :: Sound).Volume > 1 then
+			table.insert(loud, inst)
 		end
 	end
 end
@@ -224,12 +265,20 @@ end
 out("== Audio")
 out(string.format("  Sounds: %d  SoundGroups under SoundService: %d", sounds, groups))
 listSome("Sounds without SoundGroup", noGroup, "they ignore the player's volume settings")
+listSome("Sounds with Volume > 1", loud, "clipping risk; raise RollOffMinDistance instead")
+out("  SoundService.DefaultListenerLocation = " .. tostring(safeGet(SoundService, "DefaultListenerLocation")))
 
 -- 5. UI -------------------------------------------------------------------------------------------
 local offsetOnly: { Instance } = {}
 local scaledNoCap: { Instance } = {}
 local resetOnSpawn: { Instance } = {}
+local listCentered: { Instance } = {}
 for _, gui in StarterGui:GetDescendants() do
+	if gui:IsA("UIListLayout") and gui.Parent and gui.Parent:IsA("ScrollingFrame") then
+		if gui.VerticalAlignment == Enum.VerticalAlignment.Center then
+			table.insert(listCentered, gui)
+		end
+	end
 	if gui:IsA("ScreenGui") then
 		if gui.ResetOnSpawn then
 			table.insert(resetOnSpawn, gui)
@@ -266,6 +315,12 @@ listSome(
 )
 listSome("TextScaled without UITextSizeConstraint", scaledNoCap)
 listSome("ScreenGuis with ResetOnSpawn = true", resetOnSpawn, "usually false for HUD/menus")
+listSome("Centered UIListLayout inside a ScrollingFrame", listCentered, "list opens scrolled to the middle; use Top")
+out(
+	"  StarterGui.ScreenOrientation = "
+		.. tostring(safeGet(StarterGui, "ScreenOrientation"))
+		.. " (Sensor lets phones go portrait)"
+)
 
 -- 6. Scripts --------------------------------------------------------------------------------------
 local legacy: { Instance } = {}

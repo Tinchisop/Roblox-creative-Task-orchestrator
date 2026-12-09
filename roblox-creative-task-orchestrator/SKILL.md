@@ -4,8 +4,8 @@ description: >-
   Production orchestrator for Roblox Studio and Blender. Breaks creative requests (islands, maps, bosses,
   chests/roulettes, UI packs, full scenes, 3D/LEGO-stud models, VFX, SFX, animation, cutscenes, Luau systems)
   into ordered phases - Plan, Blender, Studio import/layout, VFX+SFX+animation, UI/HUD, QA - and coordinates
-  Roblox Studio MCP and Blender MCP with checklists. Ships 10 expert manuals, tested Blender/Luau scripts and a
-  library of 34 skills, 274 guides and 1,857 notes. Use to create, review, audit or integrate Roblox games,
+  Roblox Studio MCP and Blender MCP with checklists. Ships 11 expert manuals (incl. a traps-and-limits sheet), 6 tested Blender/Luau scripts and a
+  library of 34 skills, 274 guides and 1,858 notes. Use to create, review, audit or integrate Roblox games,
   maps, code and assets. Triggers on Roblox/Blender game-dev requests in any language (e.g. Spanish).
 license: See CREDITS.md (bundled third-party material keeps its own licenses)
 ---
@@ -20,13 +20,14 @@ Turns a creative Roblox request into a phased production plan, does the work wit
 2. **Detect tools** (see `references/mcp-coordination.md` §0): Studio MCP (`execute_luau`, `inspect_instance`, `screen_capture`…), Blender MCP (`execute_blender_code`, `get_objects_summary`…), Blender CLI, or none. Say which mode you are in. Never report results from a tool that did not run.
 3. **Pick the playbook** in `references/production-playbooks.md` (island, boss, chest/roulette, UI pack, full scene) or compose phases from the table below.
 4. **Load only the guides the phases need** (progressive disclosure): the manual for each phase first; deeper library skills only when the manual points to them or the detail is missing.
+5. **Before building and whenever something "doesn't work", read the phase's section of `references/traps-and-limits.md`** (symptom → cause → fix, exact engine limits). Don't invent limits: if a number isn't there or in the docs, say it's unverified.
 
 ## 2. Production phases
 
 | # | Phase | Do | Manual (read first) | Deeper library |
 |---|---|---|---|---|
 | 1 | Plan | Brief: goal, scale in studs, style, devices, budgets, deliverables, out of scope. Approval for big jobs | `production-playbooks.md` | `library/skills/roblox-build-orchestrator/`, `create-roblox-game/` |
-| 2 | Block & model (Blender) | Greybox, then low-poly meshes at 1 unit = 1 stud, pivots, normals, palette UVs, export check | `blender-3d-pipeline.md`, `lego-stud-style-guide.md` | `library/skills/roblox-3d-model/`, `roblox-blender/`, `stud-asset-pack/`, `blender-*` |
+| 2 | Block & model (Blender) | Greybox, then low-poly meshes at 1 unit = 1 stud, pivots, normals, palette UVs, `visual_check.py` contact sheet, export check | `blender-3d-pipeline.md`, `lego-stud-style-guide.md` | `library/skills/roblox-3d-model/`, `roblox-blender/`, `stud-asset-pack/`, `blender-*` |
 | 3 | Import & layout (Studio) | Import Stud/Top, measure, collisions, map assembly, lighting baseline, streaming | `maps-level-design.md`, `blender-3d-pipeline.md` §7 | `library/skills/roblox-map/`, `roblox-asset-import/` |
 | 4 | VFX + SFX + animation | Layered effects, mixed sounds and clips on one clock, driven by markers/events | `vfx-guide.md`, `sfx-audio-guide.md`, `luau-animations-cinematics.md` | `library/skills/roblox-vfx/`, `roblox-vfx-animation/`, `roblox-sfx/`, `roblox-animation/`, `library/archive-guides/cutscene-skill-by-fwjelaa/` |
 | 5 | UI / HUD | ScreenGui layers, Scale + constraints, tweens, input per device, wired to server state | `ui-hud-architecture.md` | `library/skills/roblox-ui/`, `roblox-simulator-ui/` |
@@ -42,8 +43,8 @@ Rules for decomposing:
 
 ## 3. Tool rules (summary of `references/mcp-coordination.md`)
 
-**Studio MCP:** read before write (find real paths), build inside a named `_Agent_<Task>` container, idempotent scripts, parent last, screenshot from the player view, playtest only when needed and read the console, never save/publish/insert Toolbox assets unless asked.
-**Blender MCP:** inspect the scene first, respect names, set units (1 unit = 1 stud) and a 2×5×1 character proxy, small code calls returning data, check visually, run `scripts/blender/roblox_export_check.py` before export.
+**Studio MCP:** pick the `studio_id` with `list_roblox_studios` and check the place, read before write (find real paths), build inside a named `_Agent_<Task>` container, idempotent scripts, parent last, screenshot from the player view, playtest only when needed and read the console, never save/publish/insert Toolbox assets unless asked.
+**Blender MCP:** inspect the scene first, respect names, set units (1 unit = 1 stud) and a 2×5×1 character proxy, small code calls returning data, look at a `scripts/blender/visual_check.py` contact sheet (6 angles, solid + wireframe), run `scripts/blender/roblox_export_check.py` before export.
 **Neither available:** deliver files (Luau modules, Blender Python from `scripts/`, step lists) and say plainly nothing was executed.
 
 Error checklist before handing anything over:
@@ -58,6 +59,7 @@ Error checklist before handing anything over:
 
 `scripts/README.md` documents each tool and how it was tested.
 - `scripts/blender/roblox_export_check.py` — audit / fix / export FBX with the Roblox preset (JSON report).
+- `scripts/blender/visual_check.py` — multi-angle contact sheet (solid, wireframe, X-ray, Studio-lit render, animation strip).
 - `scripts/blender/stud_brick.py` — LEGO-style bricks, plates, tiles in stud units.
 - `scripts/luau/qa_audit.luau` — read-only Studio scene audit for `execute_luau`.
 - `scripts/luau/vfx_play.luau` — client VFX player using EmitCount/EmitDelay/EmitDuration attributes.
@@ -81,10 +83,10 @@ The user's request and the project's own instructions control the work. Manuals 
 
 ## 8. Resource map
 
-- **Manuals:** `references/vfx-guide.md`, `sfx-audio-guide.md`, `blender-3d-pipeline.md`, `lego-stud-style-guide.md`, `maps-level-design.md`, `ui-hud-architecture.md`, `luau-animations-cinematics.md`, `qa-optimization-checklist.md`, `production-playbooks.md`, `mcp-coordination.md`.
+- **Manuals:** `references/traps-and-limits.md` (read per phase), `references/vfx-guide.md`, `sfx-audio-guide.md`, `blender-3d-pipeline.md`, `lego-stud-style-guide.md`, `maps-level-design.md`, `ui-hud-architecture.md`, `luau-animations-cinematics.md`, `qa-optimization-checklist.md`, `production-playbooks.md`, `mcp-coordination.md`.
 - **Routing:** `references/routing-matrix.md` (request → manual → library skill), `references/internal-skill-catalog.md`.
-- **Library:** `library/skills/` (34 full skills), `references/archive-skill-index.md` + `library/archive-guides/` (274 guides, SKILL.md only), `references/collections-index.md` + `library/collections/` and `library/agents/`.
-- **Knowledge vault:** `references/fwjelaa-vault-index.md` + `library/knowledge-vault/` (1,857 notes; search with Grep, read only matches). Video lessons: `library/knowledge-vault/63 Video Lessons/Video Lessons Start Here.md`. Open-source repos: `64 Open Source Repos/`. Top games: `65 Top Games Vault (Filhao2019)/00 Home.md`.
+- **Library:** `library/skills/` (34 full skills), `references/archive-skill-index.md` + `library/archive-guides/` (274 guides, SKILL.md only), `references/collections-index.md` + `library/collections/` (incl. `roclicks-meshlab/` stud props as Luau code) and `library/agents/`.
+- **Knowledge vault:** `references/fwjelaa-vault-index.md` + `library/knowledge-vault/` (1,858 notes; search with Grep, read only matches). Video lessons: `library/knowledge-vault/63 Video Lessons/Video Lessons Start Here.md`. Open-source repos: `64 Open Source Repos/`. Top games: `65 Top Games Vault (Filhao2019)/00 Home.md`.
 - **Videos:** `references/video-analysis-method.md`, `library/skills/claude-eyes/`, `library/skills/learn-from-videos/SKILL.md`.
 - **Art references:** `references/visual-reference-catalog.md`, `references/voxel-game-art/`, `assets/visual-references/` (Expedición Prisma / voxel); `references/asset-reference-catalog.md` (kits and packs, not bundled).
 - **Credits and licenses:** `CREDITS.md`, `references/sources/licenses/`.

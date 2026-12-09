@@ -48,14 +48,14 @@ One request becomes four subtasks, each with the smallest guide that fits. The a
 | Folder | Contents |
 |---|---|
 | `SKILL.md` | The orchestrator: phase pipeline, decomposition rules, MCP rules and the error checklist. |
-| `references/` (manuals) | **10 expert manuals** written for this skill and checked against the Creator Hub (Dec 2026): VFX, SFX/audio, Blender → Roblox pipeline, LEGO/stud style, maps and level design, UI/HUD, Luau + animation + cinematics, QA and optimisation, production playbooks, MCP coordination. |
-| `scripts/` | **5 tested tools:** Blender export checker/fixer/FBX exporter, LEGO brick generator, read-only Studio scene audit, VFX player and SFX mixer modules. |
+| `references/` (manuals) | **11 expert manuals** written for this skill and checked against the Creator Hub (Dec 2026): traps and limits (symptom → cause → fix), VFX, SFX/audio, Blender → Roblox pipeline, LEGO/stud style, maps and level design, UI/HUD, Luau + animation + cinematics, QA and optimisation, production playbooks, MCP coordination. |
+| `scripts/` | **6 tested tools:** Blender export checker/fixer/FBX exporter, multi-angle visual check, LEGO brick generator, read-only Studio scene audit, VFX player and SFX mixer modules. |
 | `references/` (indexes) | Routing matrix (which manual and skill to use for what), catalogs, indexes and license credits. |
 | `library/skills/` | **34 full skills** with their scripts and references: code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis, learning from videos, whole-game pipeline and image-to-3D creatures. |
 | `library/collections/` | **28 more Blender agent skills** (EL4CTEO), OpenRig Studio's R15/R6 animation prompts, **3 Luau modules** (ViewportStencil, Module3D, ParallelWorker) and the roblox-ai reference data. Index: `references/collections-index.md`. |
 | `library/agents/syphodev/` | **7 optional subagents**: map, mesh, UI, VFX, SFX, animation and market scout. |
 | `library/archive-guides/` | **274 extra guides** from 16 collections (Blender, Roblox Suite, RoClicks, Scenario, fwjelaa and more). Only each guide's `SKILL.md`. |
-| `library/knowledge-vault/` | **1,857 notes**: 1,633 from the fwjelaa vault (Luau, networking, DataStores, UI, VFX, animation, physics, design, monetization, live ops…), `63 Video Lessons`, `64 Open Source Repos` (which public repo to use for what, and which to avoid) and `65 Top Games Vault` (194 notes on the top Roblox games, by Filhao2019). |
+| `library/knowledge-vault/` | **1,858 notes**: 1,633 from the fwjelaa vault (Luau, networking, DataStores, UI, VFX, animation, physics, design, monetization, live ops…), `63 Video Lessons`, `64 Open Source Repos` (18 notes: which public repo to use for what, and which to avoid) and `65 Top Games Vault` (194 notes on the top Roblox games, by Filhao2019). |
 | `assets/visual-references/` | **37 reference images** for the voxel / floating-island style of the Expedición Prisma project. |
 
 Roughly 64 MB and 3,300 files, but the agent never loads it all: it reads an index, chooses, and opens a handful of files.
@@ -88,7 +88,7 @@ flowchart TD
     P3 --> P4["4 · VFX + SFX + animation<br/>one clock"]
     P4 --> P5["5 · UI / HUD<br/>responsive, server-driven"]
     P5 --> P6["6 · QA<br/>qa_audit.luau + checklist"]
-    M -. "detail missing" .-> L[("Library<br/>34 skills · 274 guides · 1,857 notes")]
+    M -. "detail missing" .-> L[("Library<br/>34 skills · 274 guides · 1,858 notes")]
     L -.-> P1
     P6 --> O([Work + honest report])
 
@@ -105,7 +105,7 @@ flowchart TD
 1. **Understand the request.** Splits it into observable results ("island with 3 zones, walkable", "shop that works on phone") and notes whether you asked for changes or only a review.
 2. **Detect tools.** Studio MCP, Blender MCP, Blender on the command line, or none. It says which, and never reports results from a tool that didn't run.
 3. **Pick a playbook.** Island, boss, chest/roulette, UI pack or full scene, each split into the six phases. Phases you didn't ask for are skipped.
-4. **Read the manual for each phase.** Short, current, opinionated: numbers, property tables, layer skeletons, budgets. The library (34 skills, 274 guides, 1,857 notes) is opened only for depth.
+4. **Read the manual for each phase.** Short, current, opinionated: numbers, property tables, layer skeletons, budgets. The library (34 skills, 274 guides, 1,858 notes) is opened only for depth.
 5. **Build in dependency order.** Scale before layout, animation before VFX timing, server state before UI wiring. Greybox approval before decorating big maps.
 6. **Respect scope.** An audit changes nothing. It does not save, publish, upload, buy or run third-party scripts without reviewing them.
 7. **QA and report honestly.** Runs the scene audit and checklist, then separates what was verified from what still needs a live server, a real phone or a second player.
@@ -161,7 +161,18 @@ Hype edits ("made in one prompt"), hidden prompts ("full prompt in my Discord") 
 
 </details>
 
-## ✨ What's new in v1.4.0
+## ✨ What's new in v1.5.0
+
+- **`references/traps-and-limits.md`:** the mistakes that cost the most time, as *symptom → cause → fix* tables for building and lighting, animation, VFX, audio, UI, camera and Studio MCP, with the engine limits agents tend to invent. Lab-measured numbers are labelled as such. Based on TabooHarmony/roblox-brain (MIT), rewritten.
+- **`scripts/blender/visual_check.py`:** one contact sheet of a model from six angles in solid, wireframe, X-ray and Studio-lit shading, with a 5-stud character proxy and optional animation strip, so the agent looks at its own model before exporting. Tested in Blender 5.3.
+- **Stud props as code:** RoClicks *meshlab* (MIT) bundled in `library/collections/roclicks-meshlab/`: props written in Luau on EditableMesh, previewed with Lune and a Studio-lit Blender render.
+- **Studio MCP in depth:** setup, the built-in tool list, playtest loop with PASS/FAIL markers, Open Cloud without an API key, and traps (stateless calls, "Unknown error" that did run, 200k-character scripts, undo that doesn't restore).
+- **Jump maths for maps** (apex 7.2 studs, flat gap ≈ 8.7 studs at default settings) and pointers to the bundled map prover, VFX texture generator and four code gates.
+- **Plan-phase documents:** mini GDD, decision records and diagrams-as-data; optional Obsidian vault over MCP.
+- **Fix:** the Highlight limit is **255** per client (v1.4.0 said 31). `qa_audit.luau` now also flags disabled Highlights, emitters over the mobile rate cap or using local preview textures, rooms with too many lights, Sounds louder than 1, centred lists in scroll frames and portrait-allowed orientation.
+
+<details>
+<summary><b>v1.4.0</b></summary>
 
 An audit of the skill found it routed well but had no knowledge of its own: everything depended on third-party guides, some of them out of date. v1.4.0 adds a first layer written for this skill:
 
@@ -172,6 +183,8 @@ An audit of the skill found it routed well but had no knowledge of its own: ever
 - **New SKILL.md** with a clean frontmatter, phase table and progressive disclosure: manual first, library second.
 
 Knowledge from EL4CTEO/roblox-skills, adnvli/vfxskill, Frxctured/roblox-vfxmith, gogolumo/rbsmithy, MSayib/roblox-dev-skill and RoClicks (all MIT) was rewritten in our own words, with sources listed in each manual and in `CREDITS.md`.
+
+</details>
 
 <details>
 <summary><b>v1.3.0</b></summary>
@@ -281,7 +294,7 @@ The skill works on its own as guidance, but many internal skills do more with ex
 
 ## 🙏 Credits and licenses
 
-This skill is a compilation of other people's work with its own orchestrator, manuals and scripts on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez**, **EL4CTEO**, **OpenRig Studio**, **Filhao2019**, **Frxctured**, **gogolumo (RBSmithy)**, **MSayib**, **isaiahagi**, **TheNexusAvenger**, **MaximumADHD**, **Sebas_Devv** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
+This skill is a compilation of other people's work with its own orchestrator, manuals and scripts on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez**, **EL4CTEO**, **OpenRig Studio**, **Filhao2019**, **Frxctured**, **gogolumo (RBSmithy)**, **MSayib**, **TabooHarmony (roblox-brain)**, **isaiahagi**, **TheNexusAvenger**, **MaximumADHD**, **Sebas_Devv** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
 
 Full details in [`CREDITS.md`](roblox-creative-task-orchestrator/CREDITS.md); license texts in `roblox-creative-task-orchestrator/references/sources/licenses/`. The banner, diagrams and walkthrough animations in `docs/media/` were made for this repository.
 

@@ -87,7 +87,7 @@ R = effect radius in studs. Times relative to the hit.
 
 - **Beam**: needs `Attachment0`/`Attachment1`; `Segments` only matter when curved; `ZOffset` for layering; textures should tile horizontally.
 - **Trail**: emits while the attachments move; `Lifetime` controls length; `MinLength` avoids jitter when still; set `Enabled = false` between swings to avoid ghost trails.
-- **Highlight**: outline/fill on a model. Client-side limit: the class reference says **31** visible at once (extras silently ignored; disabled ones still count), the effects guide says 255 and players report ~25 in live games. Treat it as scarce: one per focused target, `DepthMode = Occluded` unless seeing through walls is intended.
+- **Highlight**: outline/fill on a model. The Creator Hub highlighting guide sets the client limit at **255 at once**; extras are silently ignored and a **disabled Highlight still takes a slot**, so delete the ones you won't reuse. Adding or removing one rebuilds geometry (frame spikes): restyle or fade existing ones instead of creating new ones every hit. The first one on screen can cost up to ~1 ms of GPU on phones. `Adornee` must be a Model or BasePart (a Folder draws nothing, no error). Don't nest highlighted objects. One per focused target, `DepthMode = Occluded` unless seeing through walls is intended.
 - **Lights**: a short-lived `PointLight` sells an impact more than ten extra particles. `Shadows = true` on very few lights; fade brightness, don't pop.
 - **Neon parts / ForceField material**: cheap solid shapes for slashes, shields and shockwave meshes; tween `Size`, `Transparency` and `CFrame` on the client.
 - **Mesh VFX**: ring, sphere, crescent and spike MeshParts with `Material = Neon` or a texture with `Transparency`, scaled and faded by tween. Anchored, `CanCollide/CanTouch/CanQuery = false`, `CastShadow = false`.
@@ -117,6 +117,12 @@ R = effect radius in studs. Times relative to the hit.
 ## 7. Where to go deeper
 
 `library/skills/roblox-vfx/`, `library/skills/roblox-vfx-animation/`, archived `roclicks-skills-main` VFX guides, vault `07 Lighting VFX and Audio` and `47 Game Feel and Juice`.
+
+## 8. Tools in the library
+
+- `library/skills/roblox-vfx/` (SyphoDev): browser simulator of Roblox's VFX instances to judge an effect frame by frame, a generator that builds **2,000+ original particle textures** locally (Python with numpy, scipy and Pillow; run once per machine, see its "First run"), Blender meshes for effect bodies (crescents, craters, debris), a pre-recording gate, and a **harvester** that turns free Creator Store packs you own into portable JSON recipes plus a `VFXKit` runtime module (harvested effects are for study, not for shipping). Its traps list covers solid-core textures on huge planes, thin crescent bands vanishing, and SurfaceAppearance drawing pale for ~1 s on first show (pre-warm by drawing the part hidden from t = 0).
+- Archived `roclicks-skills-main` VFX guide: layered emitters with custom flipbooks, attribute-driven emit module (same convention as `scripts/luau/vfx_play.luau`), a capture tool that freezes an effect at chosen moments, layered camera shake.
+- Traps and caps for particles, trails and Highlights: `traps-and-limits.md` §3.
 
 ## Sources
 

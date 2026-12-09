@@ -18,7 +18,11 @@ Each request type has a manual in `references/` (this skill's own, checked 2026-
 | UI, HUD, shop, inventory, menus, UI pack | `ui-hud-architecture.md` | `production-playbooks.md` (UI pack) |
 | Luau architecture, remotes, animation playback, cutscenes, cameras | `luau-animations-cinematics.md` | — |
 | QA, performance, "is it ready?" | `qa-optimization-checklist.md` | `scripts/luau/qa_audit.luau` |
-| Anything using Studio MCP or Blender MCP | `mcp-coordination.md` | — |
+| Anything using Studio MCP or Blender MCP | `mcp-coordination.md` | `scripts/blender/visual_check.py` |
+| "It doesn't work" / known engine gotchas / exact limits | `traps-and-limits.md` | `scripts/luau/qa_audit.luau` |
+| Stud props as code (Luau + Lune), Studio-lit previews | `lego-stud-style-guide.md` §6b | `library/collections/roclicks-meshlab/` |
+| Is this jump/gap/ledge reachable? | `maps-level-design.md` §2a | `library/skills/roblox-map/scripts/prove.py` |
+| Game design doc, loops, rewards, decisions | `production-playbooks.md` (Plan-phase documents) | — |
 | Big multi-part request | `production-playbooks.md` | phases table in SKILL.md |
 
 | Task | Main skill | Complementary skills | Recommended references |

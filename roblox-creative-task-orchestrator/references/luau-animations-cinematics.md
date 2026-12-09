@@ -61,6 +61,10 @@ OpenRig Studio rules worth remembering when writing keyframes by hand or with AI
 - Shops/chests/roulettes: server picks the result (seeded `Random` on the server), stores it before revealing, client only animates the reveal. Odds displayed must match server odds (see monetization rules in `roblox-monetization-compliance`).
 - Never let the client set `WalkSpeed`, `JumpHeight`, position teleports or animations that grant gameplay advantages without server checks.
 
+## 4b. Prove code before Studio (four gates)
+
+For Rojo projects, keep disk as the source of truth and run four gates in about a second, without Studio: `rojo build` (does it assemble?) → `lune run test` (pure game rules in Core modules with headless specs) → `selene` (lint) → `stylua --check` (format). `library/skills/roblox-code/scripts/check.py` runs them in order and its scaffold starts green; only then `rojo serve` to Studio. Camera and animation traps (replication side, 64-track cap, priorities, cutscene camera fighting the controller, recoil drift): `traps-and-limits.md` §2 and §6.
+
 ## 5. Checklist
 
 - [ ] Modules organised by domain; `--!strict`; server authority for state and rewards.

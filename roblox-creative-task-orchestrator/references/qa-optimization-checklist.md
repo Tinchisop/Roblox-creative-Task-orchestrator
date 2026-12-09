@@ -19,7 +19,7 @@ Targets: 60 FPS on a mid-range phone (16.6 ms/frame), server heartbeat ~60 Hz, c
 Read-only. Returns counts and the worst offenders for:
 - Parts/MeshParts total, unanchored static-looking parts, decoration with collision on, `PreciseConvexDecomposition` meshes, MeshParts with `RenderFidelity = Precise`.
 - Triangle-heavy MeshParts (when available through Studio), unique MeshIds vs instances.
-- ParticleEmitters: total, enabled with high `Rate`, very long lifetimes, huge sizes, `LightInfluence` > 0 on glow layers; Beams/Trails count; `Highlight` count vs the ~31 client limit.
+- ParticleEmitters: total, enabled with high `Rate`, very long lifetimes, huge sizes, `LightInfluence` > 0 on glow layers; Beams/Trails count; `Highlight` count vs the 255 client limit (disabled ones count).
 - Lights with `Shadows = true`.
 - Sounds without `SoundGroup`; Sounds playing on the server; looping Sounds in non-persistent parts under streaming.
 - GuiObjects sized by Offset only at container level; `TextScaled` without `UITextSizeConstraint`; ScreenGuis with `ResetOnSpawn = true`.
