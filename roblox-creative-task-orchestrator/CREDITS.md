@@ -48,6 +48,19 @@ Copied with their license file; copies also in references/sources/licenses/<owne
 | luau-modules/ParallelWorker | Max G. (MaximumADHD), github.com/MaximumADHD/Roblox-Parallel-Worker | MIT |
 | roblox-ai-refs (text files only, no game art) | Isaiah Boyd, github.com/isaiahagi/roblox-ai | MIT |
 
+## Manuals and scripts written for this skill (references/, scripts/) — v1.4.0
+
+The ten manuals in references/ (vfx-guide, sfx-audio-guide, blender-3d-pipeline, lego-stud-style-guide, maps-level-design, ui-hud-architecture, luau-animations-cinematics, qa-optimization-checklist, production-playbooks, mcp-coordination) and the five scripts in scripts/ are original work of this repository. Facts were checked against the Roblox Creator Hub and DevForum (December 2026). Knowledge from these MIT-licensed repositories was studied and rewritten in our own words; no text or code was copied, and each manual lists its sources at the end:
+
+| Source | Author | License | Used for |
+|---|---|---|---|
+| github.com/EL4CTEO/roblox-skills | EL4CTEO | MIT | Audio API, UI, world-building, animation and performance facts |
+| github.com/adnvli/vfxskill | roblox-vfx-animation contributors | MIT | VFX attribute convention, layer timings, budgets |
+| github.com/Frxctured/roblox-vfxmith | Frxctured | MIT | ParticleEmitter usage statistics |
+| github.com/gogolumo/rbsmithy-roblox-claude-skill | RBSmithy | MIT | QA playbook topics |
+| github.com/MSayib/roblox-dev-skill | MSayib | MIT | Built-in Studio MCP notes, engine changes |
+| github.com/zriptic/roclicks-skills (studify) | RoClicks | MIT | Stud style rules (already bundled as an archived guide) |
+
 ## Knowledge vault (library/knowledge-vault/)
 
 1,633 notes from "fwjelaa vault" © 2026 fwjelaa, under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. License copy in references/sources/licenses/fwjelaa-vault-0.1.0/LICENSE.md. Short quotes from the Roblox documentation inside the notes are CC BY 4.0 © Roblox Corporation. The vault's images, models and binary packs were not included.

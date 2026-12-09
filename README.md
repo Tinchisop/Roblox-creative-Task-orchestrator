@@ -24,7 +24,7 @@
 
 **One skill for AI coding agents (Claude Code, Codex and compatible tools) that bundles everything you need to make Roblox games with Roblox Studio and Blender:** Luau code, maps, 3D models, UI, animation, VFX, sound, data, security, monetization, cutscenes, video analysis and learning new techniques from videos.
 
-Instead of installing dozens of separate skills that step on each other, you install one. It reads your request, splits it into subtasks and opens **only** the guide each part needs, in the right order. Ask in English, Spanish or any other language and it answers in yours.
+Instead of installing dozens of separate skills that step on each other, you install one. It reads your request, breaks it into **production phases** (Plan → Blender → Studio layout → VFX + SFX + animation → UI → QA), drives **Roblox Studio MCP and Blender MCP** with checklists, reads its **own expert manuals** first and opens the big library only when a detail is missing. Ask in English, Spanish or any other language and it answers in yours.
 
 > [!TIP]
 > Already have it? Pull the latest release and run the installer again: your previous copy is moved to `skills-backup/`, never deleted.
@@ -47,8 +47,10 @@ One request becomes four subtasks, each with the smallest guide that fits. The a
 
 | Folder | Contents |
 |---|---|
-| `SKILL.md` | The router: the workflow the agent follows on every request. |
-| `references/` | Routing matrix (which guide to use for what), catalogs, indexes and license credits. |
+| `SKILL.md` | The orchestrator: phase pipeline, decomposition rules, MCP rules and the error checklist. |
+| `references/` (manuals) | **10 expert manuals** written for this skill and checked against the Creator Hub (Dec 2026): VFX, SFX/audio, Blender → Roblox pipeline, LEGO/stud style, maps and level design, UI/HUD, Luau + animation + cinematics, QA and optimisation, production playbooks, MCP coordination. |
+| `scripts/` | **5 tested tools:** Blender export checker/fixer/FBX exporter, LEGO brick generator, read-only Studio scene audit, VFX player and SFX mixer modules. |
+| `references/` (indexes) | Routing matrix (which manual and skill to use for what), catalogs, indexes and license credits. |
 | `library/skills/` | **34 full skills** with their scripts and references: code, maps, 3D models, UI, VFX, animation, sound, Blender, security, data, performance, video analysis, learning from videos, whole-game pipeline and image-to-3D creatures. |
 | `library/collections/` | **28 more Blender agent skills** (EL4CTEO), OpenRig Studio's R15/R6 animation prompts, **3 Luau modules** (ViewportStencil, Module3D, ParallelWorker) and the roblox-ai reference data. Index: `references/collections-index.md`. |
 | `library/agents/syphodev/` | **7 optional subagents**: map, mesh, UI, VFX, SFX, animation and market scout. |
@@ -76,40 +78,46 @@ Roughly 64 MB and 3,300 files, but the agent never loads it all: it reads an ind
 
 ```mermaid
 flowchart TD
-    A([Your request]) --> B{{"Router<br/>SKILL.md"}}
-    B --> C["routing-matrix.md<br/>task → skill"]
-    C --> D["34 full skills"]
-    C --> E["Collections<br/>Blender · Luau · agents"]
-    D -. "not covered" .-> F["274 archived guides"]
-    F -. "detail missing" .-> G[("Vault<br/>1,857 notes")]
-    D --> H["Plan ordered<br/>by dependencies"]
-    E --> H
-    G --> H
-    H --> I([Work + honest report])
+    A([Your request]) --> B{{"Orchestrator<br/>SKILL.md"}}
+    B --> M["Own manuals<br/>references/*.md"]
+    B --> T{"Tools?<br/>Studio MCP · Blender MCP · files"}
+    M --> P1["1 · Plan<br/>brief, scale, budget"]
+    T --> P1
+    P1 --> P2["2 · Blender<br/>blockout, model, export check"]
+    P2 --> P3["3 · Studio<br/>import, layout, lighting"]
+    P3 --> P4["4 · VFX + SFX + animation<br/>one clock"]
+    P4 --> P5["5 · UI / HUD<br/>responsive, server-driven"]
+    P5 --> P6["6 · QA<br/>qa_audit.luau + checklist"]
+    M -. "detail missing" .-> L[("Library<br/>34 skills · 274 guides · 1,857 notes")]
+    L -.-> P1
+    P6 --> O([Work + honest report])
 
     classDef req fill:#1b1140,stroke:#9d74ff,color:#f0f4ff
     classDef router fill:#0d1730,stroke:#4adeff,color:#f0f4ff
     classDef lib fill:#111827,stroke:#ff66c4,color:#f0f4ff
     classDef out fill:#10251a,stroke:#84e678,color:#f0f4ff
     class A req
-    class B,C router
-    class D,E,F,G lib
-    class H,I out
+    class B,M,T router
+    class L lib
+    class P1,P2,P3,P4,P5,P6,O out
 ```
 
-1. **Understand the request.** Splits it into concrete results ("island", "coin system", "shop") and notes whether you asked for changes or only a review.
-2. **Find the route.** Checks `references/routing-matrix.md`, a table that maps each kind of task to a main skill and its complementary ones.
-3. **Pick references.** Only the images, kits or packs that apply to that subtask.
-4. **Read only what's needed.** Opens the chosen `SKILL.md` files. If that is not enough it searches the archived guides; if a technical detail is still missing it searches the vault and reads the note's TL;DR, not the whole note.
-5. **Order by dependencies.** References and concept → model, rig, materials → export and import → map and Luau systems → UI, animation, VFX, audio → integration.
-6. **Respect scope.** An audit changes nothing. It does not publish, upload assets, buy anything or run third-party scripts without reviewing them.
-7. **Report honestly.** Separates what it saw, what it inferred and what it verified. It won't claim a playtest happened if it didn't.
+1. **Understand the request.** Splits it into observable results ("island with 3 zones, walkable", "shop that works on phone") and notes whether you asked for changes or only a review.
+2. **Detect tools.** Studio MCP, Blender MCP, Blender on the command line, or none. It says which, and never reports results from a tool that didn't run.
+3. **Pick a playbook.** Island, boss, chest/roulette, UI pack or full scene, each split into the six phases. Phases you didn't ask for are skipped.
+4. **Read the manual for each phase.** Short, current, opinionated: numbers, property tables, layer skeletons, budgets. The library (34 skills, 274 guides, 1,857 notes) is opened only for depth.
+5. **Build in dependency order.** Scale before layout, animation before VFX timing, server state before UI wiring. Greybox approval before decorating big maps.
+6. **Respect scope.** An audit changes nothing. It does not save, publish, upload, buy or run third-party scripts without reviewing them.
+7. **QA and report honestly.** Runs the scene audit and checklist, then separates what was verified from what still needs a live server, a real phone or a second player.
 
 ### Example requests
 
 | You ask | The skill routes to |
 |---|---|
-| "Build a floating island with block trees and a path to the center" | `roblox-map` + `stud-asset-pack` + tree references |
+| "Build a floating island with block trees and a path to the center" | Island playbook: `maps-level-design.md` + `lego-stud-style-guide.md` → `roblox-map` + `stud-asset-pack` |
+| "Make a boss with three attacks" | Boss playbook: Blender model + rig → `luau-animations-cinematics.md` (markers) → `vfx-guide.md` + `sfx-audio-guide.md` → boss health bar → QA |
+| "A chest that opens with a rarity reveal" | Chest playbook: server picks the result first, `vfx_play.luau` burst per rarity, odds rules from `roblox-monetization-compliance` |
+| "Why does my UI break on phones?" | `ui-hud-architecture.md` + `qa_audit.luau` (Offset-only containers, missing constraints) |
 | "Check if my RemoteEvents are exploitable" | `roblox-anti-exploit-review` + `roblox-secure-remotes`, read-only |
 | "Make me a voxel pet and bring it into Studio" | `roblox-3d-model` → `blender-export` → `roblox-asset-import` |
 | "Turn these pet drawings into a 3D model" | `blender-creature` (local image-to-3D) → `roblox-asset-import` |
@@ -119,7 +127,7 @@ flowchart TD
 | "Make a whole tycoon, one part per session" | `create-roblox-game` (with `HANDOFF.md` between sessions) |
 | "What do the top games do in their first five minutes?" | `65 Top Games Vault` profiles |
 | "Watch this video and recreate the effect" | `claude-eyes` + `roblox-vfx` |
-| "Make an intro cutscene" | archived `make-cutscene` guide + `roblox-animation` |
+| "Make an intro cutscene" | `luau-animations-cinematics.md` (shot list, Scriptable camera) + archived fwjelaa cutscene guide + `roblox-animation` |
 
 ## 🎓 Teach it with videos
 
@@ -153,7 +161,20 @@ Hype edits ("made in one prompt"), hidden prompts ("full prompt in my Discord") 
 
 </details>
 
-## ✨ What's new in v1.3.0
+## ✨ What's new in v1.4.0
+
+An audit of the skill found it routed well but had no knowledge of its own: everything depended on third-party guides, some of them out of date. v1.4.0 adds a first layer written for this skill:
+
+- **10 expert manuals in `references/`.** VFX (ParticleEmitter property table with measured defaults from 22,926 community emitters, layer skeletons for impact/slash/beam/aura, Highlight limits, budgets), SFX (SoundGroup buses, layering, roll-off, the new Audio API, PitchShift deprecation), Blender → Roblox (1 unit = 1 stud settings, ×100 trap, 20k-triangle cap, pivots, collision/render fidelity), LEGO/stud style, maps (greybox, flow, sightlines, the new `LightingStyle` that replaces `Lighting.Technology`, streaming modes), UI/HUD (Scale + constraints, flex layouts, StyleSheets, safe insets, micro-interaction timings), Luau + animation + cinematics (client/server layout, markers, priorities, Scriptable camera shot lists, anti-exploit), QA and optimisation.
+- **Production playbooks** for an island, a boss, a chest/roulette, a UI pack and a full scene, all on the same six phases.
+- **MCP coordination** for Roblox Studio MCP and Blender MCP: detection, rules, hand-off table and an error checklist (broken scale, inverted normals, UI off on phones, invisible or blown-out particles, sounds without SoundGroup).
+- **`scripts/`:** `roblox_export_check.py` (audit, fix, export FBX; tested in Blender 5.3), `stud_brick.py` (LEGO bricks in stud units; tested), `qa_audit.luau`, `vfx_play.luau`, `sfx_play.luau` (lint-clean with selene and StyLua).
+- **New SKILL.md** with a clean frontmatter, phase table and progressive disclosure: manual first, library second.
+
+Knowledge from EL4CTEO/roblox-skills, adnvli/vfxskill, Frxctured/roblox-vfxmith, gogolumo/rbsmithy, MSayib/roblox-dev-skill and RoClicks (all MIT) was rewritten in our own words, with sources listed in each manual and in `CREDITS.md`.
+
+<details>
+<summary><b>v1.3.0</b></summary>
 
 Reviewed **23 public Roblox/Blender repos** and kept what helps:
 
@@ -165,6 +186,8 @@ Reviewed **23 public Roblox/Blender repos** and kept what helps:
 
 > [!WARNING]
 > Only MIT or freely licensed material is bundled. GPL, research-only and unclear repos are described but not copied. One listed repo (`erolilhan/DataForge-Lua`) was rejected as a likely malware lure: don't download from it.
+
+</details>
 
 Full history on the [Releases](https://github.com/Tinchisop/Roblox-creative-Task-orchestrator/releases) page.
 
@@ -218,7 +241,7 @@ The **Releases** page also has `roblox-creative-task-orchestrator.skill`. It's a
 
 </details>
 
-**Check that it works:** in Claude Code type `/roblox-creative-task-orchestrator`, or just ask for something Roblox related ("build an obby map"). The agent should mention the skill and open `references/routing-matrix.md`.
+**Check that it works:** in Claude Code type `/roblox-creative-task-orchestrator`, or just ask for something Roblox related ("build an obby map"). The agent should mention the skill, say which tools it detected (Studio MCP, Blender MCP or none) and open the manual for the first phase.
 
 ## 🧰 Optional tools
 
@@ -229,6 +252,7 @@ The skill works on its own as guidance, but many internal skills do more with ex
 | **Roblox Studio MCP** | Building, reading scripts and playtesting inside Studio |
 | **Blender + Blender MCP** | Modeling, materials, rendering and export (EL4CTEO skills need Blender 5.2+) |
 | **Python 3** | Scripts for maps, UI, VFX, models and analysis |
+| **Blender on the command line** | Runs `scripts/blender/*.py` headless (`blender -b --python …`) even without Blender MCP |
 | **ffmpeg** | Video analysis with `claude-eyes` |
 | **Rojo / Wally / StyLua / selene / Lune** | Code projects with external tooling |
 | **A GPU** | Local image-to-3D in `blender-creature` |
@@ -257,7 +281,7 @@ The skill works on its own as guidance, but many internal skills do more with ex
 
 ## 🙏 Credits and licenses
 
-This skill is a compilation of other people's work with its own router on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez**, **EL4CTEO**, **OpenRig Studio**, **Filhao2019**, **isaiahagi**, **TheNexusAvenger**, **MaximumADHD**, **Sebas_Devv** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
+This skill is a compilation of other people's work with its own orchestrator, manuals and scripts on top. Main authors: **SyphoDev**, **fwjelaa (FWJ STUDIOS)**, **AshExplained**, **nonlooped (Roblox Suite)**, **RoClicks**, **Scenario Inc.**, **RobLe3**, **UIverse**, **Santchez**, **EL4CTEO**, **OpenRig Studio**, **Filhao2019**, **Frxctured**, **gogolumo (RBSmithy)**, **MSayib**, **isaiahagi**, **TheNexusAvenger**, **MaximumADHD**, **Sebas_Devv** and the blender-skills and roblox-vfx-animation contributors. Each part keeps its own license (MIT, CC BY 4.0 or SyphoDev's free license, depending on the source).
 
 Full details in [`CREDITS.md`](roblox-creative-task-orchestrator/CREDITS.md); license texts in `roblox-creative-task-orchestrator/references/sources/licenses/`. The banner, diagrams and walkthrough animations in `docs/media/` were made for this repository.
 

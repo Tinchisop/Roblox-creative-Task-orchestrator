@@ -2,6 +2,10 @@
 
 The folders under library/skills/ hold 34 self-contained guides: the 29 contributed .skill packages, claude-eyes (extracted from claude-eyes-v1.zip), learn-from-videos (written for this repository), and since v1.3.0 create-roblox-game, roblox-skills-setup (SyphoDev) and blender-creature (UIverse). More Blender skills, Luau modules and SyphoDev agents live in library/collections/ and library/agents/, indexed in references/collections-index.md. Open a folder's SKILL.md only when the matrix says it helps with the request. Its local references/scripts are part of that copy; do not run scripts or external dependencies without inspecting them and checking that they apply.
 
+## This skill's own manuals (read before the library)
+
+Since v1.4.0 the skill has its own manuals in references/ and tested tools in scripts/. They are short, current (checked 2026-12) and organised by production phase; the library skills below are the deeper, third-party layer. See the "Read the skill's own manual first" table in routing-matrix.md.
+
 ## Orchestration
 
 - roblox-build-orchestrator: coordinates the production phases of a Roblox game.

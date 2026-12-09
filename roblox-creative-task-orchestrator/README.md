@@ -1,6 +1,6 @@
 # Roblox Creative Task Orchestrator
 
-Main skill that splits Roblox Studio/Blender requests into subtasks, picks the right internal guides and references, and orders the work without going beyond what the user asked.
+Production orchestrator for Roblox Studio and Blender. It breaks a request into phases (Plan → Blender → Studio import/layout → VFX + SFX + animation → UI/HUD → QA), coordinates Studio MCP and Blender MCP, reads its own expert manuals first and its large library only for depth, and never goes beyond what the user asked.
 
 ## Install
 
@@ -13,7 +13,9 @@ On Windows, ~ is C:\Users\<user>. Restart the agent or open a new session. You c
 
 ## Contents
 
-- SKILL.md: main router.
+- SKILL.md: phase pipeline, decomposition rules, MCP rules and checklists, resource map.
+- references/*.md manuals (v1.4.0): vfx-guide, sfx-audio-guide, blender-3d-pipeline, lego-stud-style-guide, maps-level-design, ui-hud-architecture, luau-animations-cinematics, qa-optimization-checklist, production-playbooks (island, boss, chest/roulette, UI pack, full scene), mcp-coordination.
+- scripts/: roblox_export_check.py and stud_brick.py (Blender), qa_audit.luau, vfx_play.luau and sfx_play.luau (Roblox). See scripts/README.md.
 - CREDITS.md: authors and licenses of everything included.
 - references/: routing matrix, skill catalog, resources, visual references, indexes, notes and original licenses.
 - library/skills/: 34 full skills to read selectively (33 contributed + learn-from-videos).

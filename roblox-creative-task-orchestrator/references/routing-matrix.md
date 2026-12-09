@@ -2,6 +2,25 @@
 
 Choose by the requested result, not by surface keyword matches. Combine only the rows that match explicit tasks or are needed to integrate the result. Names refer to folders under library/skills/.
 
+## Read the skill's own manual first
+
+Each request type has a manual in `references/` (this skill's own, checked 2026-12). Read it first; open the library skills in the table further down only for depth the manual points to.
+
+| Request | Manual | Playbook / script |
+|---|---|---|
+| Island, map, level, lobby, arena, obby, lighting, streaming | `maps-level-design.md` | `production-playbooks.md` (Island, Full scene) |
+| Boss, enemy, creature fight | `luau-animations-cinematics.md`, `vfx-guide.md`, `sfx-audio-guide.md` | `production-playbooks.md` (Boss) |
+| Chest, roulette, gacha, egg, crate | `vfx-guide.md`, `ui-hud-architecture.md` + `roblox-monetization-compliance` | `production-playbooks.md` (Chest / roulette) |
+| 3D model, Blender export, scale/pivot/normals | `blender-3d-pipeline.md` | `scripts/blender/roblox_export_check.py` |
+| LEGO / stud look (parts or meshes) | `lego-stud-style-guide.md` | `scripts/blender/stud_brick.py` |
+| VFX (particles, beams, trails, highlights, lights) | `vfx-guide.md` | `scripts/luau/vfx_play.luau` |
+| SFX, music, ambience, mixing, spatial audio | `sfx-audio-guide.md` | `scripts/luau/sfx_play.luau` |
+| UI, HUD, shop, inventory, menus, UI pack | `ui-hud-architecture.md` | `production-playbooks.md` (UI pack) |
+| Luau architecture, remotes, animation playback, cutscenes, cameras | `luau-animations-cinematics.md` | — |
+| QA, performance, "is it ready?" | `qa-optimization-checklist.md` | `scripts/luau/qa_audit.luau` |
+| Anything using Studio MCP or Blender MCP | `mcp-coordination.md` | — |
+| Big multi-part request | `production-playbooks.md` | phases table in SKILL.md |
+
 | Task | Main skill | Complementary skills | Recommended references |
 |---|---|---|---|
 | Large request combining map, code and art | roblox-build-orchestrator; blender-skill-harmonizer if several Blender phases are involved | Only the rows for the requested subtasks | Island overview, visual references and specific resources from the catalog |
